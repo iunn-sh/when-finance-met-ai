@@ -8,30 +8,99 @@ title: 當金融遇見AI
 <!-- 資料全體の配色は冒頭のthemeを変更：aizome / aizome-aonibi / aizome-murasaki / aizome-kohaku / aizome-sumi。 -->
 <!-- _class: cover -->
 
-# Aizome スライドパターン集
+# 當金融遇見AI
 
-## 伝えたいことから、レイアウトを選ぶ
+## 法律風險評估與因應策略
 
-Markdownでつくるプレゼンテーション｜水城アオ
-
-<div align="right">
-	<iframe src="https://free.timeanddate.com/clock/ianojvcf/n241/fn12/fs20/tct/pct/tt0/tw0/td2/th2" frameborder="0" width="399" height="27" allowtransparency="true"></iframe>
-</div>
+`2027.01.05`
 
 ---
 
 <!-- _class: list -->
 
-# 目的からテンプレートを選ぶ
+# Outline
 
-1. **導入・本文** [3〜8枚目](#3)
+1. **AI演進脈絡與金融實務應用**
+  最新AI應用及發展軌跡
+  AI技術原理
+2. **金融應用之法律與監理風險分析**
+  營業秘密與個資保護
+  智慧財產權爭議
+  金融監理與內部監督漏洞
+3. **國內外實務爭訟與監理違規案例探討**
+  不當使用AI案例分析
+  近期司法實務判決趨勢
+  常見生成錯誤、資料外洩與爭議之責任歸屬
+
+<!-- 1. **導入・本文** [3〜8枚目](#3)
 2. **カード・比較・數値** [9〜17枚目](#9)
 3. **時系列・畫面遷移** [18〜22枚目](#18)
 4. **畫像・図版** [23〜33枚目](#23)
 5. **コード・數式** [34〜37枚目](#34)
 6. **配色・余白・見出し** [38〜41枚目](#38)
 7. **ビジネス設計** [42〜49枚目](#42)
-8. **結論・補足** [50〜55枚目](#50)
+8. **結論・補足** [50〜55枚目](#50) -->
+
+---
+
+<!-- _class: section -->
+
+# 01. AI演進脈絡與金融實務應用
+
+最新AI應用及發展軌跡
+AI技術原理
+
+---
+
+# 最新AI應用及發展軌跡
+
+---
+
+# AI技術原理
+
+---
+
+<!-- _class: section -->
+
+# 02. 金融應用之法律與監理風險分析
+
+營業秘密與個資保護
+智慧財產權爭議
+金融監理與內部監督漏洞
+
+---
+
+# 營業秘密與個資保護
+
+---
+
+# 智慧財產權爭議
+
+---
+
+# 金融監理與內部監督漏洞
+
+---
+
+<!-- _class: section -->
+
+# 03. 國內外實務爭訟與監理違規案例探討
+
+不當使用AI案例分析
+近期司法實務判決趨勢
+常見生成錯誤、資料外洩與爭議之責任歸屬
+
+---
+
+# 不當使用AI案例分析
+
+---
+
+# 近期司法實務判決趨勢
+
+---
+
+# 常見生成錯誤、資料外洩與爭議之責任歸屬
 
 ---
 
@@ -989,13 +1058,18 @@ $$
 
 <!-- _class: closing -->
 
+<style scoped>
+ul {
+  list-style-type: none;
+}
+</style>
+
 # Powered By 以上
 
-Github [iunn-sh/when-finance-met-ai](https://github.com/iunn-sh/when-finance-met-ai) ![GitHub License](https://img.shields.io/github/license/iunn-sh/when-finance-met-ai?style=flat-square) ![Made by Human](https://img.shields.io/badge/made_by-human-orange?style=flat-square)
+Github・[iunn-sh/when-finance-met-ai](https://github.com/iunn-sh/when-finance-met-ai) ![GitHub License](https://img.shields.io/github/license/iunn-sh/when-finance-met-ai?style=flat-square) ![Made by Human](https://img.shields.io/badge/made_by-human-orange?style=flat-square)
 
-- Framework [marp-team/marp-cli](https://github.com/marp-team/marp-cli)
-- Theme [ymho/aizome](https://github.com/ymho/aizome)
-- Font [源起黑體 TC](https://font.emtech.cc/fonts/GenKiGothicTC)
-- Font [JetBrains Mono](https://font.emtech.cc/fonts/JetBrainsMono)
-- Image [Unsplash](https://unsplash.com/)
+- Framework・[marp-team/marp-cli](https://github.com/marp-team/marp-cli)
+- Theme・[ymho/aizome](https://github.com/ymho/aizome)
+- Font・[源起黑體 TC](https://font.emtech.cc/fonts/GenKiGothicTC) + [JetBrains Mono](https://font.emtech.cc/fonts/JetBrainsMono)
+- Image・[Unsplash](https://unsplash.com/)
 

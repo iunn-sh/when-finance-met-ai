@@ -579,6 +579,11 @@ section.closing p {
   font-size: 24px;
 }
 
+section.closing li {
+  color: var(--on-deep-muted);
+  font-size: 24px;
+}
+
 section img[alt="inline-icon"] {
   display: inline-block;
   width: auto;
