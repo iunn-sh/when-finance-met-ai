@@ -45,7 +45,8 @@ title: 當金融遇見AI
 
 <!-- _class: section -->
 
-# 01. AI演進脈絡與金融實務應用
+# 01. 
+## AI演進脈絡與金融實務應用
 
 最新AI應用及發展軌跡
 AI技術原理
@@ -56,13 +57,60 @@ AI技術原理
 
 ---
 
+
+<!-- _class: timeline split numbered -->
+<!-- _footer: "[OWASP Top 10 Neocloud & AI Data Center Security Risks](https://owasp.org/projects/top-10-neocloud-and-ai-data-center-security-risks?tab=the-risks) `2026.11`" -->
+
+# 十大AI資料中心安全風險
+
+1. **Hardware & Firmware Integrity Compromise**
+
+   Critical
+2. **Network & Interconnect Vulnerabilities**
+
+   Critical
+3. **Unsafe Multi-Tenant Isolation & Resource Reuse**
+
+   Critical
+4. **Insecure Out-of-Band Management Plane**
+
+   Critical
+5. **AI Infrastructure Supply Chain Compromise**
+
+   Critical
+6. **Insecure Facility & Data Center Management Systems**
+
+   High
+7. **Insecure Data and Artifact Handling**
+
+   High
+8. **Certification Gaps & Provider Transparency Failures**
+
+   High
+9. **Insecure Operational Infrastructure Services**
+
+   High
+10. **Vendor Embargo Gaps & Patch Velocity Failures**<p>Medium</p> <!-- workaround: bugging element placement -->
+
+---
+
+<!-- _class: figure -->
+<!-- _footer: "[Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web](https://blog.google/security/mirror-dimension-for-agents/) `2026.11`" -->
+
+# 隔離 Isolation
+
+![](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Chrome_Sandboxing_for_Agents_Dia.width-2000.format-webp.webp)
+
+---
+
 # AI技術原理
 
 ---
 
 <!-- _class: section -->
 
-# 02. 金融應用之法律與監理風險分析
+# 02. 
+## 金融應用之法律與監理風險分析
 
 營業秘密與個資保護
 智慧財產權爭議
@@ -80,11 +128,14 @@ AI技術原理
 
 # 金融監理與內部監督漏洞
 
+Shadow AI
+
 ---
 
 <!-- _class: section -->
 
-# 03. 國內外實務爭訟與監理違規案例探討
+# 03. 
+## 國內外實務爭訟與監理違規案例探討
 
 不當使用AI案例分析
 近期司法實務判決趨勢
@@ -96,11 +147,65 @@ AI技術原理
 
 ---
 
+# 上有政策，下有對策
+
+[埃森哲承包商私接Claude Code進五角大廈系統，AI代理運作兩個月才被發現](https://infosecu.technews.tw/2026/10/30/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/) `2026.10`
+
+美國科技媒體《WIRED》10月29日報導，全球顧問公司埃森哲（Accenture）替美國國防部服務的承包商員工，今年稍早將一套多個情報機構共用的集中式安全系統，連上自己個人Claude Code帳號，引發資安事件。Claude Code是Anthropic的AI程式設計代理工具。...
+
+消息人士指出，此員工為了讓AI自動撰寫程式碼、處理雲端伺服器作業，把自己的登入憑證交給代理，使其取得管理員權限，繞過一般登入流程的安全控管，並代替員工將程式碼提交給系統。這個AI代理在國防部網路運作了兩個月，才被發現並修補漏洞。
+
+---
+
 # 近期司法實務判決趨勢
+
+中央銀行人工智慧應用內控管理要點
 
 ---
 
 # 常見生成錯誤、資料外洩與爭議之責任歸屬
+
+---
+
+<!-- _class: section-title cards -->
+<!-- _header: 03 / 責任歸屬 -->
+<!-- _footer: "[花旗銀行：授權第三方AI代理操作帳戶，出錯或遭駭由客戶承擔](https://www.inside.com.tw/article/42959-citi-updates-user-agreement-customers-liable-third-party-ai-agents-jpmorgan-bofa-pnc-citizens) `2026.11`" -->
+
+# 代理人之行為，代表本人
+
+AI Agent = 代理「人」？
+
+- **使用者協議**
+
+  花旗（Citibank）更新線上使用者協議，明定客戶只要授權第三方AI代理存取帳戶，代理的一切操作都由客戶負責，包括代理洩漏登入憑證或遭駭客入侵後造成的損失。美國大型銀行近來接連調整條款，把AI代理帶來的風險交到使用者手上。
+
+- **民法 §103 I**
+
+  代理人於代理權限內，以本人名義所為之意思表示，直接對本人發生效力。
+
+---
+
+# FOMO？那些年，我們一起跟的風
+
+> AI is like teenage sex. Everybody talks about it. Everyone thinks everyone else is doing it. There's lots of peer pressure to do it. Very few people actually are doing it and they're mostly not doing it well. They are very enthusiastic though. (Yes, it's an old joke but I think it fits)
+> — [Alex Moffat](https://www.linkedin.com/posts/alex-moffat-37a37a26_ai-is-like-teenage-sex-everybody-talks-about-activity-7455245436283682816-Zje1) `2026.04`
+
+---
+
+# 瓶頸位移？卡在新的地方
+
+> 換言之，如果你們公司的流程沒有改、主管的支持系統沒有改、角色分工沒有改、交接方式沒有改、決策的規則沒有改，那你導入AI，其實就只是把工作流程裡的瓶頸，更快地推到下一關而已。而在大多數的企業裡，這個下一關，往往就是下游的接手者。最後只是讓瓶頸爆炸，而沒能真正解決問題。
+> ...
+> 在AI出現之後，我們部門有哪些舊有的流程，現在變得毫無意義，甚至變成阻礙，而值得我們馬上重新設計？
+> — [張國洋](https://www.darencademy.com/article/view/id/17286) `2026.11`
+
+---
+
+# 勸世寓言？以終為始
+
+> ***My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.*** That's a problem not just for engineers, but for democracy. When a system becomes unknowable to its subjects, no matter how individually rational its constituents parts, the only means of reasoning with it is prayer. ***We may not be creating a god, but we're certainly turning ourselves into worshippers.*** You should ask yourself whose interests this serves, and act appropriately.
+> （***我最大的恐懼，是我們正在打造一個複雜到住在裡面的人無法理解的世界。*** 這不僅是給工程師的問題，也是民主的問題。當一個系統變得沒人能懂，跟它打交道的方法就只剩祈禱。 ***我們或許不是在造神，但我們確實正在把自己變成信徒。*** 你該自問，這符合誰的利益，並採取適當行動。）
+> — [Joshua Barretto](https://blog.jsbarretto.com/post/understanding) `2026.11`
 
 ---
 
