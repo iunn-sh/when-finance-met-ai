@@ -7,6 +7,9 @@ title: 當金融遇見AI
 
 <!-- 資料全體の配色は冒頭のthemeを変更：aizome / aizome-aonibi / aizome-murasaki / aizome-kohaku / aizome-sumi。 -->
 <!-- _class: cover -->
+<!-- _footer: "Image by [Maxim Berg](https://unsplash.com/photos/a-blue-and-white-swirl-on-a-light-blue-background-dv1pLjQqVmw)" -->
+
+![bg](https://images.unsplash.com/photo-1680792563719-288027b2a090)
 
 # 當金融遇見AI
 
@@ -45,52 +48,142 @@ title: 當金融遇見AI
 
 <!-- _class: section -->
 
-# 01. 
+# 01
 ## AI演進脈絡與金融實務應用
 
-最新AI應用及發展軌跡
 AI技術原理
+最新AI應用及發展軌跡
+
+---
+
+# AI技術原理
+
+AI
+Big Data
+Machine Learning
+Deep Learning
+NLP
+LLM
+Gen AI
+RAG
+Agent
 
 ---
 
 # 最新AI應用及發展軌跡
 
+AlphaGo
+ChatGPT
+AlphaFold
+質數證明之戰
+
 ---
 
+<!-- _class: timeline split numbered -->
+<!-- _footer: "[OWASP Top 10 for LLM Applications 2025](https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/) `2024.11`" -->
+
+# OWASP — 10大LLM應用實務安全風險
+
+1. **Prompt Injection**
+
+   when user prompts alter the LLM's behavior or output in unintended ways
+2. **Sensitive Information Disclosure**
+
+   risk exposing sensitive data / proprietary algorithms / confidential details through LLM output
+3. **Supply Chain**
+
+   can affect the integrity of training data / models / deployment platform
+4. **Data and Model Poisoning**
+
+   data being manipulated to introduce vulnerabilities / backdoors / biases
+5. **Improper Output Handling**
+
+   insufficient validation / sanitization / handling of the LLM-gen outputs before passed downstream
+6. **Excessive Agency**
+
+   damaging actions in response to unexpected / ambiguous / manipulated outputs from an LLM
+7. **System Prompt Leakage**
+
+   the system prompts / instructions used to steer the behavior of the model contain sensitive info
+8. **Vector and Embedding Weakness**
+
+   exploited to inject harmful content / manipulate model outputs / access sensitive info
+9. **Misinformation**
+
+   produce false / misleading info thus lead to security breaches / reputational damage / legal liability
+10. **Unbounded Consumption**<p>users' excessive / uncontrolled inferences leading to service degradation / economic losses / model theft</p> <!-- workaround: bugging element placement -->
+
+---
+
+<!-- _class: timeline split numbered -->
+<!-- _footer: "[OWASP Top 10 for Agentic Applications for 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) `2025.11`" -->
+
+# OWASP — 10大代理應用實務安全風險
+
+1. **Agent Goal Hijack**
+
+   autonomous ability to execute a series of tasks to achieve a goal
+2. **Tool Misuse & Exploitation**
+
+   misuse tools due to prompt injection / misalignment / unsafe delegation / ambiguous instruction 
+3. **Identity & Privilege Abuse**
+
+   exploits dynamic trust and delegation in agents to escalate access and bypass controls
+4. **Agentic Supply Chain Vulnerabilities**
+
+   3rd party agents / tools / related artefacts may be malicious / compromised / tampered with
+5. **Unexpected Code Execution (RCE)**
+
+   access code-gen features / tool to escalate into RCE / local misuse / exploitation of internal systems
+6. **Memory & Context Poisoning**
+
+   adversaries corrupt / seed this context with malicious or misleading data
+7. **Insecure Inter-Agent Communication**
+
+   weak inter-agent controls for authentication / integrity / confidentiality / authorization
+8. **Cascading Failures**
+
+   when a single fault propagates across autonomous agents, compounding into system-wide harm
+9. **Human-Agent Trust Exploitation**
+
+   humans over-rely on auto recommendations and approving actions without independent validation
+10. **Rogue Agents**<p>malicious / compromised AI Agents within multi-agent or human-agent ecosystems</p> <!-- workaround: bugging element placement -->
+
+---
 
 <!-- _class: timeline split numbered -->
 <!-- _footer: "[OWASP Top 10 Neocloud & AI Data Center Security Risks](https://owasp.org/projects/top-10-neocloud-and-ai-data-center-security-risks?tab=the-risks) `2026.11`" -->
 
-# 十大AI資料中心安全風險
+# OWASP — 10大AI資料中心安全風險
 
 1. **Hardware & Firmware Integrity Compromise**
 
-   Critical
+   `Critical`
 2. **Network & Interconnect Vulnerabilities**
 
-   Critical
+   `Critical`
 3. **Unsafe Multi-Tenant Isolation & Resource Reuse**
 
-   Critical
+   `Critical`
 4. **Insecure Out-of-Band Management Plane**
 
-   Critical
+   `Critical`
 5. **AI Infrastructure Supply Chain Compromise**
 
-   Critical
+   `Critical`
 6. **Insecure Facility & Data Center Management Systems**
 
-   High
+   `High`
 7. **Insecure Data and Artifact Handling**
 
-   High
+   `High`
 8. **Certification Gaps & Provider Transparency Failures**
 
-   High
+   `High`
 9. **Insecure Operational Infrastructure Services**
 
-   High
-10. **Vendor Embargo Gaps & Patch Velocity Failures**<p>Medium</p> <!-- workaround: bugging element placement -->
+   `High`
+10. **Vendor Embargo Gaps & Patch Velocity Failures**<p>`Medium`</p> <!-- workaround: bugging element placement -->
 
 ---
 
@@ -103,13 +196,9 @@ AI技術原理
 
 ---
 
-# AI技術原理
-
----
-
 <!-- _class: section -->
 
-# 02. 
+# 02
 ## 金融應用之法律與監理風險分析
 
 營業秘密與個資保護
@@ -132,9 +221,21 @@ Shadow AI
 
 ---
 
+<!-- _footer: "[手機上看個短劇，網銀竟出現莫名轉帳？資安專家揭最新詐騙手法](https://www.gvm.com.tw/article/134927) `2026.11`" -->
+
+# OTP難防後門
+
+刑事局副局長蔡燕明指出，今年9月以來，165反詐騙諮詢專線已受理逾100起網銀盜轉案，財損超過1,742萬元。不少受害者直到發現帳戶存款短少，才驚覺自己從未操作過的轉帳交易。...攤開刑事局的統計，這波災情遍及22家金融機構，涵蓋19家銀行與證券商，以及3家電子支付業者。受害者則有好幾個共通點，多數使用Android手機，存款在深夜到凌晨之間被清空，且事發當下完全沒收到銀行的OTP簡訊。...
+
+刑事局分析受害者手機後，還原了歹徒的入侵路徑，***被害人事前多曾點擊廣告連結，或從非官方管道下載來路不明的App與假更新檔***。木馬程式進駐後，便會反覆跳出誘導畫面，***催促使用者開啟手機的「無障礙」權限***。倘若將這項原本用來協助身心障礙者操作手機授權出去，「歹徒就能從遠端觀看被害人手機操作狀況，甚至直接操作手機、側錄鍵盤輸入的密碼，並讀取或刪除簡訊。」刑事局科技犯罪防制中心主任蕭瑞豪解釋。
+
+這也是銀行端無法攔下交易的原因。***不管是綁定裝置、密碼或者簡訊驗證，銀行風控的前提都是本人正在操作手機。因此，若駭客從遠端接管螢幕、攔截並刪除驗證簡訊，整套交易流程在銀行系統看來，就與本人深夜轉帳無異，事後紀錄也極難察覺異常。***
+
+---
+
 <!-- _class: section -->
 
-# 03. 
+# 03
 ## 國內外實務爭訟與監理違規案例探討
 
 不當使用AI案例分析
@@ -145,21 +246,27 @@ Shadow AI
 
 # 不當使用AI案例分析
 
+預約gym
+Huggingface
+
 ---
+
+<!-- _footer: "[埃森哲承包商私接Claude Code進五角大廈系統，AI代理運作兩個月才被發現](https://infosecu.technews.tw/2026/10/30/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/) `2026.10`" -->
 
 # 上有政策，下有對策
 
-[埃森哲承包商私接Claude Code進五角大廈系統，AI代理運作兩個月才被發現](https://infosecu.technews.tw/2026/10/30/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/) `2026.10`
-
 美國科技媒體《WIRED》10月29日報導，全球顧問公司埃森哲（Accenture）替美國國防部服務的承包商員工，今年稍早將一套多個情報機構共用的集中式安全系統，連上自己個人Claude Code帳號，引發資安事件。Claude Code是Anthropic的AI程式設計代理工具。...
 
-消息人士指出，此員工為了讓AI自動撰寫程式碼、處理雲端伺服器作業，把自己的登入憑證交給代理，使其取得管理員權限，繞過一般登入流程的安全控管，並代替員工將程式碼提交給系統。這個AI代理在國防部網路運作了兩個月，才被發現並修補漏洞。
+消息人士指出，此員工為了讓AI自動撰寫程式碼、處理雲端伺服器作業，把自己的登入憑證交給代理，使其取得管理員權限，繞過一般登入流程的安全控管，並代替員工將程式碼提交給系統。這個AI代理在國防部網路運作了兩個月，才被發現並修補漏洞。...
+
+此案突顯AI程式設計代理一旦取得存放敏感政府資料環境的特權存取，所衍生的風險有多龐大；即使是核准過的代理，經稽核的最小權限存取原則依然不可或缺。
 
 ---
 
 # 近期司法實務判決趨勢
 
 中央銀行人工智慧應用內控管理要點
+金融業運用代理AI安全諮詢文件 [draft]
 
 ---
 
