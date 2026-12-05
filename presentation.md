@@ -282,9 +282,9 @@ Huggingface
 
 AI Agent = 代理「人」？
 
-- **使用者協議**
+- **Citi® [Online User Agreement](https://www.citi.com/tandc/view-printable-version)**
 
-  花旗（Citibank）更新線上使用者協議，明定客戶只要授權第三方AI代理存取帳戶，代理的一切操作都由客戶負責，包括代理洩漏登入憑證或遭駭客入侵後造成的損失。美國大型銀行近來接連調整條款，把AI代理帶來的風險交到使用者手上。
+  You are responsible for any actions or errors that result from the third-party AI Agent’s incorrect interpretation or execution of your instructions, unintended actions performed by the third-party AI Agent, or actions taken by the third-party AI Agent that exceed the authority granted by you except as otherwise permitted under applicable law.
 
 - **民法 §103 I**
 
