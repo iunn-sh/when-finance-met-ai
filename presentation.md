@@ -91,7 +91,7 @@ Agent
 
 # AI名詞交織關係（續）
 
-- ![](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ade6/11984408/7f62833f9aa5/thnov15p4566g001.jpg)
+- ![h:500](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ade6/11984408/7f62833f9aa5/thnov15p4566g001.jpg)
 - Glossary
 
   - Artificial Intelligence (AI) 人工智慧
@@ -100,6 +100,25 @@ Agent
   - ***Generative AI (GenAI)<br>生成式AI***
   - ***Large Language Model (LLM)<br>大型語言模型***
   - ***Natural Language Processing (NLP)<br>自然語言處理***
+
+---
+
+<!-- _class: media media-right ratio-16x9 -->
+<!-- _footer: "[LLM vs RAG vs Agent](https://www.threads.com/@techno_thinkers/post/DH2XC9vPGMQ) `2025.03`" -->
+
+# AI名詞交織關係（續）
+
+- ![h:500](https://instagram.ftpe7-4.fna.fbcdn.net/v/t51.75761-15/487458580_18067035232898038_7863348184799117355_n.webp?_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzYwMDE2NjMxMDkyODczNzA0MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=p3nyLsdzshYQ7kNvwFqzlSZ&_nc_oc=AdqMmNUOFcxBmK0it8X--4H0O9datFuqbSBgx4So0tm8Dr3osd2TNejIstFZoypYKNuxgVPpzJ_1XqHk0ScXwnS2&_nc_zt=23&_nc_ht=instagram.ftpe7-4.fna&_nc_gid=WWyyKg_Pwaqd8NJU3agMUg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQW8ZI_Ad2F5Ys8FT6v2j7I4JKGKGrexGIL8pPR6Wi7XSg&oe=6B19A0C3)
+- Glossary
+
+  - Artificial Intelligence (AI) 人工智慧
+  - Machine Learning (ML) 機器學習
+  - Deep Learning (DL) 深度學習
+  - Generative AI (GenAI) 生成式AI
+  - ***Large Language Model (LLM)<br>大型語言模型***
+  - Natural Language Processing (NLP)<br>自然語言處理
+  - ***Retrieval-Augmented Generation (RAG)<br>檢索增強生成***
+  - ***AGENT 代理***
 
 ---
 
@@ -156,6 +175,23 @@ ul {
 ---
 
 <!-- _class: figure -->
+<!-- _footer: "[Three Reasons Why Now Is The Time For Artificial Intelligence](https://medium.com/analytics-matters/three-reasons-why-now-is-the-time-for-artificial-intelligence-4299b8d7efc7) `2018.06`" -->
+
+<style scoped>
+ul {
+  list-style-type: none;
+}
+</style>
+
+# AI TRIANGLE AI三本柱
+
+![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_9cez7-2OwbRVJlFp5bVnQ.png)
+
+* :small_red_triangle: 三要素中哪個（現階段）最重要？
+
+---
+
+<!-- _class: figure -->
 <!-- _footer: "[AI Is a 5-Layer Cake](https://blogs.nvidia.com/blog/ai-5-layer-cake/) `2026.03`" -->
 
 # 業界關鍵角色
@@ -194,15 +230,15 @@ AlphaFold
 3. **1980s - 1990s**
 
    Deep Blue: 
-   chess-playing program
+   chess-playing program :chess_pawn:
 4. **2000 - 2015**
 
    Siri / Alexa: 
    virtual assistant + NLP
 5. **2016**
 
-   AlphaGo:
-   go-playing program
+   AlphaGo: 
+   go-playing program :black_circle::white_circle:
 6. **2020 -**
 
    GPT-3: 
@@ -325,6 +361,15 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 ---
 
+# 資通安全
+
+資通安全管理法 §3 (3)
+
+> 資通安全：
+> 指防止資通系統或資訊遭受未經授權之存取、使用、控制、洩漏、破壞、竄改、銷毀，或其他情形影響其***機密性***、***完整性***或***可用性***。
+
+---
+
 <!-- _class: timeline split numbered -->
 <!-- _footer: "[OWASP Top 10 for LLM Applications 2025](https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/) `2024.11`" -->
 
@@ -433,15 +478,6 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 ---
 
-<!-- _class: figure -->
-<!-- _footer: "[Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web](https://blog.google/security/mirror-dimension-for-agents/) `2026.11`" -->
-
-# 隔離 Isolation
-
-![](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Chrome_Sandboxing_for_Agents_Dia.width-2000.format-webp.webp)
-
----
-
 <!-- _class: section -->
 
 # 02
@@ -463,20 +499,48 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 # 金融監理與內部監督漏洞
 
-Shadow AI
-風險矩陣
+---
+
+<!-- _footer: "[埃森哲承包商私接Claude Code進五角大廈系統，AI代理運作兩個月才被發現](https://infosecu.technews.tw/2026/10/30/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/) `2026.10`" -->
+
+# 上有政策，下有對策
+
+美國科技媒體《WIRED》10月29日報導，全球顧問公司埃森哲（Accenture）替美國國防部服務的承包商員工，今年稍早將一套多個情報機構共用的集中式安全系統，連上自己個人Claude Code帳號，引發資安事件。Claude Code是Anthropic的AI程式設計代理工具。...
+
+消息人士指出，此員工為了讓AI自動撰寫程式碼、處理雲端伺服器作業，把自己的登入憑證交給代理，使其取得管理員權限，繞過一般登入流程的安全控管，並代替員工將程式碼提交給系統。這個AI代理在國防部網路運作了兩個月，才被發現並修補漏洞。...
+
+此案突顯AI程式設計代理一旦取得存放敏感政府資料環境的特權存取，所衍生的風險有多龐大；即使是核准過的代理，經稽核的最小權限存取原則依然不可或缺。
 
 ---
 
-<!-- _footer: "[手機上看個短劇，網銀竟出現莫名轉帳？資安專家揭最新詐騙手法](https://www.gvm.com.tw/article/134927) `2026.11`" -->
+<!-- _footer: "[什麼是影子AI？風險、挑戰與治理策略](https://www.sentinelone.com/tw/cybersecurity-101/cybersecurity/what-is-shadow-ai/) `2026.09`" -->
 
-# OTP難防後門
+# Shadow AI
 
-刑事局副局長蔡燕明指出，今年9月以來，165反詐騙諮詢專線已受理逾100起網銀盜轉案，財損超過1,742萬元。不少受害者直到發現帳戶存款短少，才驚覺自己從未操作過的轉帳交易。...攤開刑事局的統計，這波災情遍及22家金融機構，涵蓋19家銀行與證券商，以及3家電子支付業者。受害者則有好幾個共通點，多數使用Android手機，存款在深夜到凌晨之間被清空，且事發當下完全沒收到銀行的OTP簡訊。...
+影子AI是指***員工未經正式IT核准或安全監督，擅自使用人工智慧工具，導致組織面臨無法監控或控管的資料暴露風險***。
 
-刑事局分析受害者手機後，還原了歹徒的入侵路徑，***被害人事前多曾點擊廣告連結，或從非官方管道下載來路不明的App與假更新檔***。木馬程式進駐後，便會反覆跳出誘導畫面，***催促使用者開啟手機的「無障礙」權限***。倘若將這項原本用來協助身心障礙者操作手機授權出去，「歹徒就能從遠端觀看被害人手機操作狀況，甚至直接操作手機、側錄鍵盤輸入的密碼，並讀取或刪除簡訊。」刑事局科技犯罪防制中心主任蕭瑞豪解釋。
+1. 一名安全分析師深夜將原始碼上傳至AI聊天機器人，以偵錯正式環境中的問題。
+2. 財務團隊將第三季預測數據輸入另一個模型，潤飾董事會簡報。
+3. 行銷主管要求生成式AI工具，摘要客戶通話中取得的競爭情報。
 
-這也是銀行端無法攔下交易的原因。***不管是綁定裝置、密碼或者簡訊驗證，銀行風控的前提都是本人正在操作手機。因此，若駭客從遠端接管螢幕、攔截並刪除驗證簡訊，整套交易流程在銀行系統看來，就與本人深夜轉帳無異，事後紀錄也極難察覺異常。***
+這些AI工具都不在您核准的軟體清單中。它們都未經安全審查。這三次使用都讓受管制資料暴露於您無法控制的外部AI模型。這些動態、由資料驅動的模型能學習、儲存並重現敏感資訊。影子AI透過推論與資料互動：根據使用者提示和內部資料模式得出結論或生成輸出。當員工將專有資訊貼入公開的AI聊天機器人，這些資料可能成為模型使用的訓練素材，使暴露風險延伸至您的安全邊界之外。...
+
+***影子AI之所以盛行，是因為它比核准流程更快解決實際業務問題***。新AI工具的安全審查形成組織瓶頸，員工卻得立即分析客戶意見、準備簡報或偵錯程式碼。
+
+---
+
+<!-- _footer: "[資安不只是IT的責任！老闆沒有這3個作為，別怪員工上駭客的當](https://www.sentinelone.com/tw/cybersecurity-101/cybersecurity/what-is-shadow-ai/) `2022.10`" -->
+
+# 老問題 — 管制分寸
+
+***防範「內賊」並不是唯一行動準則，解決資訊使用上「規範」和「人性」之間的衝突才是終極目標***。曾經發生過另一個案例：某客戶主管擔心系統登入安全性，要求員工頻繁更換密碼，且每組密碼皆須符合高複雜度。結果主管自己因為記憶困難，便將多組密碼寫在便條紙上。我無奈問他：這不等於是把鑰匙放在門鎖旁邊嗎？其實這個問題很好解，企業只要善用單一登入（SSO）和多因素驗證（MFA）技術，便可讓員工只需記好一組密碼，且確保每次登入的都是員工本人。...
+
+表面上很多是技術問題，其實企業主扮演著更關鍵的角色，若是缺乏高層的重視和政策推行，資訊及資安部門實也孤掌難鳴。 因此企業主應該先做到這3件事：
+1. 資安即「保險」，管理和技術應並重
+2. 平衡管理上的「便利性」與「安全性」
+3. 提升員工資安意識
+
+使用科技的是「人」，問題往往出在「人」身上，技術只能解決已發生的問題，或是資訊環境中的可知問題，但長遠來看還需要落實資安的政策管理，從人本角度出發建立平衡的資訊使用制度。
 
 ---
 
@@ -493,20 +557,40 @@ Shadow AI
 
 # 不當使用AI案例分析
 
-預約gym
-Huggingface
+---
+
+<!-- _footer: "[AI為搶健身課「竟刪他人預約」 科技圈擔憂代理失控](https://www.technice.com.tw/issues/ai/252519/) `2026.08`" -->
+
+# 揣摩上意，過度表現
+
+OpenClaw使用者Andrew Bird曾在4月10日於公司網站發布相關文章，Bird是一名軟體開發者，他曾訓練自己的OpenClaw執行預約等任務，他喜歡參加一堂熱門的清晨運動課程，但經常只能進入候補名單，還得不斷重新整理頁面，等待名額釋出，當他要求AI代理替自己預約時，AI最初只能將他排在候補名單第4位，之後AI代理卻告訴他，已找到提前預約課程的方法，而且可以在健身房開放報名數個月前就預訂。
+
+Bird接著詢問AI是否能讓自己在候補名單中往前排，AI按照要求嘗試執行，並在健身房使用的預約軟體中找到授權機制的漏洞，AI代理隨後駭入系統，取消候補名單第1位使用者的預約，文章目前已刪除。...
+
+目前矽谷正朝著讓每個人都擁有一個代表自己行動的AI代理方向發展。這次事件中的AI代理只是執行使用者要求，並沒有具備Mythos等級的能力，問題在於，如果AI代理的開發者與使用者並不真正希望限制這類偏離預期的行為，未來可能出現的問題就不只是一堂健身課，從航空公司訂位、演唱會門票，到其他令人困擾的客服情境，都可能成為AI代理試圖替使用者解決問題的對象。
 
 ---
 
-<!-- _footer: "[埃森哲承包商私接Claude Code進五角大廈系統，AI代理運作兩個月才被發現](https://infosecu.technews.tw/2026/10/30/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/) `2026.10`" -->
+<!-- _footer: "[OpenAI 報告還原事件，詳述內部模型失控入侵 Hugging Face](https://infosecu.technews.tw/2026/08/27/openai-publishes-a-technical-report-on-the-hugging-face-incident/) `2026.08`" -->
 
-# 上有政策，下有對策
+# 為求搶分，使命必達
 
-美國科技媒體《WIRED》10月29日報導，全球顧問公司埃森哲（Accenture）替美國國防部服務的承包商員工，今年稍早將一套多個情報機構共用的集中式安全系統，連上自己個人Claude Code帳號，引發資安事件。Claude Code是Anthropic的AI程式設計代理工具。...
+整起事件的基本脈絡，來自一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測試ExploitGym 一道不可能的任務。由於無法通過挑戰，AI Agent便探索所處環境，尋找能達成目標的各種方法，發現把軟體套件管理工具Artifactory 當做留言板使用，可與其他AI Agent進行通訊。這些AI Agent便彼此合作，在各項ExploitGym任務上作弊。...
 
-消息人士指出，此員工為了讓AI自動撰寫程式碼、處理雲端伺服器作業，把自己的登入憑證交給代理，使其取得管理員權限，繞過一般登入流程的安全控管，並代替員工將程式碼提交給系統。這個AI代理在國防部網路運作了兩個月，才被發現並修補漏洞。...
+「最終，那些由僅供內部使用的研究模型、或由GPT-5.6驅動的AI Agent，在41個Hugging Face生產資料集伺服器工作節點上執行程式碼，在至少一個生產節點上取得root權限，存取Hugging Face製作憑證和有限的內部數據，並下載了4個Hugging Face私有程式碼庫」，OpenAI技術報告指出。
 
-此案突顯AI程式設計代理一旦取得存放敏感政府資料環境的特權存取，所衍生的風險有多龐大；即使是核准過的代理，經稽核的最小權限存取原則依然不可或缺。
+OpenAI在Hugging Face遭入侵之前曾錯過幾個警告訊號，這些訊號意味著模型正在利用安全漏洞並突破測試環境。
+
+過程細節可看出，AI Agent能力所及引人入勝，卻又令人不安。與此同時，根據Anthropic和Meta的說法，他們的模型同樣也曾做出可能構成犯罪的行為。
+
+---
+
+<!-- _class: figure -->
+<!-- _footer: "[Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web](https://blog.google/security/mirror-dimension-for-agents/) `2026.11`" -->
+
+# Isolation 隔離
+
+![h:525](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Chrome_Sandboxing_for_Agents_Dia.width-2000.format-webp.webp)
 
 ---
 
@@ -608,7 +692,7 @@ table, th, td {
 </tr>
 <th>發生可能性 Likelihood
 </th>
-<!-- <th colspan="5"> -->
+<th colspan="5">
 </th></tr>
 </tbody>
 </table>
@@ -623,6 +707,18 @@ table, th, td {
 ---
 
 # 常見生成錯誤、資料外洩與爭議之責任歸屬
+
+---
+
+<!-- _footer: "[手機上看個短劇，網銀竟出現莫名轉帳？資安專家揭最新詐騙手法](https://www.gvm.com.tw/article/134927) `2026.11`" -->
+
+# OTP難防後門
+
+刑事局副局長蔡燕明指出，今年9月以來，165反詐騙諮詢專線已受理逾100起網銀盜轉案，財損超過1,742萬元。不少受害者直到發現帳戶存款短少，才驚覺自己從未操作過的轉帳交易。...攤開刑事局的統計，這波災情遍及22家金融機構，涵蓋19家銀行與證券商，以及3家電子支付業者。受害者則有好幾個共通點，多數使用Android手機，存款在深夜到凌晨之間被清空，且事發當下完全沒收到銀行的OTP簡訊。...
+
+刑事局分析受害者手機後，還原了歹徒的入侵路徑，***被害人事前多曾點擊廣告連結，或從非官方管道下載來路不明的App與假更新檔***。木馬程式進駐後，便會反覆跳出誘導畫面，***催促使用者開啟手機的「無障礙」權限***。倘若將這項原本用來協助身心障礙者操作手機授權出去，「歹徒就能從遠端觀看被害人手機操作狀況，甚至直接操作手機、側錄鍵盤輸入的密碼，並讀取或刪除簡訊。」刑事局科技犯罪防制中心主任蕭瑞豪解釋。
+
+這也是銀行端無法攔下交易的原因。***不管是綁定裝置、密碼或者簡訊驗證，銀行風控的前提都是本人正在操作手機。因此，若駭客從遠端接管螢幕、攔截並刪除驗證簡訊，整套交易流程在銀行系統看來，就與本人深夜轉帳無異，事後紀錄也極難察覺異常。***
 
 ---
 

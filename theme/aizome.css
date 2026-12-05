@@ -551,7 +551,7 @@ section.dense {
   --body-top: 116px;
 }
 
-section.dense h1:first-of-type { font-size: 30px; }
+/*section.dense h1:first-of-type { font-size: 30px; }*/
 section.dense table {
   display: table;
   width: 100%;
