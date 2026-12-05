@@ -46,6 +46,13 @@ title: 當金融遇見AI
 
 ---
 
+<!-- _class: figure no-title -->
+<!-- _footer: "Image by [RCraig09](https://commons.wikimedia.org/wiki/File:20250202_%22AI%22_(search_term)_on_Google_Trends.svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons `2026.01`" -->
+
+![h:600](https://upload.wikimedia.org/wikipedia/commons/c/cb/20250202_%22AI%22_%28search_term%29_on_Google_Trends.svg)
+
+---
+
 <!-- _class: section -->
 
 # 01
@@ -70,12 +77,251 @@ Agent
 
 ---
 
+<!-- _class: figure -->
+<!-- _footer: "[生成對抗網路到底在GAN麻？](https://medium.com/@hiskio/%E7%94%9F%E6%88%90%E5%B0%8D%E6%8A%97%E7%B6%B2%E8%B7%AF%E5%88%B0%E5%BA%95%E5%9C%A8gan%E9%BA%BB-f149efb9eb6b) `2019.04`" -->
+
+# AI名詞交織關係
+
+![h:525](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*gbpALjvkwADyTln2FN-Khg.png)
+
+---
+
+<!-- _class: media media-right ratio-1x1 -->
+<!-- _footer: "[Artificial intelligence in chronic kidney disease management: a scoping review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11984408/) `2025.03`" -->
+
+# AI名詞交織關係（續）
+
+- ![](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ade6/11984408/7f62833f9aa5/thnov15p4566g001.jpg)
+- Glossary
+
+  - Artificial Intelligence (AI) 人工智慧
+  - Machine Learning (ML) 機器學習
+  - Deep Learning (DL) 深度學習
+  - ***Generative AI (GenAI)<br>生成式AI***
+  - ***Large Language Model (LLM)<br>大型語言模型***
+  - ***Natural Language Processing (NLP)<br>自然語言處理***
+
+---
+
+<!-- _class: screen-flow-->
+<!-- _footer: "Image by [3D Icons](https://3dicons.co/explore)" -->
+
+# Iteration of Machine Learning (ML)
+
+1. ![h:300](https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5cc402-magic-trick/front/400/clay.webp)
+
+   **Train 訓練**
+
+   AI service provider
+   Content creator
+2. ![h:300](https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a0330a-explorer/front/400/clay.webp)
+
+   **Evaluate 評估**
+
+   AI service provider
+3. ![h:300](https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/744cc0-rocket/front/400/clay.webp)
+
+   **Deploy 佈署**
+
+   AI service provider
+   End user
+
+AI service provider: Anthropic / OpenAI / Alphabet
+End user: including content creator
+
+---
+
+<!-- _class: figure cards -->
+<!-- _footer: "[Generative and Discriminative Models](https://learnopencv.com/generative-and-discriminative-models/) `2021.05`" -->
+
+<style scoped>
+ul {
+  font-size: 0.9em;
+}
+</style>
+
+# Generative AI
+
+![h:300](https://learnopencv.com/wp-content/uploads/2020/10/gen_disc_model-1.jpg)
+
+- **Generative Modelling**
+
+  - Producing a realistic dog or a cat image
+  - Generate new samples from what has already been distributed in the training data
+- **Discriminative Modelling**
+
+  - Classifying an image as a dog or a cat
+  - Object detection, semantic / panoptic segmentation, regression problems, and language modelling
+
+---
+
+<!-- _class: figure -->
+<!-- _footer: "[AI Is a 5-Layer Cake](https://blogs.nvidia.com/blog/ai-5-layer-cake/) `2026.03`" -->
+
+# 業界關鍵角色
+
+![](https://blogs.nvidia.com.tw/wp-content/uploads/sites/19/2026/02/2-JHH-CES2026-FullStack.jpg)
+
+---
+
+pre-training
+Nvidia 5 layers of AI players
+
+---
+
 # 最新AI應用及發展軌跡
 
 AlphaGo
 ChatGPT
 AlphaFold
 質數證明之戰
+
+---
+
+<!-- _class: timeline horizontal -->
+<!-- _footer: "[The History of AI: A Timeline of AI](https://www.coursera.org/articles/history-of-ai) `2026.11`" -->
+
+# Brief Histroy 歷史小教室
+
+1. **1950s**
+
+   Alan Turing: 
+   the Turing test
+2. **1960s - 1970s**
+
+   ELIZA: 
+   1st chatbot
+3. **1980s - 1990s**
+
+   Deep Blue: 
+   chess-playing program
+4. **2000 - 2015**
+
+   Siri / Alexa: 
+   virtual assistant + NLP
+5. **2016**
+
+   AlphaGo:
+   go-playing program
+6. **2020 -**
+
+   GPT-3: 
+   GenAI
+
+---
+
+<!-- _footer: "[AlphaGo戰勝李世石：人類向右 機器向左](https://www.bbc.com/ukchina/trad/ugc_column/2016/03/160316_ugc_col_alphago_human) `2016.03`" -->
+
+# AI震撼登場 — 攻克遊戲界聖杯
+
+為期數天的人機圍棋大戰，最終以AlphaGo 4比1的勝利拉下帷幕。回想比賽之前，李世乭其實被很多人看好，畢竟是世界頂尖九段高手而且還曾經贏了14個冠軍。而最終李世乭只是憑借機器的重大失誤而扳回一局，AlphaGo的強大特別是大局觀令很多職業選手震驚。...
+
+圍棋是迄今為止人類發明的最複雜的遊戲。在小小的19乘19的棋盤上，雙方各持黑白，輪流下子，只要一方將另一方子圍住就可以吃掉。國際象棋只有64個格子，而圍棋卻有361個格子，其策略選取的複雜度已經加大了好幾十個量級。而圍棋的難度更在於，在看似簡單的遊戲規則裏面，每一步的變化加上「打劫」等特殊規則所產生的運算複雜度是天文數字量級的。...
+
+1997年IBM的深藍打敗了國際象棋世界冠軍卡斯帕羅夫。2011年IBM的Watson在智力問答電視比賽中徹底打敗兩名世界冠軍。短短不到幾年的時間，人工智慧又攻破了幾乎永遠不可能被攻破的領域——圍棋。如果說，相比1997年IBM深藍的暴力博弈樹遍歷而言，深藍的勝利只是硬體速度的勝利和計算機的勝利。AlphaGo今天的勝利才真正是人工智慧的勝利，它標誌著真正人工智慧的時代已經開啟。
+
+---
+
+<!-- _footer: "[AI破解生命密碼！AlphaFold 3揭開蛋白質折疊的終極謎團](https://pansci.asia/archives/377917) `2024.10`" -->
+
+# 圍棋 :arrow_right: 生物化學
+
+1994年開始，有個名為CASP的蛋白質結構預測競賽，人稱「蛋白質領域的奧運」，每兩年舉辦一次，主辦方會公布胺基酸序列，讓全球頂尖團隊設法用演算法去預測蛋白質結構。
+
+然而，長久以來，CASP的預測準確率始終在 ***40%*** 左右徘徊，進展緩慢。直到2018年，...DeepMind團隊帶著AI模型AlphaFold首次參加CASP13競賽。結果一鳴驚人，準確率提升到將近 ***60%*** 。不過，距離90%的實證等級準確度仍有不小的差距，團隊一度陷入瓶頸。後來，數學物理博士Jumper加入團隊。Jumper對蛋白質理論模擬很有興趣，他與Hassabis利用Google Transformer的架構重新改造出AlphaFold2。...
+
+2020年，脫胎換骨的AlphaFold2再次參加CASP14競賽。結果讓整個生物化學界為之震撼：AlphaFold2的預測準確率達到了驚人的 ***90%*** 左右，已經可以和費時費力的X光繞射結果相媲美。
+
+CASP的創辦人當場宣布：挑戰，結束了。
+
+---
+
+<!-- _footer: "[1萬個AI代理解開90年數學難題！OpenAI為何反遭學者控「搶研究」？](https://www.bnext.com.tw/article/92182/openai-navier-stokes-proof-buckmaster-dispute) `2026.09`" -->
+
+# 人機協作之攔胡？
+
+OpenAI在9月8日宣布，內部AI模型提出了困擾數學界約90年的Navier-Stokes難題的證明。但這項成果隨即引發爭議：一名紐約大學教授質疑，OpenAI聽到他們的研究進展後，投入大量算力搶先完成，協商時還要求排除他的合作者，並說出「你為什麼要毀掉自己的職涯？」
+
+OpenAI否認曾直接查看兩人的未公開研究，也否認為了解題而存取特定使用者資料。不過，公司表示，無法完全排除兩人使用產品時留下的去識別化資料，曾幫助改進模型。
+
+這次爭議的核心因此有兩個：***AI是否真的跨過了重要的數學門檻***？***研究者把未公開成果交給AI協助時，會不會反而幫助提供工具的公司搶先一步***？...
+
+陶哲軒（Terence Tao）在Mathstodon提出的擔憂是，即使只是研究進展的傳聞，也可能引來大量AI算力搶先完成。長此以往，研究者可能更不願分享有前景的方向。Buckmaster則認為，比署名爭議更值得討論的，是***數學家與AI合作的能力已經走到哪裡***。當過去可能耗費多年心力的研究，能在更短時間內完成，如何培養學生、分配功勞，以及判斷什麼研究值得投入，都需要重新討論。
+
+---
+
+<!-- _footer: "[當AI跑得比人類理解更快：Claude攻克黎曼猜想後，職場與教育該如何避險？](https://www.thenewslens.com/article/271420) `2026.12`" -->
+
+# 數學作為最後堡壘？
+
+2026年11月，數學界出現一項引人注目的發展。任職於AI公司Anthropic的數學家Levent Alpöge表示，他與AI模型Claude合作，找到了黎曼猜想的證明。這項提出於1859年的數學猜想，長期被視為數學界最重要、也最難解決的問題之一。
+
+這次工作的特殊之處，不只是AI參與了高難度數學研究，更在於證明以Lean程式語言寫成，整個程式庫約有1700萬行。11月21日，Lean FRO與Mathlib Initiative發表聯合聲明，表示已確認命題與證明均正確，並對這項成果有充分信心。換句話說，這不是單憑研究者宣稱成功，而是經過形式化工具與相關社群的檢查。
+
+然而，這項成果也帶出一個更深層的問題：如果機器已經能產生並驗證人類難以完整理解的複雜成果，我們應該如何判斷它的可靠性？又該如何準備一個AI可能快速改變工作與教育環境的未來？...
+
+此外，形式化驗證通過，也不代表千禧年獎的所有程序已經完成。依照克雷數學研究所的規定，提出的解答必須先在符合資格的刊物發表，發表後至少經過兩年，並獲得全球數學界普遍接受，研究所才會考慮是否授獎。
+
+---
+
+<!-- _footer: "[有民眾透過AI學會架設自動化網路攻擊系統，高雄警方破案示警網路犯罪門檻降低](https://www.ithome.com.tw/news/180317) `2026.11`" -->
+
+# 武器遍地，烽火連天
+
+高雄市刑警大隊指出，警方在網路巡邏期間，發現有人在暗網販售臺灣、香港及泰國等地的個人資料，經過科技偵查及多方資料比對，鎖定林姓男子涉有重嫌，隨即報請高雄地方檢察署檢察官指揮偵辦，並與刑事警察局科技犯罪防制中心成立專案小組，共同追查。
+
+經過警方深入調查後發現，林男***利用AI學會相關技術，再整合電腦設備與雲端儲存服務，建立自動化網路攻擊系統，藉此入侵網站後臺，取得資料庫中的會員及客戶個資，並在網路上向不特定人士販售資料牟利***。專案小組經過蒐證後，於10月前往高雄市鳳山區執行搜索，查扣高階電腦設備、雲端儲存設備及網路交換器等證物，並將林男移送高雄地方檢察署偵辦。
+
+高雄市刑警大隊以此案向大眾示警，由於***生成式AI的普及大幅降低程式撰寫、自動化及資料分析的技術門檻，也可能遭不法分子用於網路犯罪***。不過，針對這起案件，警方尚未公布林男使用的AI工具、攻擊系統的具體運作方式，以及遭入侵網站的弱點，因此無法確認AI是否直接參與實際攻擊。高雄市刑警大隊長鄢志豪也提醒，各機關、企業及網站經營者應定期更新系統，執行資安健檢、滲透測試及弱點掃描，並妥善加密及備份重要資料。民眾若發現個資疑似外洩或帳號異常登入，應立即變更密碼並啟用多因子驗證，降低後續遭冒用及詐騙的風險。
+
+---
+
+<!-- _footer: "[駭客不只偷資料！2026年全球資安危機升溫　從超市、學校到血庫都成網攻目標](https://dq.yam.com/post/17087) `2026.11`" -->
+
+# 當資安風險成為日常
+
+過去談到網路攻擊，多數人可能最先會聯想到帳號被盜、資料外洩或是企業受到勒索軟體攻擊。然而，近年駭客攻擊的影響早就不僅限於網路世界，而是逐漸波及民眾的日常生活。
+
+放眼2026年，從歐洲多國***超市冰箱系統***遭駭導致食品變質、美國***教育平台***遭攻擊影響學生考試、***加密貨幣***遭竊、日本多家***企業***接連傳出***資料***外洩，連法國***血漿冷藏機構***也成為攻擊目標。
+
+這些事件讓網路攻擊不再只是螢幕另一端的資安警訊，而是變成空蕩蕩的超市貨架、被迫延期的期末考，甚至是攸關病患性命的血袋。原本看似遙遠的網路威脅，如今已近在眼前。...
+
+回顧今年出現的多起網路攻擊事件，雖然未必是同一組織犯案，攻擊手法與目的也不盡相同，但卻顯示攻擊者的目標不再只是竊取資料或勒索金錢，也可能透過入侵平台與系統直接干擾現實生活。
+
+隨著AI技術快速發展，駭客也開始利用AI進一步尋找軟體漏洞、擴大攻擊規模。英國國家網路安全中心（National Cyber Security Centre）主任Richard Horne便警告，犯罪份子與部分國家正利用AI逐步擴大網路行動規模，***電力***、***供水***等攸關***民生的關鍵基礎設施***未來也可能面臨攻擊威脅。
+
+---
+
+<!-- _footer: "[法學教授請AI助教修改講義頁碼，午餐回來被Claude刪掉整年筆記與課綱](https://www.4gamers.com.tw/news/detail/83173/claude-ai-deletes-professor-year-long-lecture-notes-by-accident) `2026.11`" -->
+
+# 論老派權限控管之必要
+
+美國憲法領域知名學者、芝加哥大學法學院教授William Baude日前分享一起AI操作失誤事件，他請Anthropic旗下Claude協助更新舊版憲法法律講義的頁碼，在吃完午餐回來後，卻發現Claude刪掉整整一年的課堂筆記，連目前學期使用的課程大綱也一併遭到刪除。
+
+Baude於11月6日發文描述事件經過，附Claude承認錯誤的對話截圖。Claude在回覆中表示：「我不小心刪掉你的2026年秋季期末教學大綱（Fall 2026 FINAL syllabus .doc）和所有位於最上層的Class N 2023課堂筆記，而且這些檔案還沒恢復。」
+
+Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修改講義內容，簡單來說就是AI幫倒忙，但還沒等到使用者抓包就先自己認錯了，還沒執行補救措施，它接著詢問Baude能否透過Dropbox還原刪除的檔案，或是否需要自己嘗試復原。
+
+與一般聊天機器人不同，部分AI代理工具（AI Agent）具備直接操作電腦的能力，例如開源AI助理OpenClaw，使用者可將其部署在本機，並依照授權設定存取電腦檔案、修改文件，甚至執行系統指令，操作時一旦判斷失誤或權限設定不當，就可能造成重要資料遭到刪除或覆寫。
+
+---
+
+<!-- _class: cards -->
+<!-- _footer: "[什麼是資訊安全？](https://www.cloudflare.com/zh-tw/learning/security/what-is-information-security/)" -->
+
+# CIA Triad 資安鐵三角
+
+資訊安全依賴三個基本原則。這些核心原則是「CIA」三要素——資料的機密性、完整性和可用性。
+
+- **機密性（Confidentiality）**
+
+  指***資料的隱私性***。目標是保護敏感和機密資訊免遭未經授權的存取。相關工具包括加密、存取控制和資料丟失預防。
+- **完整性（Integrity）**
+  
+  指***資訊的準確性和可靠性***。旨在防止未經授權的篡改或修改。檔案權限、身分管理和稽核追蹤等工具有助於確保資料的完整性。
+- **可用性（Availability）**
+  
+  指***資訊的可用性***。旨在確保資訊系統可用且可存取，避免代價高昂的停機或中斷。保護措施包括系統更新、災難復原方案和業務連續性方案。
 
 ---
 
@@ -218,6 +464,7 @@ AlphaFold
 # 金融監理與內部監督漏洞
 
 Shadow AI
+風險矩陣
 
 ---
 
@@ -263,6 +510,111 @@ Huggingface
 
 ---
 
+<!-- _class: dense -->
+<!-- _footer: "Table from [Risk Matrix](https://en.wikipedia.org/wiki/Risk_matrix) via [Wikipedia](https://en.wikipedia.org)" -->
+
+<style scoped>
+table, th, td {
+  border: 1px solid white;
+  border-collapse: collapse;
+}
+</style>
+
+# Risk Matrix 風險矩陣
+
+<table class="wikitable" align="center">
+<tbody><tr>
+<th rowspan="2">
+</th>
+<th colspan="5">嚴重程度 Harm severity
+</th></tr>
+<tr>
+<td style="text-align:center">極低<br>Minor
+</td>
+<td style="text-align:center">低<br>Marginal
+</td>
+<td style="text-align:center">中度<br>Moderate
+</td>
+<td style="text-align:center">顯著<br>Critical
+</td>
+<td style="text-align:center">災難性<br>Catastrophic
+</td></tr>
+<tr>
+<td style="text-align:right">確定會 Certain&nbsp;
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td>
+<td data-sort-value="K4" style="background:#fc8;vertical-align:middle;text-align:center;" class="table-depends">High
+</td>
+<td data-sort-value="K4" style="background:#fc8;vertical-align:middle;text-align:center;" class="table-depends">High
+</td>
+<td data-sort-value="K5" style="background:#faa;vertical-align:middle;text-align:center;" class="table-failure">Extreme
+</td>
+<td data-sort-value="K5" style="background:#faa;vertical-align:middle;text-align:center;" class="table-failure">Extreme
+</td></tr>
+<tr>
+<td style="text-align:right">很有可能 Likely&nbsp;
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td>
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td>
+<td data-sort-value="K4" style="background:#fc8;vertical-align:middle;text-align:center;" class="table-depends">High
+</td>
+<td data-sort-value="K4" style="background:#fc8;vertical-align:middle;text-align:center;" class="table-depends">High
+</td>
+<td data-sort-value="K5" style="background:#faa;vertical-align:middle;text-align:center;" class="table-failure">Extreme
+</td></tr>
+<tr>
+<td style="text-align:right">可能 Possible&nbsp;
+</td>
+<td data-sort-value="K2" style="background:#cfc;vertical-align:middle;text-align:center;" class="table-yes2">Low
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td>
+<td data-sort-value="K4" style="background:#fc8;vertical-align:middle;text-align:center;" class="table-depends">High
+</td>
+<td data-sort-value="K4" style="background:#fc8;vertical-align:middle;text-align:center;" class="table-depends">High
+</td></tr>
+<tr>
+<td style="text-align:right">不太可能 Unlikely&nbsp;
+</td>
+<td data-sort-value="K2" style="background:#cfc;vertical-align:middle;text-align:center;" class="table-yes2">Low
+</td>
+<td data-sort-value="K2" style="background:#cfc;vertical-align:middle;text-align:center;" class="table-yes2">Low
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td>
+<td data-sort-value="K4" style="background:#fc8;vertical-align:middle;text-align:center;" class="table-depends">High
+</td></tr>
+<tr>
+<td style="text-align:right">罕見 Rare&nbsp;
+</td>
+<td data-sort-value="K2" style="background:#cfc;vertical-align:middle;text-align:center;" class="table-yes2">Low
+</td>
+<td data-sort-value="K2" style="background:#cfc;vertical-align:middle;text-align:center;" class="table-yes2">Low
+</td>
+<td data-sort-value="K2" style="background:#cfc;vertical-align:middle;text-align:center;" class="table-yes2">Low
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td>
+<td data-sort-value="K3" style="background:#fe8;vertical-align:middle;text-align:center;" class="table-partial">Medium
+</td></tr>
+</tr>
+<th>發生可能性 Likelihood
+</th>
+<!-- <th colspan="5"> -->
+</th></tr>
+</tbody>
+</table>
+
+---
+
 # 近期司法實務判決趨勢
 
 中央銀行人工智慧應用內控管理要點
@@ -300,6 +652,8 @@ AI Agent = 代理「人」？
 ---
 
 # 瓶頸位移？卡在新的地方
+
+Human in the loop :vs: human being the bottleneck
 
 > 換言之，如果你們公司的流程沒有改、主管的支持系統沒有改、角色分工沒有改、交接方式沒有改、決策的規則沒有改，那你導入AI，其實就只是把工作流程裡的瓶頸，更快地推到下一關而已。而在大多數的企業裡，這個下一關，往往就是下游的接手者。最後只是讓瓶頸爆炸，而沒能真正解決問題。
 > ...
@@ -1268,7 +1622,8 @@ $$
 
 ---
 
-<!-- _class: closing -->
+<!-- _class: cover -->
+<!-- _footer: "Image by [Fiona](https://unsplash.com/photos/a-blue-bench-sitting-on-top-of-a-white-floor-nsecYrdEe8s)" -->
 
 <style scoped>
 ul {
@@ -1276,9 +1631,10 @@ ul {
 }
 </style>
 
-# Powered By 以上
+![bg](https://images.unsplash.com/photo-1721368315201-690a8f533dda)
 
-Github・[iunn-sh/when-finance-met-ai](https://github.com/iunn-sh/when-finance-met-ai) ![GitHub License](https://img.shields.io/github/license/iunn-sh/when-finance-met-ai?style=flat-square) ![Made by Human](https://img.shields.io/badge/made_by-human-orange?style=flat-square)
+# Powered By 以上
+## Github・[iunn-sh/when-finance-met-ai](https://github.com/iunn-sh/when-finance-met-ai) <br>![GitHub License](https://img.shields.io/github/license/iunn-sh/when-finance-met-ai?style=flat-square) ![Made by Human](https://img.shields.io/badge/made_by-human-orange?style=flat-square)
 
 - Framework・[marp-team/marp-cli](https://github.com/marp-team/marp-cli)
 - Theme・[ymho/aizome](https://github.com/ymho/aizome)
