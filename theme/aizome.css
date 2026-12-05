@@ -164,6 +164,10 @@ section::after {
   bottom: 22px;
 }
 
+section footer {
+  font-size: 15px;
+}
+
 section h1:first-of-type {
   position: absolute;
   top: var(--title-top);

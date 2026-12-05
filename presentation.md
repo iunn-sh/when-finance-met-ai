@@ -7,9 +7,9 @@ title: 當金融遇見AI
 
 <!-- 資料全體の配色は冒頭のthemeを変更：aizome / aizome-aonibi / aizome-murasaki / aizome-kohaku / aizome-sumi。 -->
 <!-- _class: cover -->
-<!-- _footer: "Image by [Maxim Berg](https://unsplash.com/photos/a-blue-and-white-swirl-on-a-light-blue-background-dv1pLjQqVmw)" -->
+<!-- _footer: "Image by [Fiona](https://unsplash.com/photos/a-blue-bench-sitting-on-top-of-a-white-floor-1r5Xss8AuRA)" -->
 
-![bg](https://images.unsplash.com/photo-1680792563719-288027b2a090)
+![bg](https://images.unsplash.com/photo-1721368322826-55336d912c2a)
 
 # 當金融遇見AI
 
