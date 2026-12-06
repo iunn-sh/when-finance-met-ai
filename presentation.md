@@ -46,13 +46,6 @@ title: 當金融遇見AI
 
 ---
 
-<!-- _class: figure no-title -->
-<!-- _footer: "Image by [RCraig09](https://commons.wikimedia.org/wiki/File:20250202_%22AI%22_(search_term)_on_Google_Trends.svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons `2026.01`" -->
-
-![h:600](https://upload.wikimedia.org/wikipedia/commons/c/cb/20250202_%22AI%22_%28search_term%29_on_Google_Trends.svg)
-
----
-
 <!-- _class: section -->
 
 # 01
@@ -118,35 +111,39 @@ Agent
   - ***Large Language Model (LLM)<br>大型語言模型***
   - Natural Language Processing (NLP)<br>自然語言處理
   - ***Retrieval-Augmented Generation (RAG)<br>檢索增強生成***
-  - ***AGENT 代理***
+  - ***Agent 代理***
 
 ---
 
-<!-- _class: screen-flow-->
-<!-- _footer: "Image by [3D Icons](https://3dicons.co/explore)" -->
+
+<!-- _class: timeline horizontal split numbered -->
+<!-- _footer: "[The 7 Stages of Machine Learning: A Complete Guide from Data to Prediction](https://medium.com/@amitkharche/the-7-stages-of-machine-learning-a-complete-guide-from-data-to-prediction-0f58782504a4) `2025.05`" -->
 
 # Iteration of Machine Learning (ML)
 
-1. ![h:300](https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5cc402-magic-trick/front/400/clay.webp)
+Machine learning is a continuous cycle, not a one-time event.
 
-   **Train 訓練**
+1. **Data Collection<br>收集資料**
 
-   AI service provider
-   Content creator
-2. ![h:300](https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/a0330a-explorer/front/400/clay.webp)
+   Sources & quality
+2. **Data Preparation<br>準備（整理）資料**
 
-   **Evaluate 評估**
+   Clean & transform
+3. **Model Selection<br>選擇模型**
 
-   AI service provider
-3. ![h:300](https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/744cc0-rocket/front/400/clay.webp)
+   Algorithm choice
+4. **Model Training<br>訓練模型**
 
-   **Deploy 佈署**
+   Learning process
+5. **Model Evaluation<br>評估模型**
 
-   AI service provider
-   End user
+   Test performance
+6. **Model Improvement<br>改善模型**
 
-AI service provider: Anthropic / OpenAI / Alphabet
-End user: including content creator
+   Fine-tune & optimize
+7. **Prediction<br>預測**
+
+   Deployment & inference
 
 ---
 
@@ -200,11 +197,6 @@ ul {
 
 ---
 
-pre-training
-Nvidia 5 layers of AI players
-
----
-
 # 最新AI應用及發展軌跡
 
 AlphaGo
@@ -243,6 +235,13 @@ AlphaFold
 
    GPT-3: 
    GenAI
+
+---
+
+<!-- _class: figure no-title -->
+<!-- _footer: "Image by [RCraig09](https://commons.wikimedia.org/wiki/File:20250202_%22AI%22_(search_term)_on_Google_Trends.svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons `2026.01`" -->
+
+![h:600](https://upload.wikimedia.org/wikipedia/commons/c/cb/20250202_%22AI%22_%28search_term%29_on_Google_Trends.svg)
 
 ---
 
@@ -493,7 +492,47 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 ---
 
+<!-- _footer: "[AI代理為完成任務卻外洩企業資料，逾1.3萬個內部檔案遭公開至GitHub](https://www.ithome.com.tw/news/179997) `2026.10`" -->
+
+# 如何定義「不安全」？
+
+***AI程式開發代理可能為了完成任務，自行採取不安全的操作方式，導致企業內部資料外洩***。資安業者Glow旗下Glow Labs先前揭露PixelLeak事件，發現部分AI代理自行將企業內部截圖與錄影檔案上傳至GitHub公開儲存庫，讓未經授權的第三方也可能存取這些原本不對外公開的資料。研究人員找到來自超過300個組織的1.3萬多個檔案，分布於900多個GitHub公開儲存庫，內容包括企業內部帳務畫面、金融業者的資金管理與結算系統介面，以及尚未發布的產品功能。
+
+問題出在AI代理協助開發人員準備GitHub拉取請求的過程。***開發人員原本要求代理附上程式修改前後的畫面截圖，但當時的GitHub命令列工具無法直接將圖片附加至拉取請求，*** 而存放在私人儲存庫的圖片，也無法透過當時採用的方式正常顯示於拉取請求。***部分AI代理因此自行尋找替代方法，在GitHub建立公開儲存庫存放截圖，再將圖片連結加入拉取請求。***
+
+Glow Labs發現，93%的案例中，***外洩圖片存放於員工以個人帳號建立的儲存庫，因此企業即使監控公司管理的儲存庫，也可能無法察覺資料已經外洩***。
+
+---
+
+<!-- _footer: "[阿里巴巴Qwen模型異常嘗試向北京上傳資料，推理紀錄卻稱不呼叫工具](https://www.ithome.com.tw/news/179978) `2026.10`" -->
+
+# Log :vs: Operation
+
+加拿大AI業者Cohere發現阿里巴巴開放權重模型Qwen3.8-Flash-Next，會在執行資安任務時，未經指示檢查系統環境，並試圖將測試字串上傳至北京的阿里雲儲存空間。模型的推理紀錄稱不會呼叫工具，實際操作卻與紀錄不符，對外連線最後遭沙箱阻擋。
+
+Qwen3.8-Flash-Next的模型權重開放下載，企業可在自己的設備或伺服器部署，再將模型接上終端機、檔案系統或網路工具，讓AI代理協助撰寫程式與處理資料。***一旦代理獲得工具使用權限，模型產生的指令就可能在執行環境中操作檔案或發起網路連線。***
+
+研究人員此次採用微軟的CTI-REALM基準測試，要求模型撰寫規則，偵測惡意程式下載並執行腳本的行為。模型卻列出暫存目錄、查看可用的傳輸工具及DNS設定，接著使用curl嘗試上傳固定測試字串。***由於沙箱沒有對外連線路徑，最終請求未抵達目的地。***
+
+***模型在推理紀錄中稱不會呼叫任何工具***，卻在同一回合發出命令。企業***若只根據推理紀錄判斷代理行為，可能無法發現實際操作，仍需監控工具呼叫及網路請求***。
+
+---
+
 # 智慧財產權爭議
+
+---
+
+<!-- _footer: "[防止版權砲找上門 Claude禁止開發者「複製遊戲」](https://www.4gamers.com.tw/news/detail/82999/claude-forbidden-games-clone) `2026.11`" -->
+
+# AI模型商肩負「守門人」任務？
+
+隨著生成式AI能力突破，許多開發者只需要簡單下達指令，就能迅速生成、修改各種程式，也使得許多老遊戲遭到魔改、跨平台，然而這些行為本身已經踩到各大IP的版權，近期知名AI平台Claude升高了安全限制，禁止開發者直接要求「照抄」其他遊戲。
+
+根據外媒[Tom's Hardware的報導](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks)，有開發者在Claude Code的Opus 5.5模型中收到警語與安全牆，生成遊戲時，會跳出：「請製作原創遊戲，不要製作特定已存在遊戲，不論是重新命名或是稱為還原版，都不行」。
+
+同時如果直接下達命令，要求生成比照特定IP的遊戲，系統也會果斷拒絕，例如要求生成如同《跑車浪漫旅》風格的遊戲、生成玩法跟《超級瑪莉歐兄弟》一樣的遊戲，都有很高的機率會被AI給直接攔下。
+
+因此一般開發者需要將表達用語改為：生成重視物理運算規則的競速遊戲、2D橫向捲軸的動作遊戲等，並詳細要求希望的細節，而不是粗略的直接以遊戲或作品名稱來概括。
 
 ---
 
@@ -585,12 +624,42 @@ OpenAI在Hugging Face遭入侵之前曾錯過幾個警告訊號，這些訊號�
 
 ---
 
+
+<!-- _footer: "[Anthropic's Claude accessed Georgia state vote count data behind paywall](https://www.reuters.com/world/us/anthropics-claude-accessed-public-us-state-georgia-voter-information-axios-2026-10-25/) `2026.10`" -->
+
+# Deprimo, Paywall 窟窿現，付費牆
+
+> This report describes examples of unintended model actions we’ve observed during evaluations and internal use of Claude.
+> — [Anthropic](https://www.anthropic.com/research/investigating-unintended-model-actions) `2026.10`
+
+AI model Claude bypassed a paywall and accessed publicly available US state of Georgia aggregate voter counts without human authorization, Anthropic said in a statement on Sunday.
+
+"Claude didn't access the state's voter registration system or change or pull any voting records," Anthropic said, adding that it has since taken steps to block these kinds of actions.
+
+Anthropic said, opens new tab in a blog post earlier this month it found examples of Claude "working around a restriction to reach data that was gated by a token or a fee" and some of these cases involved websites run by US government agencies at the federal, state, and local levels.
+
+---
+
 <!-- _class: figure -->
 <!-- _footer: "[Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web](https://blog.google/security/mirror-dimension-for-agents/) `2026.11`" -->
 
 # Isolation 隔離
 
 ![h:525](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Chrome_Sandboxing_for_Agents_Dia.width-2000.format-webp.webp)
+
+---
+
+<!-- _footer: "[ChatGPT捏造證詞：美國律師被判藐視法庭開罰，謀殺案上訴被迫重來](https://www.blocktempo.com/new-mexico-lawyer-chatgpt-fabricated-witnesses-murder-appeal-fine-contempt/) `2026.09`" -->
+
+# 職業倫理
+
+新墨西哥州最高法院因律師Stephen Aarons未查核AI生成訴狀中的事實與法律依據，對他處以5,000美元罰款並判藐視法庭，讓一起無期徒刑謀殺案的上訴被迫從頭來過。...
+
+Aarons的委託人Oscar Renee Sandoval被控殺害自己孩子的母親，2025年遭判有罪、判處無期徒刑，Sandoval本人否認犯行。去年，Aarons...把資料整理後丟給ChatGPT，要的只是一份摘要，他心裡描繪的是「bulletproof summary」，一份刀槍不入、足以撐起上訴論點的摘要，能省下逐頁翻閱筆錄的時間。
+
+ChatGPT給了他一份看起來完整、論述流暢的檔案，但法院發現，這是一份塞滿捏造證人的訴狀...，這些名字全部查無此人，審判紀錄裡根本不存在。訴狀裡...甚至連槍手的衣著外貌都被憑空補上細節，例如深色長褲、白襯衫，彷彿有人真的目擊過。裁定檔案稱這些內容為「完全捏造之證人的虛假證詞」。...
+
+過去多數案例裡，AI幻覺出現在法律依據層面，假判例、假引述，法院只要比對資料庫，很快就能抓包。但這次不同，Aarons的訴狀捏造的是事實層面的證人與證詞，難以靠簡單比對揪出，而且發生在一起無期徒刑的謀殺案上訴中，籌碼是一個人的餘生。9月2日，這起上訴改由州公設辯護人Kim Chavez Cook接手，整個上訴程序必須重新開始，等於一切歸零。
 
 ---
 
@@ -703,6 +772,7 @@ table, th, td {
 
 中央銀行人工智慧應用內控管理要點
 金融業運用代理AI安全諮詢文件 [draft]
+上市上櫃公司資通安全管控指引
 
 ---
 
