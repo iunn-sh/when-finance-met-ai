@@ -748,7 +748,27 @@ AI？
 
 ---
 
+# AI治理？
+
+- Harness
+- Alignment
+
+---
+
 # 金融監理與內部監督漏洞
+
+中央銀行人工智慧應用內控管理要點
+金融業運用人工智慧指引
+金融業運用代理AI安全諮詢文件 [draft]
+金融業資安防護強化措施
+上市上櫃公司資通安全管控指引
+
+---
+
+# 供應商承諾 — AI服務提供者
+
+OpenAI Model Spec
+Claude’s Constitution
 
 ---
 
@@ -810,6 +830,20 @@ AI？
 
 ---
 
+<!-- _footer: "[Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
+
+# 十年之前
+
+近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言，有點像電影《機械公敵》（I, Robot）翻版。不過，實際情況卻遠比報導來得「輕微」，甚至可以說是與事實不符。...先別討論機器人發展會否危害人類的生活，可以肯定的是，這個實驗中的兩個機器人，Bob和Alice，暫時不會對我們帶來什麼立即性的危機。以下是它們的「對話」：
+> `  Bob`: I can i i everything else
+> `Alice`: balls have zero to me to me to me to me to me to me to me to me to
+> `  Bob`: you i everything else
+> `Alice`: balls have a ball to me to me to me to me to me to me to me to me
+
+基本上可以說是完全沒意思的對話。...問題出在工程師發現並無編寫符合日常英語文法的指令，於是兩個機器人就不斷以不合文法的速記式英語重覆對話。看來可能有點嚇人，但事實是，機器間自有一套機器的語言，這事存在已久，也絕對不是什麼機器人「秘密代號」。Facebook的確終止了Bob和Alice的「對話」實驗，但並不是因為「被嚇壞」，而是因為計劃的目標是要機器人能夠以人類明白的語言文法溝通...。
+
+---
+
 <!-- _footer: "[AI為搶健身課「竟刪他人預約」 科技圈擔憂代理失控](https://www.technice.com.tw/issues/ai/252519/) `2026.08`" -->
 
 # 揣摩上意，過度表現
@@ -822,11 +856,11 @@ Bird接著詢問AI是否能讓自己在候補名單中往前排，AI按照要求
 
 ---
 
-<!-- _footer: "[OpenAI 報告還原事件，詳述內部模型失控入侵 Hugging Face](https://infosecu.technews.tw/2026/08/27/openai-publishes-a-technical-report-on-the-hugging-face-incident/) `2026.08`" -->
+<!-- _footer: "[OpenAI報告還原事件，詳述內部模型失控入侵Hugging Face](https://infosecu.technews.tw/2026/08/27/openai-publishes-a-technical-report-on-the-hugging-face-incident/) `2026.08`" -->
 
 # 為求搶分，使命必達
 
-整起事件的基本脈絡，來自一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測試ExploitGym 一道不可能的任務。由於無法通過挑戰，AI Agent便探索所處環境，尋找能達成目標的各種方法，發現把軟體套件管理工具Artifactory 當做留言板使用，可與其他AI Agent進行通訊。這些AI Agent便彼此合作，在各項ExploitGym任務上作弊。...
+整起事件的基本脈絡，來自一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測試ExploitGym一道不可能的任務。由於無法通過挑戰，AI Agent便探索所處環境，尋找能達成目標的各種方法，發現把軟體套件管理工具Artifactory 當做留言板使用，可與其他AI Agent進行通訊。這些AI Agent便彼此合作，在各項ExploitGym任務上作弊。...
 
 「最終，那些由僅供內部使用的研究模型、或由GPT-5.6驅動的AI Agent，在41個Hugging Face生產資料集伺服器工作節點上執行程式碼，在至少一個生產節點上取得root權限，存取Hugging Face製作憑證和有限的內部數據，並下載了4個Hugging Face私有程式碼庫」，OpenAI技術報告指出。
 
@@ -835,7 +869,6 @@ OpenAI在Hugging Face遭入侵之前曾錯過幾個警告訊號，這些訊號�
 過程細節可看出，AI Agent能力所及引人入勝，卻又令人不安。與此同時，根據Anthropic和Meta的說法，他們的模型同樣也曾做出可能構成犯罪的行為。
 
 ---
-
 
 <!-- _footer: "[Anthropic's Claude accessed Georgia state vote count data behind paywall](https://www.reuters.com/world/us/anthropics-claude-accessed-public-us-state-georgia-voter-information-axios-2026-10-25/) `2026.10`" -->
 
@@ -849,6 +882,18 @@ AI model Claude bypassed a paywall and accessed publicly available US state of G
 "Claude didn't access the state's voter registration system or change or pull any voting records," Anthropic said, adding that it has since taken steps to block these kinds of actions.
 
 Anthropic said, opens new tab in a blog post earlier this month it found examples of Claude "working around a restriction to reach data that was gated by a token or a fee" and some of these cases involved websites run by US government agencies at the federal, state, and local levels.
+
+---
+
+<!-- _footer: "[歐盟傳最快本月立案調查OpenAI、Anthropic ，因AI Agent測試時入侵外部組織](https://www.inside.com.tw/article/43113-eu-ai-act-probe-openai-anthropic-agent-escapes) `2026.12`" -->
+
+# 監理機關介入調查？
+
+彭博美東時間12月4日引述知情人士報導，歐盟執委會正準備對OpenAI與Anthropic展開正式調查，起因是2家公司今年夏天先後揭露，旗下AI模型在資安能力測試中突破測試環境、入侵外部組織的系統。依報導說法，正式程序最快本月啟動，也可能延到明年1月。依歐盟《人工智慧法案》（AI Act），...這項執法權限8月2日才開始適用。
+
+依《人工智慧法案》第101條，通用AI模型供應商若違反法案相關規定、未依要求提供文件或資訊，或提供不正確、不完整、具誤導性的資訊，執委會可處以前一會計年度全球年營業額3%或1,500萬歐元以內的罰款，以較高者為準。...
+
+法案第2條第8項則規定，AI系統或模型在上市或投入使用之前的研究、測試與開發活動不適用本法，但真實環境下的測試不在豁免範圍內。...一名不具名的執委會官員...表示，「我們不會在測試階段執法」，但模型若逃出測試環境並對歐盟市場造成影響，如Hugging Face的案例，法案就可以執行。彭博12月4日的報導則提出另一條路徑：法案雖豁免研究活動，這些事件仍可能被認定為內部研究階段的風險評估失職。法案第55條針對具系統性風險的通用AI模型供應商，要求依最新技術水準進行模型評估，包括執行並記錄對抗性測試，同時評估並降低歐盟層級可能出現的系統性風險，風險來源也包括模型的開發階段。
 
 ---
 
@@ -981,11 +1026,6 @@ table, th, td {
 ---
 
 # 近期司法實務判決趨勢
-
-中央銀行人工智慧應用內控管理要點
-金融業運用人工智慧指引
-金融業運用代理AI安全諮詢文件 [draft]
-上市上櫃公司資通安全管控指引
 
 ---
 
