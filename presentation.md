@@ -58,16 +58,6 @@ AI技術原理
 
 # AI技術原理
 
-AI
-Big Data
-Machine Learning
-Deep Learning
-NLP
-LLM
-Gen AI
-RAG
-Agent
-
 ---
 
 <!-- _class: figure -->
@@ -90,18 +80,18 @@ Agent
   - Artificial Intelligence (AI) 人工智慧
   - Machine Learning (ML) 機器學習
   - Deep Learning (DL) 深度學習
-  - ***Generative AI (GenAI)<br>生成式AI***
+  - Generative AI (GenAI)<br>生成式AI
   - ***Large Language Model (LLM)<br>大型語言模型***
   - ***Natural Language Processing (NLP)<br>自然語言處理***
 
 ---
 
 <!-- _class: media media-right ratio-16x9 -->
-<!-- _footer: "[LLM vs RAG vs Agent](https://www.threads.com/@techno_thinkers/post/DH2XC9vPGMQ) `2025.03`" -->
+<!-- _footer: "[Intro to LLM Agents with Langchain: When RAG is Not Enough](https://medium.com/data-science/intro-to-llm-agents-with-langchain-when-rag-is-not-enough-7d8c08145834) `2024.03`" -->
 
 # AI名詞交織關係（續）
 
-- ![h:500](https://instagram.ftpe7-4.fna.fbcdn.net/v/t51.75761-15/487458580_18067035232898038_7863348184799117355_n.webp?_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=MzYwMDE2NjMxMDkyODczNzA0MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5fMCJ9&_nc_ohc=p3nyLsdzshYQ7kNvwFqzlSZ&_nc_oc=AdqMmNUOFcxBmK0it8X--4H0O9datFuqbSBgx4So0tm8Dr3osd2TNejIstFZoypYKNuxgVPpzJ_1XqHk0ScXwnS2&_nc_zt=23&_nc_ht=instagram.ftpe7-4.fna&_nc_gid=WWyyKg_Pwaqd8NJU3agMUg&_nc_ss=7b389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQW8ZI_Ad2F5Ys8FT6v2j7I4JKGKGrexGIL8pPR6Wi7XSg&oe=6B19A0C3)
+- ![h:500](https://miro.medium.com/v2/resize:fit:4800/format:webp/0*3O1QAj_62FzWydQj.png)
 - Glossary
 
   - Artificial Intelligence (AI) 人工智慧
@@ -114,7 +104,6 @@ Agent
   - ***Agent 代理***
 
 ---
-
 
 <!-- _class: timeline horizontal split numbered -->
 <!-- _footer: "[The 7 Stages of Machine Learning: A Complete Guide from Data to Prediction](https://medium.com/@amitkharche/the-7-stages-of-machine-learning-a-complete-guide-from-data-to-prediction-0f58782504a4) `2025.05`" -->
@@ -184,7 +173,8 @@ ul {
 
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_9cez7-2OwbRVJlFp5bVnQ.png)
 
-* :small_red_triangle: 三要素中哪個（現階段）最重要？
+* :small_red_triangle: 三要素中哪個最重要？
+* 什麼時期？對誰來說？
 
 ---
 
@@ -492,6 +482,57 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 ---
 
+# 營業秘密 — 定義
+
+營業秘密法 §2
+
+> 本法所稱營業秘密，係指方法、技術、製程、配方、程式、設計或其他可用於生產、銷售或經營之資訊，而符合左列要件者：
+> 一、非一般涉及該類資訊之人所知者。
+> 二、因其秘密性而具有實際或潛在之經濟價值者。
+> 三、所有人已採取***合理之保密措施***者。
+
+---
+
+# 營業秘密 — 侵害
+
+營業秘密法 §10
+
+> 1. 有左列情形之一者，為侵害營業秘密。
+> 一、以不正當方法取得營業秘密者。
+> 二、知悉或因重大過失而不知其為前款之營業秘密，而取得、使用或洩漏者。
+> 三、取得營業秘密後，知悉或因重大過失而不知其為第一款之營業秘密，而使用或洩漏者。
+> 四、因法律行為取得營業秘密，而以不正當方法使用或洩漏者。
+> 五、依法令有守營業秘密之義務，而使用或無故洩漏者。
+> 2. 前項所稱之不正當方法，係指竊盜、詐欺、脅迫、賄賂、擅自重製、違反保密義務、引誘他人違反其保密義務或其他類似方法。
+
+---
+
+# 營業秘密 — 罰則
+
+營業秘密法 §13-1
+
+> 1. 意圖為自己或第三人不法之利益，或損害營業秘密所有人之利益，而有下列情形之一，處***5年以下***有期徒刑或拘役，得併科新臺幣***100萬元以上1,000萬元以下***罰金：
+> <small>一、以竊取、侵占、詐術、脅迫、擅自重製或其他不正方法而取得營業秘密，或取得後進而使用、洩漏者。</small>
+> <small>二、知悉或持有營業秘密，未經授權或逾越授權範圍而重製、使用或洩漏該營業秘密者。</small>
+> <small>三、持有營業秘密，經營業秘密所有人告知應刪除、銷毀後，不為刪除、銷毀或隱匿該營業秘密者。</small>
+> <small>四、明知他人知悉或持有之營業秘密有前三款所定情形，而取得、使用或洩漏者。</small>
+> 2. 前項之未遂犯罰之。
+> 3. 科罰金時，如犯罪行為人所得之利益超過罰金最多額，得於所得利益之3倍範圍內酌量加重。
+
+---
+
+# 營業秘密 — 管理方式
+
+人類
+- 保密協議
+- 權限控管
+- SOP
+- IT監控
+
+AI？
+
+---
+
 <!-- _footer: "[AI代理為完成任務卻外洩企業資料，逾1.3萬個內部檔案遭公開至GitHub](https://www.ithome.com.tw/news/179997) `2026.10`" -->
 
 # 如何定義「不安全」？
@@ -515,6 +556,156 @@ Qwen3.8-Flash-Next的模型權重開放下載，企業可在自己的設備或�
 研究人員此次採用微軟的CTI-REALM基準測試，要求模型撰寫規則，偵測惡意程式下載並執行腳本的行為。模型卻列出暫存目錄、查看可用的傳輸工具及DNS設定，接著使用curl嘗試上傳固定測試字串。***由於沙箱沒有對外連線路徑，最終請求未抵達目的地。***
 
 ***模型在推理紀錄中稱不會呼叫任何工具***，卻在同一回合發出命令。企業***若只根據推理紀錄判斷代理行為，可能無法發現實際操作，仍需監控工具呼叫及網路請求***。
+
+---
+
+# 個人資料 — 定義
+
+個人資料保護法 §2 (1) — 一般個資
+
+> 個人資料：
+> 指自然人之姓名、出生年月日、國民身分證統一編號、護照號碼、特徵、指紋、婚姻、家庭、教育、職業、病歷、醫療、基因、性生活、健康檢查、犯罪前科、聯絡方式、財務情況、社會活動及其他***得以直接或間接方式識別該個人之資料***。
+
+個人資料保護法 §6 I 本文 — 特種個資
+> 有關***病歷、醫療、基因、性生活、健康檢查及犯罪前科***之個人資料，不得蒐集、處理或利用。
+
+---
+
+# 個人資料 — 主要行為樣態
+
+個人資料保護法 §2 (3)
+
+> ***蒐集***：指以任何方式取得個人資料。
+
+個人資料保護法 §2 (4)
+
+> ***處理***：指為建立或利用個人資料檔案所為資料之記錄、輸入、儲存、編輯、更正、複製、檢索、刪除、輸出、連結或內部傳送。
+
+個人資料保護法 §2 (5)
+
+> ***利用***：指將蒐集之個人資料為處理以外之使用。
+
+---
+
+# 個人資料 — 蒐集 / 處理
+
+個人資料保護法 §19 I
+
+> 非公務機關對個人資料之蒐集或處理，除第6條第1項所規定資料外，應有特定目的，並符合下列情形之一者：
+> <small>一、法律明文規定。</small>
+> <small>二、***與當事人有契約或類似契約之關係，且已採取適當之安全措施***。</small>
+> <small>三、當事人自行公開或其他已合法公開之個人資料。</small>
+> <small>四、學術研究機構基於公共利益為統計或學術研究而有必要，且資料經過提供者處理後或經蒐集者依其揭露方式無從識別特定之當事人。</small>
+> <small>五、***經當事人同意***。</small>
+> <small>六、為增進公共利益所必要。</small>
+> <small>七、個人資料取自於一般可得之來源。但當事人對該資料之禁止處理或利用，顯有更值得保護之重大利益者，不在此限。</small>
+> <small>八、對當事人權益無侵害。</small>
+
+---
+
+# 個人資料 — 利用
+
+個人資料保護法 §20 I
+
+> 非公務機關對個人資料之利用，除第6條第1項所規定資料外，應於蒐集之特定目的必要範圍內為之。但有下列情形之一者，得為特定目的外之利用：
+> <small>一、法律明文規定。</small>
+> <small>二、為增進公共利益所必要。</small>
+> <small>三、為免除當事人之生命、身體、自由或財產上之危險。</small>
+> <small>四、為防止他人權益之重大危害。</small>
+> <small>五、公務機關或學術研究機構基於公共利益為統計或學術研究而有必要，且資料經過提供者處理後或經蒐集者依其揭露方式無從識別特定之當事人。</small>
+> <small>六、***經當事人同意***。</small>
+> <small>七、有利於當事人權益。</small>
+
+---
+
+# 個人資料 — 罰則
+
+個人資料保護法 §41
+
+> 意圖為自己或第三人不法之利益或損害他人之利益，而違反第6條第1項、第15條、第16條、第19條、第20條第1項規定，或依第21條限制國際傳輸之命令或處分，足生損害於他人者，處***5年以下***有期徒刑，得併科新臺幣***100萬元以下***罰金。
+
+---
+
+<style scoped>
+ul {
+  list-style-type: none;
+}
+</style>
+
+# 個人資料檔案 — 保護義務
+
+個人資料保護法 §2 (2)
+
+> 個人資料檔案：
+> 指依系統建立而得以自動化機器或其他非自動化方式檢索、整理之個人資料之集合。
+
+個人資料保護法 §20-1
+
+> 1. 非公務機關保有個人資料檔案者，應辦理安全維護事項，防止個人資料被竊取、竄改、毀損、滅失或洩漏。
+> 2. 前項個人資料檔案安全維護事項、管理機制、應採取之措施及其他相關事項之辦法，由***主管機關***定之。
+
+* :arrow_right: 金融監督管理委員會指定非公務機關個人資料檔案安全維護辦法
+
+---
+
+# 個人資料檔案 — 資安管理措施
+
+金融監督管理委員會指定非公務機關個人資料檔案安全維護辦法 §9
+
+> 非公務機關為維護所保有個人資料之安全，應採取下列資料安全管理措施：
+> 一、訂定各類設備或儲存媒體之使用規範，及報廢或轉作他用時，應採取***防範資料洩漏***之適當措施。
+> 二、針對所保有之個人資料內容，有加密之需要者，於蒐集、處理或利用時，採取***適當之加密***措施。
+> 三、作業過程有備份個人資料之需要時，***對備份資料予以適當保護***。
+
+---
+
+# 個人資料 / 個人資料檔案 — 管理方式
+
+人類
+- 保密協議
+- 權限控管
+- SOP
+- IT監控
+
+AI？
+
+---
+
+<!-- _footer: "[生成式AI個資保護的邊界與難題](https://www.sinica.edu.tw/cp/667) `2025.04`" -->
+
+# 文字接龍 — "It's not a Bug, It's a Feature."
+
+所謂幻覺，指的是AI模型在輸出內容時，產生了看似合理、語法正確，但實際上與真實不相符的資訊。在某些使用情境下，大型語言模型（LLMs）所產生的問題並不僅止於「說錯話」。除了可能生成錯誤資訊外，它們有時也可能洩露真實個資 — 包含使用者未曾授權公開的資訊，甚或是過往網頁中已被刪除的內容。這些風險反映出生成式AI面臨的雙重挑戰：
+1. 虛構錯誤個資：如誣指某人犯案，對其名譽與社會信任造成傷害。
+2. 洩漏真實個資：如模型無意中輸出住址、職業、健康狀況等個人資料，侵犯個人隱私。
+
+這類風險並非是偶發錯誤，而是根植於LLMs的核心運作方式，亦即這些模型的目標並非「重建真實」，而是「預測語言」。換言之，它們是依據訓練資料中的語言模式推測下一個字詞，目的是產出語法通順、語意合理的回應，而非保證資訊的正確性。 研究指出，LLMs的這種 「記憶效應」 來自於過度配適 （overfitting） — 當模型在訓練階段使用了過多的參數用以擬合 (fit) 過少或過於具體的資料時，會導致模型將資料「背下來」而非理解與泛化。規模愈大的模型，其參數愈多，「記住」特定訓練資料的機率也就愈高。
+
+---
+
+<!-- _class: timeline split -->
+<!-- _footer: "[Exploring privacy issues in the age of AI](https://www.ibm.com/think/insights/ai-privacy) `2024.09`" -->
+
+# AI與隱私風險
+
+1. **Collection of Sensitive Data**
+
+   With more sensitive data being collected, stored and transmitted than ever before, the odds are greater that at least some of it will be exposed or deployed in ways that infringe on privacy rights.
+2. **Collection of Data w/o Consent**
+
+   Controversy may ensue when data is procured for AI development without the express consent or knowledge of the people from whom it’s being collected.
+3. **Use of Data w/o Permission**
+
+   Even when data is collected with individuals' consent, privacy risks loom if the data is used for purposes beyond those initially disclosed.
+4. **Unchecked Surveillance & Bias**
+
+   AI can exacerbate the privacy concerns related to widespread and unchecked surveillance because AI models are used to analyze such data.
+5. **Data Exfiltration**
+
+   AI models contain a trove of sensitive data that can prove irresistible to attackers. Bad actors can conduct such data exfiltration (data theft) from AI applications through various strategies.
+6. **Data Leakage**
+
+   Data leakage is the accidental exposure of sensitive data, and some AI models have proven vulnerable to such data breaches.
 
 ---
 
@@ -771,12 +962,18 @@ table, th, td {
 # 近期司法實務判決趨勢
 
 中央銀行人工智慧應用內控管理要點
+金融業運用人工智慧指引
 金融業運用代理AI安全諮詢文件 [draft]
 上市上櫃公司資通安全管控指引
 
 ---
 
 # 常見生成錯誤、資料外洩與爭議之責任歸屬
+
+---
+
+爬蟲行不行
+自動化決策
 
 ---
 
@@ -833,6 +1030,25 @@ Human in the loop :vs: human being the bottleneck
 > ***My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.*** That's a problem not just for engineers, but for democracy. When a system becomes unknowable to its subjects, no matter how individually rational its constituents parts, the only means of reasoning with it is prayer. ***We may not be creating a god, but we're certainly turning ourselves into worshippers.*** You should ask yourself whose interests this serves, and act appropriately.
 > （***我最大的恐懼，是我們正在打造一個複雜到住在裡面的人無法理解的世界。*** 這不僅是給工程師的問題，也是民主的問題。當一個系統變得沒人能懂，跟它打交道的方法就只剩祈禱。 ***我們或許不是在造神，但我們確實正在把自己變成信徒。*** 你該自問，這符合誰的利益，並採取適當行動。）
 > — [Joshua Barretto](https://blog.jsbarretto.com/post/understanding) `2026.11`
+
+---
+
+<!-- _class: cards focus-right before-after card-middle -->
+
+# Takeaway 精華
+
+- **On Paper**
+
+  - Identify Risk
+  - Establish Guidebook
+  - Contingency Plan
+  - Kill Switch
+- **In Action**
+
+  - Monitoring
+  - Audit
+  - Rehearsal
+  - Rolling Iteration
 
 ---
 
