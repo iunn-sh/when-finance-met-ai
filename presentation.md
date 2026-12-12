@@ -174,7 +174,7 @@ ul {
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_9cez7-2OwbRVJlFp5bVnQ.png)
 
 * :small_red_triangle: 三要素中哪個最重要？
-* 什麼時期？對誰來說？
+* :small_red_triangle_down: 什麼時期？對誰來說？
 
 ---
 
