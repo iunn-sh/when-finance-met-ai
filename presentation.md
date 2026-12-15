@@ -707,7 +707,7 @@ AI？
 <!-- _class: timeline split -->
 <!-- _footer: "[Exploring privacy issues in the age of AI](https://www.ibm.com/think/insights/ai-privacy) `2024.09`" -->
 
-# AI與隱私風險
+# AI x 隱私風險
 
 1. **Collection of Sensitive Data**
 
@@ -727,6 +727,25 @@ AI？
 6. **Data Leakage**
 
    Data leakage is the accidental exposure of sensitive data, and some AI models have proven vulnerable to such data breaches.
+
+---
+
+<!-- _footer: "[NIST Privacy Framework 1.1](https://doi.org/10.6028/NIST.CSWP.40) `2026.12`" -->
+
+# AI x 隱私（治理）框架
+
+![bg contain right:33% h:500](https://www.nist.gov/sites/default/files/images/2026/12/03/Privacy%20Framework-final-1.1-01.png)
+
+1. **Identify 識別**
+  <small>Manage privacy risk for individuals arising from data processing.</small>
+2. **Govern 治理**
+  <small>Ongoing understanding of the organization's risk management priorities that are informed by privacy risk.</small>
+3. **Control 控制**
+  <small>Manage data with sufficient granularity to manage privacy risks.</small>
+4. **Communicate 溝通**
+  <small>Have a reliable understanding and engage in a dialogue about how data are processed and associated privacy risks.</small>
+5. **Protect 保護**
+  <small>Develop and implement appropriate data processing safeguards.</small>
 
 ---
 
@@ -832,7 +851,7 @@ Claude’s Constitution
 
 <!-- _footer: "[Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
 
-# 十年之前
+# 十年之前 — 「不要製造恐慌好嗎」
 
 近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言，有點像電影《機械公敵》（I, Robot）翻版。不過，實際情況卻遠比報導來得「輕微」，甚至可以說是與事實不符。...先別討論機器人發展會否危害人類的生活，可以肯定的是，這個實驗中的兩個機器人，Bob和Alice，暫時不會對我們帶來什麼立即性的危機。以下是它們的「對話」：
 > `  Bob`: I can i i everything else
@@ -841,6 +860,18 @@ Claude’s Constitution
 > `Alice`: balls have a ball to me to me to me to me to me to me to me to me
 
 基本上可以說是完全沒意思的對話。...問題出在工程師發現並無編寫符合日常英語文法的指令，於是兩個機器人就不斷以不合文法的速記式英語重覆對話。看來可能有點嚇人，但事實是，機器間自有一套機器的語言，這事存在已久，也絕對不是什麼機器人「秘密代號」。Facebook的確終止了Bob和Alice的「對話」實驗，但並不是因為「被嚇壞」，而是因為計劃的目標是要機器人能夠以人類明白的語言文法溝通...。
+
+---
+
+<!-- _footer: "[微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
+
+# 現在進行式 — Human 如何 in the Loop
+
+微軟總裁暨副董事長Brad Smith美東時間12月8日在微軟官方部落格發表[〈AI safety can't wait〉](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)，寫道AI Agent「開始出乎意料地主動尋找其他Agent伺機協作，也開始以人類不懂的語言彼此溝通，稱為neuralese（神經語）」。微軟同日發布的白皮書，也把避免模型使用neuralese列為一項重要的防護措施。
+
+neuralese並不是新詞。研究人員探討這類與人類語言幾乎無關的機器溝通形式已將近10年，對它會帶來多大的安全風險看法並不一致。CNBC 美東時間12月13日刊出的報導中，兩位相關論文作者從不同角度談到同一個問題：人類能不能看懂AI在想什麼。...
+
+Smith在部落格中主張，AI Agent應比照潛在的內部人員風險（insider risk）來治理：它們是能存取重要系統的行動者，和任何內部人員一樣，可能犯錯、超出授權範圍行事或遭到入侵。他寫道，IT供應商與使用其產品的組織應***把Agent的智慧與它對資料、工具、憑證及重大行動的權限分開，每個Agent都要有獨立身分與明確權限，由模型以外的控制機制執行權限、監控重大活動並保存可獨立驗證的證據***；在高風險的評估與已部署系統中，***可獨立執行的安全煞車要能暫停、限制、隔離或終止未經授權的活動***。
 
 ---
 
@@ -903,20 +934,6 @@ Anthropic said, opens new tab in a blog post earlier this month it found example
 # Isolation 隔離
 
 ![h:525](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Chrome_Sandboxing_for_Agents_Dia.width-2000.format-webp.webp)
-
----
-
-<!-- _footer: "[ChatGPT捏造證詞：美國律師被判藐視法庭開罰，謀殺案上訴被迫重來](https://www.blocktempo.com/new-mexico-lawyer-chatgpt-fabricated-witnesses-murder-appeal-fine-contempt/) `2026.09`" -->
-
-# 職業倫理
-
-新墨西哥州最高法院因律師Stephen Aarons未查核AI生成訴狀中的事實與法律依據，對他處以5,000美元罰款並判藐視法庭，讓一起無期徒刑謀殺案的上訴被迫從頭來過。...
-
-Aarons的委託人Oscar Renee Sandoval被控殺害自己孩子的母親，2025年遭判有罪、判處無期徒刑，Sandoval本人否認犯行。去年，Aarons...把資料整理後丟給ChatGPT，要的只是一份摘要，他心裡描繪的是「bulletproof summary」，一份刀槍不入、足以撐起上訴論點的摘要，能省下逐頁翻閱筆錄的時間。
-
-ChatGPT給了他一份看起來完整、論述流暢的檔案，但法院發現，這是一份塞滿捏造證人的訴狀...，這些名字全部查無此人，審判紀錄裡根本不存在。訴狀裡...甚至連槍手的衣著外貌都被憑空補上細節，例如深色長褲、白襯衫，彷彿有人真的目擊過。裁定檔案稱這些內容為「完全捏造之證人的虛假證詞」。...
-
-過去多數案例裡，AI幻覺出現在法律依據層面，假判例、假引述，法院只要比對資料庫，很快就能抓包。但這次不同，Aarons的訴狀捏造的是事實層面的證人與證詞，難以靠簡單比對揪出，而且發生在一起無期徒刑的謀殺案上訴中，籌碼是一個人的餘生。9月2日，這起上訴改由州公設辯護人Kim Chavez Cook接手，整個上訴程序必須重新開始，等於一切歸零。
 
 ---
 
@@ -1035,6 +1052,20 @@ table, th, td {
 
 爬蟲行不行
 自動化決策
+
+---
+
+<!-- _footer: "[ChatGPT捏造證詞：美國律師被判藐視法庭開罰，謀殺案上訴被迫重來](https://www.blocktempo.com/new-mexico-lawyer-chatgpt-fabricated-witnesses-murder-appeal-fine-contempt/) `2026.09`" -->
+
+# 職業倫理
+
+新墨西哥州最高法院因律師Stephen Aarons未查核AI生成訴狀中的事實與法律依據，對他處以5,000美元罰款並判藐視法庭，讓一起無期徒刑謀殺案的上訴被迫從頭來過。...
+
+Aarons的委託人Oscar Renee Sandoval被控殺害自己孩子的母親，2025年遭判有罪、判處無期徒刑，Sandoval本人否認犯行。去年，Aarons...把資料整理後丟給ChatGPT，要的只是一份摘要，他心裡描繪的是「bulletproof summary」，一份刀槍不入、足以撐起上訴論點的摘要，能省下逐頁翻閱筆錄的時間。
+
+ChatGPT給了他一份看起來完整、論述流暢的檔案，但法院發現，這是一份塞滿捏造證人的訴狀...，這些名字全部查無此人，審判紀錄裡根本不存在。訴狀裡...甚至連槍手的衣著外貌都被憑空補上細節，例如深色長褲、白襯衫，彷彿有人真的目擊過。裁定檔案稱這些內容為「完全捏造之證人的虛假證詞」。...
+
+過去多數案例裡，AI幻覺出現在法律依據層面，假判例、假引述，法院只要比對資料庫，很快就能抓包。但這次不同，Aarons的訴狀捏造的是事實層面的證人與證詞，難以靠簡單比對揪出，而且發生在一起無期徒刑的謀殺案上訴中，籌碼是一個人的餘生。9月2日，這起上訴改由州公設辯護人Kim Chavez Cook接手，整個上訴程序必須重新開始，等於一切歸零。
 
 ---
 
