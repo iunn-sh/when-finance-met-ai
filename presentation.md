@@ -232,10 +232,20 @@ AlphaFold
 
 ---
 
-<!-- _class: figure no-title -->
+<!-- _class: figure -->
 <!-- _footer: "Image by [RCraig09](https://commons.wikimedia.org/wiki/File:20250202_%22AI%22_(search_term)_on_Google_Trends.svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via Wikimedia Commons `2026.01`" -->
 
-![h:600](https://upload.wikimedia.org/wikipedia/commons/c/cb/20250202_%22AI%22_%28search_term%29_on_Google_Trends.svg)
+# Google Trends
+
+![h:550](https://upload.wikimedia.org/wikipedia/commons/c/cb/20250202_%22AI%22_%28search_term%29_on_Google_Trends.svg)
+
+---
+
+<!-- _footer: "[2026 Year in Review](https://radar.cloudflare.com/year-in-review/2026) `2026.12`" -->
+
+# Cloudflare Radar — Search Bot :arrow_right: Training Bot
+
+![h:550](https://cdn-chilj.nitrocdn.com/gYFaTcLxknXlucWgXPjHDdhAuyobJjHx/assets/images/optimized/rev-f90dfec/winbuzzer.com/wp-content/uploads/2026/12/Cloudflare-2026-Web-Page-Bot-Requests-by-Purpose.webp)
 
 ---
 
