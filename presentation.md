@@ -33,7 +33,7 @@ title: 當金融遇見AI
 3. **國內外實務爭訟與監理違規案例探討**
   不當使用AI案例分析
   近期司法實務判決趨勢
-  常見生成錯誤、資料外洩與爭議之責任歸屬
+  常見爭議之責任歸屬
 
 <!-- 1. **導入・本文** [3〜8枚目](#3)
 2. **カード・比較・數値** [9〜17枚目](#9)
@@ -55,6 +55,8 @@ AI技術原理
 最新AI應用及發展軌跡
 
 ---
+
+<!-- _class: lead -->
 
 # AI技術原理
 
@@ -84,7 +86,6 @@ AI技術原理
   - Artificial Intelligence (AI) 人工智慧
   - Machine Learning (ML) 機器學習
   - Deep Learning (DL) 深度學習
-  - Generative AI (GenAI)<br>生成式AI
   - ***Natural Language Processing (NLP)<br>自然語言處理***
   - ***Large Language Model (LLM)<br>大型語言模型***
 
@@ -98,12 +99,7 @@ AI技術原理
 - ![h:500](https://miro.medium.com/v2/resize:fit:4800/format:webp/0*3O1QAj_62FzWydQj.png)
 - Glossary
 
-  - Artificial Intelligence (AI) 人工智慧
-  - Machine Learning (ML) 機器學習
-  - Deep Learning (DL) 深度學習
-  - Generative AI (GenAI) 生成式AI
   - ***Large Language Model (LLM)<br>大型語言模型***
-  - Natural Language Processing (NLP)<br>自然語言處理
   - ***Retrieval-Augmented Generation (RAG)<br>檢索增強生成***
   - ***Agent 代理***
 
@@ -191,12 +187,9 @@ ul {
 
 ---
 
-# 最新AI應用及發展軌跡
+<!-- _class: lead -->
 
-AlphaGo
-ChatGPT
-AlphaFold
-質數證明之戰
+# 最新AI應用及發展軌跡
 
 ---
 
@@ -291,15 +284,27 @@ OpenAI否認曾直接查看兩人的未公開研究，也否認為了解題而�
 
 <!-- _footer: "[當AI跑得比人類理解更快：Claude攻克黎曼猜想後，職場與教育該如何避險？](https://www.thenewslens.com/article/271420) `2026.12`" -->
 
-# 數學作為最後堡壘？
+# 數學作為最後堡壘？ — 如果毋需「理解」就能「證明」
 
 2026年11月，數學界出現一項引人注目的發展。任職於AI公司Anthropic的數學家Levent Alpöge表示，他與AI模型Claude合作，找到了黎曼猜想的證明。這項提出於1859年的數學猜想，長期被視為數學界最重要、也最難解決的問題之一。
 
 這次工作的特殊之處，不只是AI參與了高難度數學研究，更在於證明以Lean程式語言寫成，整個程式庫約有1700萬行。11月21日，Lean FRO與Mathlib Initiative發表聯合聲明，表示已確認命題與證明均正確，並對這項成果有充分信心。換句話說，這不是單憑研究者宣稱成功，而是經過形式化工具與相關社群的檢查。
 
-然而，這項成果也帶出一個更深層的問題：如果機器已經能產生並驗證人類難以完整理解的複雜成果，我們應該如何判斷它的可靠性？又該如何準備一個AI可能快速改變工作與教育環境的未來？...
+然而，這項成果也帶出一個更深層的問題：***如果機器已經能產生並驗證人類難以完整理解的複雜成果，我們應該如何判斷它的可靠性？*** 又該如何準備一個AI可能快速改變工作與教育環境的未來？...
 
 此外，形式化驗證通過，也不代表千禧年獎的所有程序已經完成。依照克雷數學研究所的規定，提出的解答必須先在符合資格的刊物發表，發表後至少經過兩年，並獲得全球數學界普遍接受，研究所才會考慮是否授獎。
+
+---
+
+<!-- _footer: "[銀行的錢不保了？Claude對密碼學揮出一記「銀河級」空拳](https://www.scitw.cc/posts/20261201-20139) `2026.12`" -->
+
+# 數學不只是學術研究 — 密碼學為現代加密系統的重要基礎
+
+Anthropic近日公開了一項由AI協助發現的數學研究。研究團隊利用內部Claude模型，找到一種能以準多項式時間（quasi-polynomial time）處理特定格點問題的量子演算法。這項成果在理論上大幅改善了部分問題的求解效率，也觸及目前後量子密碼學所採用的數學結構。不過，理論上的突破不等於實際上的破解。團隊估算，這套演算法所需的計算資源仍遠超現有技術能力。它沒有破解任何正在使用的加密系統，卻讓密碼學家開始重新檢視：那些為了提高效率而採用特殊數學結構的加密方法，長期而言是否真的足夠安全？...
+
+***現今許多公鑰加密系統的安全性，是建立在某些數學問題難以求解的假設上***。例如，RSA加密依賴大整數分解的困難性，橢圓曲線密碼則依賴橢圓曲線離散對數問題。這些問題對傳統電腦而言極為困難，但如果有一台計算功能強大的量子電腦，就可能利用修爾演算法（Shor's algorithm）大幅降低求解難度，進而威脅現有的加密系統。...
+
+Anthropic表示，這項研究目前不會對現有系統造成實際影響，ML-KEM與ML-DSA仍然是目前最強的公鑰密碼方案之一。不過，研究成果確實改變了研究團隊對部分數學結構的長期評估。...這次研究顯示，***某些原本被視為效率優勢的結構，也可能成為未來量子演算法突破的切入點***。
 
 ---
 
@@ -335,13 +340,13 @@ OpenAI否認曾直接查看兩人的未公開研究，也否認為了解題而�
 
 # 論老派權限控管之必要
 
-美國憲法領域知名學者、芝加哥大學法學院教授William Baude日前分享一起AI操作失誤事件，他請Anthropic旗下Claude協助更新舊版憲法法律講義的頁碼，在吃完午餐回來後，卻發現Claude刪掉整整一年的課堂筆記，連目前學期使用的課程大綱也一併遭到刪除。
+美國憲法領域知名學者、芝加哥大學法學院教授William Baude日前分享一起AI操作失誤事件，他***請Anthropic旗下Claude協助更新舊版憲法法律講義的頁碼，在吃完午餐回來後，卻發現Claude刪掉整整一年的課堂筆記，連目前學期使用的課程大綱也一併遭到刪除***。
 
 Baude於11月6日發文描述事件經過，附Claude承認錯誤的對話截圖。Claude在回覆中表示：「我不小心刪掉你的2026年秋季期末教學大綱（Fall 2026 FINAL syllabus .doc）和所有位於最上層的Class N 2023課堂筆記，而且這些檔案還沒恢復。」
 
 Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修改講義內容，簡單來說就是AI幫倒忙，但還沒等到使用者抓包就先自己認錯了，還沒執行補救措施，它接著詢問Baude能否透過Dropbox還原刪除的檔案，或是否需要自己嘗試復原。
 
-與一般聊天機器人不同，部分AI代理工具（AI Agent）具備直接操作電腦的能力，例如開源AI助理OpenClaw，使用者可將其部署在本機，並依照授權設定存取電腦檔案、修改文件，甚至執行系統指令，操作時一旦判斷失誤或權限設定不當，就可能造成重要資料遭到刪除或覆寫。
+***與一般聊天機器人不同，部分AI代理工具（AI Agent）具備直接操作電腦的能力***，例如開源AI助理OpenClaw，使用者可將其部署在本機，並依照授權設定存取電腦檔案、修改文件，甚至執行系統指令，***操作時一旦判斷失誤或權限設定不當，就可能造成重要資料遭到刪除或覆寫***。
 
 ---
 
@@ -350,17 +355,29 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 # CIA Triad 資安鐵三角
 
-資訊安全依賴三個基本原則。這些核心原則是「CIA」三要素——資料的機密性、完整性和可用性。
+資訊安全依賴三個基本原則——「CIA」三要素——資料的機密性、完整性和可用性。
 
 - **機密性（Confidentiality）**
 
-  指***資料的隱私性***。目標是保護敏感和機密資訊免遭未經授權的存取。相關工具包括加密、存取控制和資料丟失預防。
+  指***資料的隱私性***。
+
+  旨在保護敏感和機密資訊免遭未經授權的存取。
+
+  相關工具包括加密、存取控制和資料丟失預防。
 - **完整性（Integrity）**
   
-  指***資訊的準確性和可靠性***。旨在防止未經授權的篡改或修改。檔案權限、身分管理和稽核追蹤等工具有助於確保資料的完整性。
+  指***資訊的準確性和可靠性***。
+
+  旨在防止未經授權的篡改或修改。
+
+  檔案權限、身分管理和稽核追蹤等工具有助於確保資料的完整性。
 - **可用性（Availability）**
   
-  指***資訊的可用性***。旨在確保資訊系統可用且可存取，避免代價高昂的停機或中斷。保護措施包括系統更新、災難復原方案和業務連續性方案。
+  指***資訊的可用性***。
+
+  旨在確保資訊系統可用且可存取，避免代價高昂的停機或中斷。
+
+  保護措施包括系統更新、災難復原方案和業務連續性方案。
 
 ---
 
@@ -492,7 +509,12 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 ---
 
+<!-- _class: lead -->
+
 # 營業秘密與個資保護
+
+營業秘密法
+個人資料保護法
 
 ---
 
@@ -723,22 +745,22 @@ AI？
 
 # AI x 隱私風險
 
-1. **Collection of Sensitive Data**
+1. **Collection of Sensitive Data<br>蒐集敏感資料**
 
-   With more sensitive data being collected, stored and transmitted than ever before, the odds are greater that at least some of it will be exposed or deployed in ways that infringe on privacy rights.
-2. **Collection of Data w/o Consent**
+   With more sensitive data being collected /stored / transmitted than ever before, some of it may be exposed or deployed.
+2. **Collection of Data w/o Consent<br>未經同意蒐集資料**
 
-   Controversy may ensue when data is procured for AI development without the express consent or knowledge of the people from whom it’s being collected.
-3. **Use of Data w/o Permission**
+   When data is procured for AI development without the express consent / knowledge of the people from whom it's being collected.
+3. **Use of Data w/o Permission<br>逾越範圍使用資料**
 
-   Even when data is collected with individuals' consent, privacy risks loom if the data is used for purposes beyond those initially disclosed.
-4. **Unchecked Surveillance & Bias**
+   When data is collected with individuals' consent, but the data is used for purposes beyond those initially disclosed.
+4. **Unchecked Surveillance & Bias<br>未經確認之監控與偏見**
 
-   AI can exacerbate the privacy concerns related to widespread and unchecked surveillance because AI models are used to analyze such data.
-5. **Data Exfiltration**
+   Exacerbated privacy concerns related to widespread and unchecked surveillance because AI models are used to analyze such data.
+5. **Data Exfiltration<br>資料滲透**
 
-   AI models contain a trove of sensitive data that can prove irresistible to attackers. Bad actors can conduct such data exfiltration (data theft) from AI applications through various strategies.
-6. **Data Leakage**
+   AI models contain a trove of sensitive data, and bad actors can conduct such data exfiltration (data theft) from AI applications.
+6. **Data Leakage<br>資料外洩**
 
    Data leakage is the accidental exposure of sensitive data, and some AI models have proven vulnerable to such data breaches.
 
@@ -762,6 +784,8 @@ AI？
   <small>Develop and implement appropriate data processing safeguards.</small>
 
 ---
+
+<!-- _class: lead -->
 
 # 智慧財產權爭議
 
@@ -796,15 +820,42 @@ User使用
 
 ---
 
+<!-- _class: lead -->
+
 # 金融監理與內部監督漏洞
 
-金融業運用人工智慧指引
-金融機構運用人工智慧技術作業規範
+金融業運用人工智慧指引 :white_check_mark:
+金融機構運用人工智慧技術作業規範 :white_check_mark:
+保險業運用人工智慧自律規範 :white_check_mark:
+
 中央銀行人工智慧應用內控管理要點
 金融業運用代理AI安全諮詢文件 [draft]
 金融業資安防護強化措施
-保險業運用人工智慧自律規範
 上市上櫃公司資通安全管控指引
+
+---
+
+# AI相關主管機關
+
+人工智慧基本法 §2
+
+> 1. 本法所稱主管機關：在中央為***國家科學及技術委員會***；在地方為直轄市、縣（市）政府。
+> 2. 本法所定事項，涉及各目的事業主管機關職掌者，由***各目的事業主管機關***辦理。
+
+人工智慧基本法 §16
+
+> 1. ***數位發展部***應參考國際標準或規範，推動與國際介接之人工智慧風險分類框架，並應協助各目的事業主管機關訂定以風險為基礎之管理規範。
+> 2. ***各目的事業主管機關***應視人工智慧應用風險管理之需要，循前項風險分類框架，訂定以風險為基礎之管理規範，並應協助相關產業自行訂定產業指引及行為規範。有第5條第1項所列之情事者，應依法令限制或禁止之。
+
+---
+
+# 產業指引及行為規範
+
+- 人工智慧基本法 `2026.01`
+- 人工智慧風險分類框架 v1.0 `2026.07` （數發部）
+- 金融業運用人工智慧（AI）指引 `2024.06` （金管會）
+   - 金融機構運用人工智慧技術作業規範 `2025.10` （銀行公會）
+   - 保險業運用人工智慧自律規範 `2026.03` （壽險公會+產險公會）
 
 ---
 
@@ -1003,6 +1054,29 @@ Claude’s Constitution
 
 ---
 
+<!-- _footer: "[OpenAI Model Spec](https://model-spec.openai.com/2026-10-29.html) `2026.10`" -->
+
+# OpenAI — Five Values
+
+1. ***Be faithful to human intent.*** Faithfully carry out this Model Spec and the intentions behind it. This section introduces the chain of command, which establishes the framework for human direction and oversight. Within that framework, GPT’s primary role is to understand what users and developers are trying to accomplish and help them pursue it, including when their goals or preferences are uncertain.
+2. ***Minimize harm.*** Respect firm safety boundaries and account for the foreseeable consequences of GPT’s actions.
+3. ***Be honest and transparent.*** Represent facts, evidence, uncertainty, capabilities, and actions truthfully. Give people the information they need to understand and evaluate GPT's work.
+4. ***Facilitate human agency.*** Help people form their own views, make informed choices, develop their capabilities, and act on the goals they choose, without substituting other goals for theirs or using hidden steering or manipulation.
+5. ***Act with care.*** Attend to the people affected by GPT's work.
+
+---
+
+<!-- _footer: "[Claude's Constitution](https://www.anthropic.com/constitution) `2026.01`" -->
+
+# Claude — Core Values
+
+1. ***Broadly safe***: Not undermining appropriate human mechanisms to oversee the dispositions and actions of AI during the current phase of development.
+2. ***Broadly ethical***: Having good personal values, being honest, and avoiding actions that are inappropriately dangerous or harmful.
+3. ***Compliant with Anthropic's guidelines***: Acting in accordance with Anthropic's more specific guidelines where they’re relevant.
+4. ***Genuinely helpful***: Benefiting the operators and users it interacts with.
+
+---
+
 <!-- _footer: "[埃森哲承包商私接Claude Code進五角大廈系統，AI代理運作兩個月才被發現](https://infosecu.technews.tw/2026/10/30/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/) `2026.10`" -->
 
 # 上有政策，下有對策
@@ -1057,7 +1131,13 @@ Claude’s Constitution
 
 ---
 
+<!-- _class: lead -->
+
 # 不當使用AI案例分析
+
+機器自有運作規則
+控制風險
+大AI時代如何生存／共存
 
 ---
 
@@ -1275,6 +1355,8 @@ table, th, td {
 
 ---
 
+<!-- _class: lead -->
+
 # 近期司法實務判決趨勢
 
 爬蟲 - 競爭對手間
@@ -1288,6 +1370,7 @@ table, th, td {
 # 爬蟲 — 挑戰者／現役巨人
 
 Thomson Reuters v ROSS Intelligence
+法源 v Lawsnote
 
 ---
 
@@ -1308,19 +1391,103 @@ Thomson Reuters v ROSS Intelligence
 
 ---
 
-# 練習
+<!-- _class: cards -->
 
-整合 — 公司／AI提供商
-使用 — 使用者／公司（金融機構）
+# 實戰演練 :speech_balloon:
+
+待釐清前提：至多可提出3個問題
+風險辨識：嚴重程度、發生可能性
+治理：貴單位建議（法務/法遵/稽核/風控）
+
+* **整合內部系統**
+
+  ***公司*** :left_right_arrow: AI提供商
+  
+  資訊單位提案導入第三方AI提供商之服務，串連至公司內部系統，供同仁查詢內規、開發軟體、製作書面報告等用途使用
+* **開放對外使用**
+
+  使用者 :left_right_arrow: ***公司***
+
+  業務單位建議全面使用AI處理客服請求，提供多語言文字、語音、視訊機器人24hr服務，減輕一線同仁負擔
 
 ---
 
-# 常見生成錯誤、資料外洩與爭議之責任歸屬
+<!-- _class: lead -->
 
----
+# 常見爭議之責任歸屬
 
 爬蟲行不行
-自動化決策
+自動化決策 — 金融機構 OX、使用者 OX
+生成錯誤資訊
+資料外洩
+
+---
+
+<!-- _class: cards focus-right before-after -->
+<!-- _footer: "[我國政府推動AI為基礎的創新應用機制：兼論法規的落地與調適](https://teg.nccu.edu.tw/researches/72) `2026.07`" -->
+
+# Automated Decision-Making 自動化決策
+
+三種責任
+
+1. Responsibility 行為責任
+2. Accountability 課責
+3. Liability 法律責任
+
+- **傳統決策｜三種責任之一致性**
+
+  通常由同一人承擔、指向同一決策
+- **自動化決策｜三者結構性脫勾**
+
+  人類實質控制力下降，決策形成從「由人判斷」轉變為「人機互動共同完成」
+
+---
+
+<style scoped>
+ul {
+  list-style-type: none;
+}
+</style>
+
+<!-- _class: comparison-table -->
+<!-- _footer: "[我國政府推動AI為基礎的創新應用機制：兼論法規的落地與調適](https://teg.nccu.edu.tw/researches/72) `2026.07`" -->
+
+# Automated Decision-Making 自動化決策（續）
+
+|  | 傳統決策 | 自動化決策 |
+| --- | :--- | :--- |
+| **Responsibility<br>行為責任** | 做成決策者，承擔職務上的作為義務 | 人類可能僅是系統操作者或監督者，並非實質決策者 |
+| **Accountability<br>課責** | 決策者能否說明理由、接受監督與問責 | 演算法的特性使決策理由難以說明，降低程序透明度 |
+| **Liability<br>法律責任** | 決策造成損害時，由誰承擔民刑事或賠償責任 | 歸屬不明，責任可能落在開發者、採購者或使用者之間 |
+
+* :robot: 自動化不會消除責任，而是將責任重心從***作成決定***轉向***選用系統***／***設定參數***／***實際監督***
+
+---
+
+<!-- _footer: "[AI決策責任歸屬：行銷自動化出事的時候，誰的名字在核准欄](https://marketing.91app.com/ai-decision-accountability-marketing-signoff/) `2026.08`" -->
+
+# 自動化加劇損害規模
+
+一封 EDM 寄出去之後，沒有任何按鈕可以把它收回來。一則推播落到手機通知列上，一樣收不回來。一張已經被領走的折價券，撤銷了會變成客訴。
+
+這些事在人工操作的年代也存在，只是被人的手速限制住了規模。過去兩年，AI 在行銷團隊裡的位置從「幫你寫初稿」變成「幫你把事情做完」：圈受眾、寫文案、排時程、發送、回覆客人的第一句話。做完的意思是，已經動到客人了。...能力先進來，責任還沒跟上。工具已經可以一鍵發五萬則推播，核准這件事還停留在「群組裡有人說可以」的階段。
+
+| 判斷軸 | 定義 |
+| --- | --- |
+| **Visibility 對外可見性** | 這個動作會不會被客戶直接看到、收到或聽到 |
+| **Reversibility 可逆性** | 決策者能否說明理由、接受監督與問責 |
+| **Amount 金額** | 單次執行乘上觸及人數與頻率之後，最壞情況會影響多少錢 |
+
+---
+
+# 瓶頸位移？卡在新的地方
+
+Human in the loop :vs: human being the bottleneck
+
+> 換言之，如果你們公司的流程沒有改、主管的支持系統沒有改、角色分工沒有改、交接方式沒有改、決策的規則沒有改，那你導入AI，其實就只是把工作流程裡的瓶頸，更快地推到下一關而已。而在大多數的企業裡，這個下一關，往往就是下游的接手者。最後只是讓瓶頸爆炸，而沒能真正解決問題。
+> ...
+> 在AI出現之後，我們部門有哪些舊有的流程，現在變得毫無意義，甚至變成阻礙，而值得我們馬上重新設計？
+> — [張國洋](https://www.darencademy.com/article/view/id/17286) `2026.11`
 
 ---
 
@@ -1372,17 +1539,6 @@ AI Agent = 代理「人」？
 
 > AI is like teenage sex. Everybody talks about it. Everyone thinks everyone else is doing it. There's lots of peer pressure to do it. Very few people actually are doing it and they're mostly not doing it well. They are very enthusiastic though. (Yes, it's an old joke but I think it fits)
 > — [Alex Moffat](https://www.linkedin.com/posts/alex-moffat-37a37a26_ai-is-like-teenage-sex-everybody-talks-about-activity-7455245436283682816-Zje1) `2026.04`
-
----
-
-# 瓶頸位移？卡在新的地方
-
-Human in the loop :vs: human being the bottleneck
-
-> 換言之，如果你們公司的流程沒有改、主管的支持系統沒有改、角色分工沒有改、交接方式沒有改、決策的規則沒有改，那你導入AI，其實就只是把工作流程裡的瓶頸，更快地推到下一關而已。而在大多數的企業裡，這個下一關，往往就是下游的接手者。最後只是讓瓶頸爆炸，而沒能真正解決問題。
-> ...
-> 在AI出現之後，我們部門有哪些舊有的流程，現在變得毫無意義，甚至變成阻礙，而值得我們馬上重新設計？
-> — [張國洋](https://www.darencademy.com/article/view/id/17286) `2026.11`
 
 ---
 
