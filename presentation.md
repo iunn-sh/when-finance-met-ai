@@ -15,7 +15,8 @@ title: 當金融遇見AI
 
 ## 法律風險評估與因應策略
 
-`2027.01.05`
+:bust_in_silhouette: 楊琇惠
+:calendar: 2027.01.05
 
 ---
 
@@ -191,6 +192,9 @@ ul {
 
 # 最新AI應用及發展軌跡
 
+> AI is like teenage sex. Everybody talks about it. Everyone thinks everyone else is doing it. There's lots of peer pressure to do it. Very few people actually are doing it and they're mostly not doing it well. They are very enthusiastic though. (Yes, it's an old joke but I think it fits)
+> — [Alex Moffat](https://www.linkedin.com/posts/alex-moffat-37a37a26_ai-is-like-teenage-sex-everybody-talks-about-activity-7455245436283682816-Zje1) `2026.04`
+
 ---
 
 <!-- _class: timeline horizontal -->
@@ -242,11 +246,11 @@ ul {
 
 ---
 
-<!-- _footer: "[AlphaGo戰勝李世石：人類向右 機器向左](https://www.bbc.com/ukchina/trad/ugc_column/2016/03/160316_ugc_col_alphago_human) `2016.03`" -->
+<!-- _footer: "[AlphaGo戰勝李世乭：人類向右 機器向左](https://www.bbc.com/ukchina/trad/ugc_column/2016/03/160316_ugc_col_alphago_human) `2016.03`" -->
 
 # AI震撼登場 — 攻克遊戲界聖杯
 
-為期數天的人機圍棋大戰，最終以AlphaGo 4比1的勝利拉下帷幕。回想比賽之前，李世乭其實被很多人看好，畢竟是世界頂尖九段高手而且還曾經贏了14個冠軍。而最終李世乭只是憑借機器的重大失誤而扳回一局，AlphaGo的強大特別是大局觀令很多職業選手震驚。...
+為期數天的人機圍棋大戰，最終以AlphaGo 4比1的勝利拉下帷幕。回想***比賽之前，李世乭其實被很多人看好***，畢竟是世界頂尖九段高手而且還曾經贏了14個冠軍。***而最終李世乭只是憑借機器的重大失誤而扳回一局，AlphaGo的強大特別是大局觀令很多職業選手震驚***。...
 
 圍棋是迄今為止人類發明的最複雜的遊戲。在小小的19乘19的棋盤上，雙方各持黑白，輪流下子，只要一方將另一方子圍住就可以吃掉。國際象棋只有64個格子，而圍棋卻有361個格子，其策略選取的複雜度已經加大了好幾十個量級。而圍棋的難度更在於，在看似簡單的遊戲規則裏面，每一步的變化加上「打劫」等特殊規則所產生的運算複雜度是天文數字量級的。...
 
@@ -298,7 +302,7 @@ OpenAI否認曾直接查看兩人的未公開研究，也否認為了解題而�
 
 <!-- _footer: "[銀行的錢不保了？Claude對密碼學揮出一記「銀河級」空拳](https://www.scitw.cc/posts/20261201-20139) `2026.12`" -->
 
-# 數學不只是學術研究 — 密碼學為現代加密系統的重要基礎
+# 數學不僅止於學術研究 — 密碼學為現代加密系統的重要基礎
 
 Anthropic近日公開了一項由AI協助發現的數學研究。研究團隊利用內部Claude模型，找到一種能以準多項式時間（quasi-polynomial time）處理特定格點問題的量子演算法。這項成果在理論上大幅改善了部分問題的求解效率，也觸及目前後量子密碼學所採用的數學結構。不過，理論上的突破不等於實際上的破解。團隊估算，這套演算法所需的計算資源仍遠超現有技術能力。它沒有破解任何正在使用的加密系統，卻讓密碼學家開始重新檢視：那些為了提高效率而採用特殊數學結構的加密方法，長期而言是否真的足夠安全？...
 
@@ -740,6 +744,93 @@ AI？
 
 ---
 
+<!-- _footer: "[AI會記住你嗎？訓練資料還原揭開隱私外洩新風險](https://infosecu.technews.tw/2026/04/27/will-ai-remember-you/) `2026.04`" -->
+
+# 「記憶」
+
+當我們與生成式AI對話時，大多驚嘆於它的無所不知，卻很少有人追問：這些知識背後，它究竟記住了什麼？
+
+長期以來，開發者宣稱AI學的是規律而非背誦，但最新的研究卻打破了這項美好表象。研究證實，***透過特定的誘導方式，攻擊者可以從數十億參數的大型語言模型中，直接還原出原始的訓練資料，其中甚至包含姓名、電話、地址與私密的對話紀錄。這代表AI隱私風險已從資料蒐集階段，蔓延到了模型輸出本身***。
+
+這項針對GPT-2等模型的研究揭露了一個令人不安的事實，AI並非只是在做數學機率的聯想，它們有時會化身為具有完美記憶力的紀錄者。攻擊者僅需透過查詢模型，就能成功提取出數百段與訓練資料完全一致的文字序列。
+
+讓人擔憂的是，即便某些敏感資訊（如個人的電話號碼或聊天紀錄）在龐大的訓練數據中只出現過一次，AI依然有能力將其還原。這代表***AI本身已成為一個全新的資料外洩管道***。***當模型在回應請求時，可能在無意間將其訓練過程中所記錄的個人辨識資訊（PII）直接透漏給使用者***，這種外洩方式極難透過傳統的關鍵字過濾來完全阻斷。
+
+---
+
+<!-- _footer: "[使用條款](https://openai.com/zh-Hant/policies/row-terms-of-use/) `2026.01`" -->
+
+# 預防針 by OpenAI
+
+## 內容
+
+您的內容。你可以向服務提供輸入 (以下稱「輸入」)，並根據輸入從服務接收輸出 (以下稱「輸出」)。***輸入和輸出統稱為「內容」***。***您應對內容負責***，包括確保其不違反任何適用法律或本條款。您聲明並保證您擁有提供輸入給我們服務所需的所有權利、授權和許可。
+
+內容的所有權。在您和OpenAI之間，在適用法律允許的範圍內，***您 (a) 保留輸入內容的擁有權，(b) 擁有輸出內容***。我們特此向您轉讓我們對輸出内容的所有權利、所有權和利益 (若有)。
+
+內容相似性。由於我們服務的性質和人工智慧的普遍性，***輸出可能不具唯一性，其他使用者可能會從我們的服務中收到類似的輸出***。我們的上述轉讓不包括其他使用者的輸出或任何第三方輸出。
+
+---
+
+<!-- _footer: "[使用條款](https://openai.com/zh-Hant/policies/row-terms-of-use/) `2026.01`" -->
+
+# 預防針 by OpenAI
+
+## 內容（續）
+
+我們對內容的使用。***我們可能會使用內容來提供、維護、開發和改進我們的服務***、遵守適用法律、執行我們的條款和政策，並確保我們的服務安全。如果您透過Apple的整合使用ChatGPT，請參閱[此說明中心文章](https://help.openai.com/en/articles/9737562)以瞭解我們如何處理您的內容。
+
+選擇退出。***如果您不希望我們使用您的內容來訓練我們的模型，您可以***依照[本文](https://openai.com/zh-Hant/policies/how-your-data-is-used-to-improve-model-performance/)中的說明***選擇退出***。請注意，在某些情況下，這可能會限制我們的服務更妥善因應您特定使用情況的能力。
+
+準確性。人工智慧與機器學習是迅速演進的研究領域。我們不斷努力改善服務，使其更加準確、可靠、安全且有益。鑑於機器學習的機率性質，在某些情況下，***使用我們的服務可能會導致輸出結果無法準確反映真實的人物、地點或事實***。
+
+---
+
+<!-- _footer: "[Consumer Terms of Service](https://www.anthropic.com/legal/consumer-terms) `2025.10`" -->
+
+# 預防針 by Anthropic
+
+## 4. Inputs, Outputs, Actions, and Materials.
+
+Generally. You may be allowed to interact with our Services in a variety of formats (we call these “Inputs”). Our Services may generate responses (we call these “Outputs”), or enable the Services to take actions on your behalf, such as software manipulation, data processing, and system interactions (we call these "Actions"), based on your Inputs. Inputs and Outputs collectively are “Materials.”
+
+---
+
+<!-- _footer: "[Consumer Terms of Service](https://www.anthropic.com/legal/consumer-terms) `2025.10`" -->
+
+# 預防針 by Anthropic
+
+## 4. Inputs, Outputs, Actions, and Materials. (cont.)
+
+Rights and Responsibilities. ***You are responsible for all Inputs you submit to our Services and all Actions.*** By submitting Inputs to our Services, you represent and warrant that you have all rights, licenses, and permissions that are necessary for us to process the Inputs under our Terms and to provide the Services to you, including for example, to integrate with third-party services, to share Materials with others at your direction, and to take Actions. You also represent and warrant that your submitting Inputs to us or directing Claude to take Actions will not violate our Terms, our Acceptable Use Policy, or any laws or regulations applicable to those Inputs or Actions. As between you and Anthropic, and to the extent permitted by applicable law, ***you retain any right, title, and interest that you have in the Inputs you submit***. Subject to your compliance with our Terms, ***we assign to you all of our right, title, and interest—if any—in Outputs***.
+
+---
+
+<!-- _footer: "[Consumer Terms of Service](https://www.anthropic.com/legal/consumer-terms) `2025.10`" -->
+
+# 預防針 by Anthropic
+
+## 4. Inputs, Outputs, Actions, and Materials. (cont.)
+
+Reliance on Outputs and Actions. Artificial intelligence and large language models are frontier technologies that are still improving in accuracy, reliability and safety. When you use our Services, you acknowledge and agree:
+1. Outputs may not always be accurate and may contain material inaccuracies even if they appear accurate because of their level of detail or specificity.
+2. Actions may not be error free or operate as you intended.
+3. ***You should not rely on any Outputs or Actions without independently confirming their accuracy.***
+4. The Services and any Outputs may not reflect correct, current, or complete information.
+5. Outputs may contain content that is inconsistent with Anthropic’s views.
+
+---
+
+<!-- _footer: "[Consumer Terms of Service](https://www.anthropic.com/legal/consumer-terms) `2025.10`" -->
+
+# 預防針 by Anthropic
+
+## 4. Inputs, Outputs, Actions, and Materials. (cont.)
+
+Our use of Materials. ***We may use Materials to provide, maintain, and improve the Services and to develop other products and services***, including training our models, unless you opt out of training through your account settings. ***Even if you opt out, we will use Materials for model training*** when: (1) you provide Feedback to us regarding any Materials, or (2) your Materials are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance our safety research.
+
+---
+
 <!-- _class: timeline split -->
 <!-- _footer: "[Exploring privacy issues in the age of AI](https://www.ibm.com/think/insights/ai-privacy) `2024.09`" -->
 
@@ -799,6 +890,71 @@ User使用
 
 ---
 
+# 著作權 — 侵害
+
+著作權法 §87 I (1)~(5)
+
+> 有下列情形之一者，除本法另有規定外，視為侵害著作權或製版權：
+> 一、以侵害著作人名譽之方法利用其著作者。
+> 二、明知為侵害製版權之物而散布或意圖散布而公開陳列或持有者。
+> 三、***輸入未經著作財產權人或製版權人授權重製之重製物或製版物***者。
+> 四、未經著作財產權人同意而輸入著作原件或其國外合法重製物者。
+> 五、以侵害電腦程式著作財產權之重製物作為營業之使用者。
+> ...
+
+---
+
+# 著作權 — 侵害（續）
+
+著作權法 §87 I (6)~(8)
+
+> 有下列情形之一者，除本法另有規定外，視為侵害著作權或製版權：
+> ...
+> 六、明知為侵害著作財產權之物而以移轉所有權或出租以外之方式散布者，或明知為侵害著作財產權之物，意圖散布而公開陳列或持有者。
+> 七、未經著作財產權人同意或授權，意圖供公眾透過網路公開傳輸或重製他人著作，侵害著作財產權，對公眾提供可公開傳輸或重製著作之電腦程式或其他技術，而受有利益者。
+> 八、明知他人公開播送或公開傳輸之著作侵害著作財產權，意圖供公眾透過網路接觸該等著作，有下列情形之一而受有利益者：
+> <small>（一）提供公眾使用匯集該等著作網路位址之電腦程式。</small>
+> <small>（二）指導、協助或預設路徑供公眾使用前目之電腦程式。</small>
+> <small>（三）製造、輸入或銷售載有第一目之電腦程式之設備或器材。</small>
+
+---
+
+# 著作權 — 合理使用
+
+著作權法 §66 I、II
+
+> 1. ***著作之合理使用，不構成著作財產權之侵害***。
+> 2. 著作之利用是否合於第44條至第63條所定之合理範圍或其他合理使用之情形，應審酌一切情狀，尤應注意下列事項，以為判斷之基準：
+> 一、利用之目的及性質，包括係為商業目的或非營利教育目的。
+> 二、著作之性質。
+> 三、所利用之質量及其在整個著作所占之比例。
+> 四、利用結果對著作潛在市場與現在價值之影響。
+
+---
+
+# 著作權 — 違反防盜拷措施
+
+著作權法 §80-2 I、II
+
+> 1. 著作權人所採取禁止或限制他人擅自進入著作之防盜拷措施，未經合法授權不得予以破解、破壞或以其他方法規避之。
+> 2. 破解、破壞或規避防盜拷措施之設備、器材、零件、技術或資訊，未經合法授權不得製造、輸入、提供公眾使用或為公眾提供服務。
+
+---
+
+# 著作權 — 罰則
+
+著作權法 §91
+
+> 1. 擅自以重製之方法侵害他人之著作財產權者，處***3年以下***有期徒刑、拘役，或科或併科新臺幣***75萬元***以下罰金。
+> 2. 意圖銷售或出租而擅自以重製之方法侵害他人之著作財產權者，處***6月以上5年以下***有期徒刑，得併科新臺幣***20萬元以上200萬元以下***罰金。
+> 3. 著作僅供個人參考或合理使用者，不構成著作權侵害。
+
+著作權法 §101 I
+
+> 法人之代表人、法人或自然人之代理人、受雇人或其他從業人員，因執行業務，犯第91條至第93條、第95條至第96-1條之罪者，除依各該條規定處罰其***行為人***外，對***該法人或自然人***亦科各該條之罰金。
+
+---
+
 <!-- _footer: "[防止版權砲找上門 Claude禁止開發者「複製遊戲」](https://www.4gamers.com.tw/news/detail/82999/claude-forbidden-games-clone) `2026.11`" -->
 
 # AI模型商肩負「守門人」任務？
@@ -817,6 +973,7 @@ User使用
 
 - Harness
 - Alignment
+- Human in the loop
 
 ---
 
@@ -856,6 +1013,14 @@ User使用
 - 金融業運用人工智慧（AI）指引 `2024.06` （金管會）
    - 金融機構運用人工智慧技術作業規範 `2025.10` （銀行公會）
    - 保險業運用人工智慧自律規範 `2026.03` （壽險公會+產險公會）
+
+---
+
+# 金管會
+
+金融業運用人工智慧（AI）指引 — 前言
+
+> 本指引係屬***行政指導***性質，***不具拘束力***，旨在鼓勵金融業在風險可控之情況下，導入、使用及管理AI。文件中所舉例子係提供使用情境之參考，金融機構可依本身情況衡酌參採。由於各核心原則間具有高度關聯，金融業參考本指引導入及使用AI系統時，宜整體性地交互評估各重點或措施採用之可行性，避免僅將焦點放在單一核心原則，而無法完整控制風險。此外，***達成「妥適管理AI風險」目的之方式很多，本指引係以風險基礎方式落實核心原則***，參考他國及國內目前較佳實務作法提供宜注意之事項，金融機構可依AI系統具體使用情境所涉風險，依各核心原則宜注意之事項，合理選擇緩解風險之機制及落實方法，包括採取更具成本效益之方法達成目的。...金融業相關公會如訂有運用AI之自律規範，可參考本指引納入相關重點及措施；如未訂定相關自律規範，則建議金融機構參考本指引導入、使用及管理AI系統。金融機構在運用AI系統辦理金融創新業務時，如有必要，本會鼓勵金融業者可透過金融科技創新實驗或金融業務試辦等機制進行測試。
 
 ---
 
@@ -1374,12 +1539,155 @@ Thomson Reuters v ROSS Intelligence
 
 ---
 
-# 訓練 — 作者／AI提供商
+<!-- _class: figure -->
+<!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04`" -->
 
-正版與盜版書訓練
-後座力：碎書
+# 爬蟲 — 著作權侵害？
 
-[買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`
+![](https://infolaw.iias.sinica.edu.tw/wp-content/uploads/2025/04/2025-06-17_011648.png)
+
+- Thomson Reuters：旗下有美國知名的Westlaw法學資料庫，對於資料庫內的法律意見（judicial opinions）加上批註（headnotes）等，摘述該法律意見，且有進行著作權之註冊。
+- Ross：法律搜尋的新創公司，希望開發使用機器學習與AI的搜尋引擎。為訓練其模型，Ross曾向Thomson Reuters申請Westlaw的使用授權，但Thomson Reuters拒絕。Ross因而轉向了訴外的LegalEase，LegalEase共提供25,000個內含法律問題與答案的備忘錄（memo）予Ross。
+
+---
+
+<!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04`" -->
+
+# 爬蟲 — 著作權侵害？（續）
+
+## 1. 直接著作權侵害
+
+在「著作權侵害」的判斷上，需要討論三個要件：「擁有有效的著作權（ownership of a valid copyright）」、「確實的複製行為（actual copying）」、「實質相似性（substantial similarity）」。...
+
+法官肯認Thomson Reuters的簡易判決請求，而僅將其是否仍存在於著作權註冊的有效期間內這個事實性爭議交由陪審團審理，並否認了Ross對於此一爭點的抗辯。
+
+---
+
+<!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04`" -->
+
+# 爬蟲 — 著作權侵害？（續）
+
+## 2. 合理使用抗辯
+
+法官認為「使用的目的與性質」、「使用對於著作權作品的潛在市場的效果」此二要素的判斷有利於Thomson Reuters，而「著作權作品的本質」、「被使用部分的數量與實質與著作權作品作為整體的關係」此二要素的判斷則有利於Ross。
+
+然而，對於合理使用抗辯較重要的兩個要素既然均有利於Thomson Reuters，因此法官拒絕了Ross的合理使用抗辯主張，而做成簡易判決。
+
+---
+
+<!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
+
+# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定
+
+## 判決結論
+
+1. 刑事判決：本院撤銷第一審有罪判決，改判被告七法股份有限公司（下稱七法公司）、郭〇〇、謝〇〇（以下合稱被告等）均無罪。
+2. 刑事附帶民事訴訟判決：本院撤銷第一審所為法源資訊股份有限公司（下稱法源公司）勝訴部分之判決【即命被告等連帶給付法源公司新臺幣（下同）1億545萬1,644元本息及就該部分宣告假執行，並禁止被告等重製及命其等銷毀相關電磁紀錄】，改判駁回法源公司該部分在第一審之訴及假執行之聲請；及維持第一審所為法源公司敗訴部分之判決，駁回其上訴。
+3. 刑事判決得上訴。刑事附帶民事訴訟判決，須刑事判決經提起上訴，始得上訴。
+
+---
+
+<!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
+
+# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
+
+## 刑事案件概要
+
+1. 起訴（含檢察官更正）意旨略以：被告郭〇〇、謝〇〇共同創辦被告七法公司，以「Lawsnote七法」品牌經營法學資料庫（下稱七法法學資料庫），提供法律資訊網路搜尋服務。107年至108年間，被告謝〇〇以自行撰寫之6支爬蟲程式，自法源公司經營之「法源法律網」複製、下載法規沿革98,068筆（下稱系爭法規沿革）、法規內容102,520筆及法規附件130,936筆，合計331,524筆法規資料之電磁紀錄（以下合稱系爭法規電磁紀錄），供七法法學資料庫使用。檢察官認「法源法律網」之系爭法規沿革為受著作權法保護之編輯著作，因認被告郭〇〇、謝〇〇所為，共同涉犯著作權法第91條第2項意圖銷售而擅自以重製方法侵害他人著作財產權罪及刑法第359條無故取得他人電腦電磁紀錄罪等罪嫌，被告七法公司並應依著作權法第101條第1項規定負法人刑責。
+2. 第一審判決被告等有罪，被告等均不服，向本院提起上訴。
+
+---
+
+<!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
+
+# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
+
+## 刑事判決理由摘要：著作權法第91條第2項部分
+
+著作權法第7條第1項所定編輯著作，須就資料之選擇及編排具有創作性。判斷創作性，應審查資料之選擇及編排所形成的整體表達，是否足以表現編輯者最低程度之創意，不能僅以蒐集、查證資料所投入的時間、勞力、成本或專業程度為斷。
+
+法規沿革之功能本在呈現法規之制定、修正、增訂、廢止、施行等歷程，其記載之發文機關、日期、字號、修正或增訂條文、施行日期、法規名稱及主管機關變更等事項，主要源自客觀法規資訊，相關資料之選擇及編排，受限於法規效力、法律異動、既存規範關係、編輯規則、法規資料庫查詢功能等事項，縱法源公司曾投入相當人力、成本建置系爭法規沿革，此等專業查核及功能導向之資料整理，仍在確認既存之客觀法規資訊，尚不足認其於資料之選擇及編排所形成之整體表達，具有最低程度創意之創作性。
+
+---
+
+<!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
+
+# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
+
+## 刑事判決理由摘要：刑法第359條部分
+
+被告謝〇〇以爬蟲程式大量取得系爭法規電磁紀錄，再轉存於七法法學資料庫，綜合其取得方式、數量、用途及當時授權範圍，已逾越法源公司容許之利用範圍，涉及刑法第359條所稱「無故取得」他人電磁紀錄之行為，該行為須致生損害於公眾或他人，始構成犯罪。
+
+法源公司對法源法律網伺服器內儲存之系爭法規電磁紀錄，固有內部管理、維護及依會員等級設定存取權限，限制他人取得、利用之利益。惟該電磁紀錄內容均是依法公開且可由公眾取得之法規及相關法制資訊，不得僅因法源公司投入人力及成本為蒐集、整理，即認其對可由公眾取得及利用之外部公開法規資訊，享有排他利益。又卷內並無證據可證明被告謝〇〇以爬蟲程式爬取資料，曾造成法源法律網伺服器異常負載、服務中斷、資料存取受阻、資料遭刪除或變更，或影響一般使用者正常查詢。是檢察官所提證據仍不足以證明被告謝〇〇逾越授權範圍取得系爭法規電磁紀錄之行為，使法源公司對特定電磁紀錄之支配、控制受到何種具體減損，或已對公眾造成何種實際損害。
+
+---
+
+<!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
+
+# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
+
+## 刑事判決理由摘要：刑法第359條部分（續）
+
+至於被告七法公司因被告謝〇〇所為取得系爭法規電磁紀錄，而節省建置成本或與法源公司形成市場競爭，是否涉及公平交易法第25條所規範之不公平競爭行為，乃法源公司得否另循民事訴訟程序請求救濟之問題，亦不能據此推認成立刑法第359條所要求之損害結果要件。
+
+綜上所述，檢察官所提證據不足以證明系爭法規沿革具有創作性，亦不足以證明被告謝〇〇取得系爭法規電磁紀錄之行為，已致生損害於公眾或他人。因此，本院撤銷第一審有罪判決，改諭知被告等均無罪。
+
+---
+
+<!-- _footer: "[買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
+
+# 訓練 — 使用書籍訓練AI
+
+過去半年多來，英國、愛爾蘭、美國、澳洲的獨立二手書商陸續發現同一件怪事：訂單量暴增，買家不太議價、選書毫無主題邏輯——從約翰・勒卡雷小說的愛沙尼亞語譯本，到1983年的舊雜誌——最終配送地址常常指向同一批倉庫。
+
+多位受訪書商認為，這種採購模式與AI訓練資料需求相符，但由於交易平台會替買家匿名，實際買家身分過去多半未被證實，直到這次AirTag追蹤，外界才首次較具體地掌握這批匿名收購書籍的實際流向——不過這仍只能證明書被送進了亞馬遜的拆書掃描設施，無法直接證明這些內容最終被用於哪一個AI模型的訓練。...
+
+多位書商觀察，這些訂單通常不挑主題、作者或類型，只要有ISBN條碼就可能被收購，而且對價格的敏感度似乎明顯低於一般二手書買家——書商推測目的不是收藏或轉售，而是要拿去餵模型。
+
+至於為什麼要把書拆開、切掉書脊？原因很現實：這樣掃描比較快、成本比較低。相較於小心翼翼地翻頁掃描、再把書復原，直接切開書脊、把散頁送進高速進紙掃描器，效率高出許多。代價則是，原本的實體書再也回不去了。
+
+---
+
+<!-- _footer: "[買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
+
+# 訓練 — 使用書籍訓練AI（續）
+
+這股「拆書潮」跟AI公司Anthropic的一樁訴訟（Bartz v. Anthropic）有直接關係，但那份判決其實包含三個各自獨立的認定：
+1. ***訓練AI本身***：法官...裁定，用合法取得的書籍訓練Claude屬於「非常具轉化性」的***合理使用***。
+2. ***買來的紙本書掃描後銷毀***：法官另外認定，Anthropic把自行購買的紙本書掃描成數位檔、供內部研究圖書館使用，並在過程中銷毀原書，這種「一比一格式轉換」也算***合理使用***——關鍵理由是這樣做沒有多造出額外副本，原本一份實體書，變成一份數位檔，數量沒有增加，也沒有對外流通。
+3. ***盜版電子書***：Anthropic另外還下載了超過700萬本來自「影子圖書館」（如Library Genesis）的盜版電子書，法官明確判定這部分***不屬於合理使用***。這部分原訂2025年12月開庭審理鉅額賠償，但雙方在開庭前達成15億美元的和解協議；過程中法官一度對和解條款的分配機制不滿而暫緩核准，直到2025年9月25日才正式批准，是美國史上最大宗的公開版權和解案。
+
+...法院並沒有全面宣告「AI公司買書、掃描、訓練、銷毀」整套流程都合法，而是...區分：合法取得的書籍，拿去訓練和格式轉換都站得住腳；但用盜版取得書籍，無論後續怎麼用都不行。
+
+---
+
+<!-- _footer: "[經濟部智財局 電子郵件1120317 函釋](https://www.tipo.gov.tw/tw/copyright/692-16884.html) `2023.03`" -->
+
+# 訓練 — 使用藝術家作品訓練AI
+
+1. 藝術家之作品如具有「原創性（非抄襲他人之獨立創作）」及「創作性（具有基本的創意程度）」，則屬於受著作權法（下稱本法）保護之「美術著作」，所詢***訓練AI利用藝術家未授權著作內容產生出大量相同風格之圖片***，在其蒐集訓練資料之過程中，可能會***涉及「重製」*** 藝術家著作之行為，若無本法第44條至第65條合理使用規定之情形，如未取得著作財產權人之同意或授權，即逕行利用，有可能構成侵害著作財產權之行為，而須負民、刑事責任（本法第84條及第91條參照）。
+2. 又有關***藝術生成工具在學習後產出「相同風格」之圖片***，由於其僅係利用AI技術產生之成果，無人類精神之創作，並***不受著作權所保護***。不論係AI程式之擁有者或利用該AI技術之人，均無法主張係該自動生成圖片之著作權人。
+3. 因最近知名之AI藝術生成工具如Midjourney, Dall-E及Stable Diffusion等，均係由外國公司所提供之服務，據了解，目前已有權利人於美國、英國向該等公司提起著作權侵害訴訟，未來可關注國際相關案件發展情形，作為我國參考，併參。
+4. 由於著作權係屬私權，個案情形是否有侵害著作權？如有爭議，仍應由司法機關就個案具體事實調查證據認定之。
+
+---
+
+<!-- _footer: "[經濟部智財局 電子郵件1151028b 函釋](https://www.tipo.gov.tw/tw/copyright/692-99918.html) `2026.10`" -->
+
+# 輸入 - 使用AI翻譯外文書籍輔助閱讀
+
+1. 所詢***將受著作權保護之英文書籍原文，上傳至生成式AI平台並請AI翻譯之行為***，於提供書籍原文至AI平台之過程中，會***涉及「重製」*** 他人著作之行為；而***將書籍原文翻譯成中文***，則***涉及「改作」*** 他人著作之行為。由於重製權及改作權均為著作財產權人專有之權利（著作權法第3條第1項第5款及第11款、第22條、第28條參照），除有符合著作權法（下稱本法）第44條至第65條所定之合理使用情形外，***原則上應取得該書籍著作財產權人之同意或授權***，始得為之。
+2. 依本法第51條規定，供個人或家庭為非營利之目的，在合理範圍內，得利用圖書館及非供公眾使用之機器重製已公開發表之著作；是否屬於前述之「合理範圍」，則須依本法第65條第2項所定4款要件（利用之目的及性質、著作之性質、所利用之質量及其在整個著作所占之比例、利用結果對著作潛在市場與現在價值之影響）綜合判斷。又依本法第63條第2項規定，依第51條規定得利用他人著作者，得改作該著作。
+
+---
+
+<!-- _footer: "[經濟部智財局 電子郵件1151028b 函釋](https://www.tipo.gov.tw/tw/copyright/692-99918.html) `2026.10`" -->
+
+# 輸入 - 使用AI翻譯外文書籍輔助閱讀（續）
+
+3. 因此，所詢為供個人學習與研究之非營利目的，將合法取得之原文書籍內容分次使用生成式AI協助翻譯輔助個人閱讀、學習，如個案上符合前開規定，則有依本法第51條、第63條規定主張合理使用之空間。惟就所詢***長期累積翻譯完整本書籍***之情形，因***所利用書籍之比例已達全部，而非僅針對閱讀理解上有困難之特定段落、句子或文法概念，節錄部分範圍請AI協助翻譯、解釋***，是否屬於合理範圍，如發生爭議，仍應由司法機關於具體個案認定，***建議您避免將整本書籍逐字全部上傳***。
+4. 另部分平台之使用條款載明會預設將使用者輸入之內容納入AI模型訓練等用途，並通常提供相關設定或退出機制，由於將他人著作提供生成式AI訓練是否符合合理使用，國際間尚無定論，***建議您留意生成式AI使用條款之政策及設定***，以避免不必要之法律紛爭。
+5. 由於著作權係屬私權，所詢之利用行為是否構成合理使用？有無侵害著作權之情事？如有爭議，仍應由司法機關依具體個案調查事實證據認定之。
 
 ---
 
@@ -1394,6 +1702,8 @@ Thomson Reuters v ROSS Intelligence
 <!-- _class: cards -->
 
 # 實戰演練 :speech_balloon:
+
+## 分組
 
 待釐清前提：至多可提出3個問題
 風險辨識：嚴重程度、發生可能性
@@ -1468,9 +1778,9 @@ ul {
 
 # 自動化加劇損害規模
 
-一封 EDM 寄出去之後，沒有任何按鈕可以把它收回來。一則推播落到手機通知列上，一樣收不回來。一張已經被領走的折價券，撤銷了會變成客訴。
+一封EDM寄出去之後，沒有任何按鈕可以把它收回來。一則推播落到手機通知列上，一樣收不回來。一張已經被領走的折價券，撤銷了會變成客訴。
 
-這些事在人工操作的年代也存在，只是被人的手速限制住了規模。過去兩年，AI 在行銷團隊裡的位置從「幫你寫初稿」變成「幫你把事情做完」：圈受眾、寫文案、排時程、發送、回覆客人的第一句話。做完的意思是，已經動到客人了。...能力先進來，責任還沒跟上。工具已經可以一鍵發五萬則推播，核准這件事還停留在「群組裡有人說可以」的階段。
+這些事在人工操作的年代也存在，只是被人的手速限制住了規模。過去兩年，AI 在行銷團隊裡的位置從「幫你寫初稿」變成「幫你把事情做完」：圈受眾、寫文案、排時程、發送、回覆客人的第一句話。***做完的意思是，已經動到客人了***。...***能力先進來，責任還沒跟上***。工具已經可以一鍵發五萬則推播，核准這件事還停留在「群組裡有人說可以」的階段。
 
 | 判斷軸 | 定義 |
 | --- | --- |
@@ -1488,6 +1798,30 @@ Human in the loop :vs: human being the bottleneck
 > ...
 > 在AI出現之後，我們部門有哪些舊有的流程，現在變得毫無意義，甚至變成阻礙，而值得我們馬上重新設計？
 > — [張國洋](https://www.darencademy.com/article/view/id/17286) `2026.11`
+
+---
+
+<!-- _footer: "[AI不是你的律師：美國首例判決揭開「對話不受保護」的法律風險](https://technews.tw/2026/05/05/ai-ruling-prompts-warnings-from-us-lawyers-your-chats-could-be-used-against-you/) `2026.05`" -->
+
+# 自願放棄權利？ — 與AI對話紀錄可否成為呈堂證供
+
+這場法律爭議源於GWG Holdings前主席Bradley Heppner的證券詐欺案。Heppner被起訴後，用Claude撰寫31份案情報告，想要之後給律師參考。當檢察官要求交出這些檔案，Heppner主張涉及辯護策略，應受律師與客戶特權（attorney-client privilege）保護。
+
+然法官裁定Heppner敗訴，判決背後的邏輯非常直白：***AI不是律師，它沒有律師執照、不負忠誠義務，也不受專業倫理規範約束，與AI討論法律事務，法律意義面與和朋友聊天無異***。
+
+當事人往往被AI親切且專業的對話介面誤導，產生是私密對話的錯覺。但其實像Anthropic或OpenAI這類商業公司，服務條款都明確標註數據可能用於模型訓練，或是收到法院傳票時必須配合政府調查。這代表當案情細節輸入對話框的那刻，法律上就視為向第三方揭露資訊。法官裁定提醒所有使用者，AI工具雖然能模仿人類語氣分析，但它本質上還是會記錄所有數位足跡的商業資料庫，並非受法律保護的專業諮詢空間。
+
+---
+
+<!-- _footer: "[AI不是你的律師：美國首例判決揭開「對話不受保護」的法律風險](https://technews.tw/2026/05/05/ai-ruling-prompts-warnings-from-us-lawyers-your-chats-could-be-used-against-you/) `2026.05`" -->
+
+# 自願放棄權利？ — 與AI對話紀錄可否成為呈堂證供（續）
+
+有趣的是，就在紐約法官做此裁決的同天，密西根州聯邦法院另一起案件卻有截然不同見解。法官認為，***AI雖然不是人，但可視為輔助思考的工具，就像記事本或打字機***。
+
+因此，***當事人與AI的對話紀錄應歸類為個人工作成果（Work Product），應給予一定程度的保護，防止對手輕易取得***。兩起判決的衝突，突顯目前司法體系面對AI時還很混亂，AI究竟是能獨立對話的外部對象，還是人類大腦的數位延伸？
+
+這種不確定性對一般讀者來說極其危險。如果AI定位為外部第三方，那告訴AI的每個祕密，都會變成對手可合法索取的證據。最嚴重後果是特權放棄（Privilege Waiver），一旦你將律師專業建議餵給AI摘要，法律上可能認為你不再打算保密此建議，導致你與律師之間受保護的通訊也一併被迫公開。這也顯示，現行法律制度還沒準備好如何分類AI產生的法律文件，導致使用者享受便利同時，也無意間親手拆掉自己的法律防火牆。
 
 ---
 
@@ -1517,6 +1851,18 @@ ChatGPT給了他一份看起來完整、論述流暢的檔案，但法院發現�
 
 ---
 
+<!-- _footer: "[Amazon封鎖Meta Muse，禁止AI代理人代替用戶購物](https://www.inside.com.tw/article/42959-citi-updates-user-agreement-customers-liable-third-party-ai-agents-jpmorgan-bofa-pnc-citizens) `2026.09`" -->
+
+# 巨人間的戰爭 — 禁止Agent？
+
+Meta於9月8日推出個人AI代理人Muse，可替使用者瀏覽網站、填寫表格、購物及預約服務。不過，***Amazon本周證實已封鎖Muse存取Amazon.com，指其未經授權進入網站，且未表明AI代理人身分，違反Amazon使用條款***。...
+
+Muse引發風潮的原因是它的使用經驗。在專門蒐集Muse用法的獨立網站[Use of Muse](https://useofmuse.com/)上，可看到有使用者上傳了汽車保險單，要求Muse找到同樣保障範圍但更便宜的方案，Muse在5分鐘內就找到了每年可節省3,500美元的保障，並購買了新保單，以及取消舊保單。另一名使用者[叫Muse找出](https://www.threads.com/@2wrightfeet/post/DdDPkQFFB5T)尚未申報的獸醫帳單，它找到5筆、合計1,504.72美元，並替使用者向寵物保險公司提出申請。[還有一個例子是](https://x.com/buccocapital/status/2097848319095505064)使用者要Muse尋找一件綠色羽絨外套，接著尋找即時可用的折扣碼、把商品加入購物車、套用折扣碼，最後以能找到的最低價格購買。他也請Muse找食譜，然後把需要的食材直接加入Whole Foods購物車。
+
+不過，Amazon在周日（9/20）封鎖了Muse存取Amazon.com的能力，當使用者透過Muse嘗試進入Amazon購物時，會看到Amazon跳出的封鎖訊息「未經授權的AI代理人持續存取Amazon，違反使用者已同意的Amazon使用條款。」***Amazon向[GeekWire](https://www.geekwire.com/2026/amazon-blocks-metas-muse-ai-assistant-in-new-standoff-over-agentic-shopping/)表示，它先前已要求Meta主動把Amazon排除在Muse可操作的網站之外，但Meta沒有照做，因此Amazon才封鎖Muse***。
+
+---
+
 <!-- _class: section-title cards -->
 <!-- _header: 03 / 責任歸屬 -->
 <!-- _footer: "[花旗銀行：授權第三方AI代理操作帳戶，出錯或遭駭由客戶承擔](https://www.inside.com.tw/article/42959-citi-updates-user-agreement-customers-liable-third-party-ai-agents-jpmorgan-bofa-pnc-citizens) `2026.11`" -->
@@ -1535,14 +1881,7 @@ AI Agent = 代理「人」？
 
 ---
 
-# FOMO？那些年，我們一起跟的風
-
-> AI is like teenage sex. Everybody talks about it. Everyone thinks everyone else is doing it. There's lots of peer pressure to do it. Very few people actually are doing it and they're mostly not doing it well. They are very enthusiastic though. (Yes, it's an old joke but I think it fits)
-> — [Alex Moffat](https://www.linkedin.com/posts/alex-moffat-37a37a26_ai-is-like-teenage-sex-everybody-talks-about-activity-7455245436283682816-Zje1) `2026.04`
-
----
-
-# 勸世寓言？以終為始
+# 勸世寓言？ — 以終為始
 
 > ***My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.*** That's a problem not just for engineers, but for democracy. When a system becomes unknowable to its subjects, no matter how individually rational its constituents parts, the only means of reasoning with it is prayer. ***We may not be creating a god, but we're certainly turning ourselves into worshippers.*** You should ask yourself whose interests this serves, and act appropriately.
 > （***我最大的恐懼，是我們正在打造一個複雜到住在裡面的人無法理解的世界。*** 這不僅是給工程師的問題，也是民主的問題。當一個系統變得沒人能懂，跟它打交道的方法就只剩祈禱。 ***我們或許不是在造神，但我們確實正在把自己變成信徒。*** 你該自問，這符合誰的利益，並採取適當行動。）
