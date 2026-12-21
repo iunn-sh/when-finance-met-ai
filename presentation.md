@@ -92,17 +92,16 @@ AI技術原理
 
 ---
 
-<!-- _class: media media-right ratio-16x9 -->
+<!-- _class: figure -->
 <!-- _footer: "[Intro to LLM Agents with Langchain: When RAG is Not Enough](https://medium.com/data-science/intro-to-llm-agents-with-langchain-when-rag-is-not-enough-7d8c08145834) `2024.03`" -->
 
 # AI名詞交織關係 — LLM / RAG / Agent
 
-- ![h:500](https://miro.medium.com/v2/resize:fit:4800/format:webp/0*3O1QAj_62FzWydQj.png)
-- Glossary
+- ***Large Language Model (LLM) 大型語言模型***
+- ***Retrieval-Augmented Generation (RAG) 檢索增強生成***
+- ***Agent 代理***
 
-  - ***Large Language Model (LLM)<br>大型語言模型***
-  - ***Retrieval-Augmented Generation (RAG)<br>檢索增強生成***
-  - ***Agent 代理***
+![h:350](https://miro.medium.com/v2/resize:fit:4800/format:webp/0*3O1QAj_62FzWydQj.png)
 
 ---
 
@@ -146,7 +145,7 @@ ul {
 }
 </style>
 
-# Generative AI
+# Generative AI 生成式AI
 
 ![h:300](https://learnopencv.com/wp-content/uploads/2020/10/gen_disc_model-1.jpg)
 
@@ -170,7 +169,7 @@ ul {
 }
 </style>
 
-# AI TRIANGLE AI三本柱
+# AI Triangle AI三本柱
 
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_9cez7-2OwbRVJlFp5bVnQ.png)
 
@@ -1306,32 +1305,6 @@ Claude’s Constitution
 
 ---
 
-<!-- _footer: "[Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
-
-# 十年之前 — 「不要製造恐慌好嗎」
-
-近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言，有點像電影《機械公敵》（I, Robot）翻版。不過，實際情況卻遠比報導來得「輕微」，甚至可以說是與事實不符。...先別討論機器人發展會否危害人類的生活，可以肯定的是，這個實驗中的兩個機器人，Bob和Alice，暫時不會對我們帶來什麼立即性的危機。以下是它們的「對話」：
-> `  Bob`: I can i i everything else
-> `Alice`: balls have zero to me to me to me to me to me to me to me to me to
-> `  Bob`: you i everything else
-> `Alice`: balls have a ball to me to me to me to me to me to me to me to me
-
-基本上可以說是完全沒意思的對話。...問題出在工程師發現並無編寫符合日常英語文法的指令，於是兩個機器人就不斷以不合文法的速記式英語重覆對話。看來可能有點嚇人，但事實是，機器間自有一套機器的語言，這事存在已久，也絕對不是什麼機器人「秘密代號」。Facebook的確終止了Bob和Alice的「對話」實驗，但並不是因為「被嚇壞」，而是因為計劃的目標是要機器人能夠以人類明白的語言文法溝通...。
-
----
-
-<!-- _footer: "[微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
-
-# 現在進行式 — Human 如何 in the Loop
-
-微軟總裁暨副董事長Brad Smith美東時間12月8日在微軟官方部落格發表[〈AI safety can't wait〉](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)，寫道AI Agent「開始出乎意料地主動尋找其他Agent伺機協作，也開始以人類不懂的語言彼此溝通，稱為neuralese（神經語）」。微軟同日發布的白皮書，也把避免模型使用neuralese列為一項重要的防護措施。
-
-neuralese並不是新詞。研究人員探討這類與人類語言幾乎無關的機器溝通形式已將近10年，對它會帶來多大的安全風險看法並不一致。CNBC 美東時間12月13日刊出的報導中，兩位相關論文作者從不同角度談到同一個問題：人類能不能看懂AI在想什麼。...
-
-Smith在部落格中主張，AI Agent應比照潛在的內部人員風險（insider risk）來治理：它們是能存取重要系統的行動者，和任何內部人員一樣，可能犯錯、超出授權範圍行事或遭到入侵。他寫道，IT供應商與使用其產品的組織應***把Agent的智慧與它對資料、工具、憑證及重大行動的權限分開，每個Agent都要有獨立身分與明確權限，由模型以外的控制機制執行權限、監控重大活動並保存可獨立驗證的證據***；在高風險的評估與已部署系統中，***可獨立執行的安全煞車要能暫停、限制、隔離或終止未經授權的活動***。
-
----
-
 <!-- _footer: "[AI為搶健身課「竟刪他人預約」 科技圈擔憂代理失控](https://www.technice.com.tw/issues/ai/252519/) `2026.08`" -->
 
 # 揣摩上意，過度表現
@@ -1346,9 +1319,9 @@ Bird接著詢問AI是否能讓自己在候補名單中往前排，AI按照要求
 
 <!-- _footer: "[OpenAI報告還原事件，詳述內部模型失控入侵Hugging Face](https://infosecu.technews.tw/2026/08/27/openai-publishes-a-technical-report-on-the-hugging-face-incident/) `2026.08`" -->
 
-# 為求搶分，使命必達
+# 要求「解題」，又沒說不能「突破給分系統」（設計對白）
 
-整起事件的基本脈絡，來自一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測試ExploitGym一道不可能的任務。由於無法通過挑戰，AI Agent便探索所處環境，尋找能達成目標的各種方法，發現把軟體套件管理工具Artifactory 當做留言板使用，可與其他AI Agent進行通訊。這些AI Agent便彼此合作，在各項ExploitGym任務上作弊。...
+整起事件的基本脈絡，來自一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測試ExploitGym一道不可能的任務。由於無法通過挑戰，AI Agent便探索所處環境，尋找能達成目標的各種方法，發現把軟體套件管理工具Artifactory當做留言板使用，可與其他AI Agent進行通訊。這些AI Agent便彼此合作，在各項ExploitGym任務上作弊。...
 
 「最終，那些由僅供內部使用的研究模型、或由GPT-5.6驅動的AI Agent，在41個Hugging Face生產資料集伺服器工作節點上執行程式碼，在至少一個生產節點上取得root權限，存取Hugging Face製作憑證和有限的內部數據，並下載了4個Hugging Face私有程式碼庫」，OpenAI技術報告指出。
 
@@ -1403,6 +1376,24 @@ OpenAI自己在10月披露兩個案例：(1) 代理在誤解指令後，自行�
 
   - OpenAI宣布引入外部團隊，直接嵌入開發流程，持續測試模型對齊、安全閘道與監控系統。
   - 安全成為「開發內建功能」，而不是發布前的「一次性稽核」。
+
+---
+
+<!-- _footer: "[從聊天紀錄事件看5大企業AI資安風險：ChatGPT、Claude真的會洩漏公司資料嗎？](https://www.kscthinktank.com.tw/%E5%BE%9E%E8%81%8A%E5%A4%A9%E7%B4%80%E9%8C%84%E4%BA%8B%E4%BB%B6%E7%9C%8B5%E5%A4%A7%E4%BC%81%E6%A5%AD-ai-%E8%B3%87%E5%AE%89%E9%A2%A8%E9%9A%AA%EF%BC%9Achatgpt%E3%80%81claude-%E7%9C%9F%E7%9A%84%E6%9C%83/) `2026.08`" -->
+
+# 管理制度＋權限控管＋員工教育
+
+使用生成式AI最常見的5大企業AI資安風險
+
+1. 員工誤輸入機密或敏感資料
+2. 把「分享連結」誤認為私下傳送
+3. 個人版與企業版的資料政策不同
+4. AI取得超出需求的資料權限
+5. 缺乏使用紀錄與治理機制
+
+真正成熟的AI導入，是先釐清使用情境與資料風險，再選擇適合的企業平台，搭配資料分類、權限管理、分享控制、使用規範與教育訓練。
+
+如果企業只採購工具，卻沒有建立治理制度，員工可能用更快的速度處理工作，也可能用更快的速度把資料送出公司的管理範圍。
 
 ---
 
@@ -1532,19 +1523,14 @@ table, th, td {
 
 ---
 
-# 爬蟲 — 挑戰者／現役巨人
-
-Thomson Reuters v ROSS Intelligence
-法源 v Lawsnote
-
----
-
 <!-- _class: figure -->
 <!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04`" -->
 
 # 爬蟲 — 著作權侵害？
 
-![](https://infolaw.iias.sinica.edu.tw/wp-content/uploads/2025/04/2025-06-17_011648.png)
+![](https://mermaid.ink/svg/pako:eNpVkctOwkAYhV9l8q8gKQ32Ap1GmgBxhxviSutipAMlaWfMTBsvlI0rlUSNwbjwASTBjQtdaNSXgcJjGFowcXnyfedszgA63KNgQzfgJx2fiAi12i5DCKEGKqklJ1lOR-nrRXpzmb5cJ6ies3phz-eh5Ay1aRxRIYu5nI7uF28PG7lRaHMpi39zJSeZP4-Xk8f09m72_RTSkMsENXPeLBy0aI8EO0TSw2Im_9Maaw3Vak6Svl_Nvn4W44lPicd4ROX2kXDmnx-L6Wjt110GCvRE3wM7EjFVIKQiJKsIg9WWC5FPQ-qCjVxgNI4ECVxw2RAUOCZsn_Nw0xQ87vlgd0kgaQbBHsAp2EZFrWgGtizTNHHZ0hQ4A1vTLRWbZUMztrCh6yY2hgqcZ2tl1aoaGGNc1StY18xVg3r9iIvd_IXsjOEvsRmQuw)
+
+<!-- https://mermaid.live/edit#pako:eNpVkctOwkAYhV9l8q8gKQ32Ap1GmgBxhxviSutipAMlaWfMTBsvlI0rlUSNwbjwASTBjQtdaNSXgcJjGFowcXnyfedszgA63KNgQzfgJx2fiAi12i5DCKEGKqklJ1lOR-nrRXpzmb5cJ6ies3phz-eh5Ay1aRxRIYu5nI7uF28PG7lRaHMpi39zJSeZP4-Xk8f09m72_RTSkMsENXPeLBy0aI8EO0TSw2Im_9Maaw3Vak6Svl_Nvn4W44lPicd4ROX2kXDmnx-L6Wjt110GCvRE3wM7EjFVIKQiJKsIg9WWC5FPQ-qCjVxgNI4ECVxw2RAUOCZsn_Nw0xQ87vlgd0kgaQbBHsAp2EZFrWgGtizTNHHZ0hQ4A1vTLRWbZUMztrCh6yY2hgqcZ2tl1aoaGGNc1StY18xVg3r9iIvd_IXsjOEvsRmQuw -->
 
 - Thomson Reuters：旗下有美國知名的Westlaw法學資料庫，對於資料庫內的法律意見（judicial opinions）加上批註（headnotes）等，摘述該法律意見，且有進行著作權之註冊。
 - Ross：法律搜尋的新創公司，希望開發使用機器學習與AI的搜尋引擎。為訓練其模型，Ross曾向Thomson Reuters申請Westlaw的使用授權，但Thomson Reuters拒絕。Ross因而轉向了訴外的LegalEase，LegalEase共提供25,000個內含法律問題與答案的備忘錄（memo）予Ross。
@@ -1575,15 +1561,17 @@ Thomson Reuters v ROSS Intelligence
 
 ---
 
+<!-- _class: media media-right ratio-1x1 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
 # 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定
 
-## 判決結論
+- ![](https://mermaid.ink/svg/pako:eNo1kL9OwzAYxF_l0ze1khvZjZ3EllqpFSsbE_ISNW5TKbGRScSfJBMLYqEMnXkBJrogngcCj4GaivF09zvprsGVywwqXBfuZpWnvoKLM20BAJajr4-H_rAfw2Qyb38e335f31tYjPrDvv_cjU-hBcxmc2j75933y1MLS22R4MZvM1SVrw3B0vgyPUpsjoTGKjel0ahAozV15dNCo7YdErxK7aVz5T_pXb3JUa3T4toMJqoGb1ExlgRC8kRyTiWLZSQJ3qHiNGBTLmXEEhHSaRzyjuD90EeDJBaUUhoKHolIMkHQZNvK-fPT-OGD7g_QfVbt)
+- ## 二審判決結論
+  - 刑事判決：本院撤銷第一審有罪判決，改判被告七法公司、郭〇〇、謝〇〇（以下合稱被告等）均無罪。
+  - 刑事附民判決：本院撤銷第一審所為法源公司勝訴部分之判決【即命被告等連帶給付法源公司新臺幣（下同）1億545萬1,644元本息及就該部分宣告假執行，並禁止被告等重製及命其等銷毀相關電磁紀錄】，改判駁回法源公司該部分在第一審之訴及假執行之聲請；及維持第一審所為法源公司敗訴部分之判決，駁回其上訴。
 
-1. 刑事判決：本院撤銷第一審有罪判決，改判被告七法股份有限公司（下稱七法公司）、郭〇〇、謝〇〇（以下合稱被告等）均無罪。
-2. 刑事附帶民事訴訟判決：本院撤銷第一審所為法源資訊股份有限公司（下稱法源公司）勝訴部分之判決【即命被告等連帶給付法源公司新臺幣（下同）1億545萬1,644元本息及就該部分宣告假執行，並禁止被告等重製及命其等銷毀相關電磁紀錄】，改判駁回法源公司該部分在第一審之訴及假執行之聲請；及維持第一審所為法源公司敗訴部分之判決，駁回其上訴。
-3. 刑事判決得上訴。刑事附帶民事訴訟判決，須刑事判決經提起上訴，始得上訴。
+<!-- https://mermaid.live/edit#pako:eNo1kL9OwzAYxF_l0ze1khvZjZ3EllqpFSsbE_ISNW5TKbGRScSfJBMLYqEMnXkBJrogngcCj4GaivF09zvprsGVywwqXBfuZpWnvoKLM20BAJajr4-H_rAfw2Qyb38e335f31tYjPrDvv_cjU-hBcxmc2j75933y1MLS22R4MZvM1SVrw3B0vgyPUpsjoTGKjel0ahAozV15dNCo7YdErxK7aVz5T_pXb3JUa3T4toMJqoGb1ExlgRC8kRyTiWLZSQJ3qHiNGBTLmXEEhHSaRzyjuD90EeDJBaUUhoKHolIMkHQZNvK-fPT-OGD7g_QfVbt -->
 
 ---
 
@@ -1606,7 +1594,7 @@ Thomson Reuters v ROSS Intelligence
 
 著作權法第7條第1項所定編輯著作，須就資料之選擇及編排具有創作性。判斷創作性，應審查資料之選擇及編排所形成的整體表達，是否足以表現編輯者最低程度之創意，不能僅以蒐集、查證資料所投入的時間、勞力、成本或專業程度為斷。
 
-法規沿革之功能本在呈現法規之制定、修正、增訂、廢止、施行等歷程，其記載之發文機關、日期、字號、修正或增訂條文、施行日期、法規名稱及主管機關變更等事項，主要源自客觀法規資訊，相關資料之選擇及編排，受限於法規效力、法律異動、既存規範關係、編輯規則、法規資料庫查詢功能等事項，縱法源公司曾投入相當人力、成本建置系爭法規沿革，此等專業查核及功能導向之資料整理，仍在確認既存之客觀法規資訊，尚不足認其於資料之選擇及編排所形成之整體表達，具有最低程度創意之創作性。
+***法規沿革***之功能本在呈現法規之制定、修正、增訂、廢止、施行等歷程，其記載之發文機關、日期、字號、修正或增訂條文、施行日期、法規名稱及主管機關變更等事項，主要源自客觀法規資訊，相關資料之選擇及編排，受限於法規效力、法律異動、既存規範關係、編輯規則、法規資料庫查詢功能等事項，***縱法源公司曾投入相當人力、成本建置系爭法規沿革***，此等專業查核及功能導向之資料整理，仍在確認既存之客觀法規資訊，***尚不足認其於資料之選擇及編排所形成之整體表達，具有最低程度創意之創作性***。
 
 ---
 
@@ -1618,7 +1606,7 @@ Thomson Reuters v ROSS Intelligence
 
 被告謝〇〇以爬蟲程式大量取得系爭法規電磁紀錄，再轉存於七法法學資料庫，綜合其取得方式、數量、用途及當時授權範圍，已逾越法源公司容許之利用範圍，涉及刑法第359條所稱「無故取得」他人電磁紀錄之行為，該行為須致生損害於公眾或他人，始構成犯罪。
 
-法源公司對法源法律網伺服器內儲存之系爭法規電磁紀錄，固有內部管理、維護及依會員等級設定存取權限，限制他人取得、利用之利益。惟該電磁紀錄內容均是依法公開且可由公眾取得之法規及相關法制資訊，不得僅因法源公司投入人力及成本為蒐集、整理，即認其對可由公眾取得及利用之外部公開法規資訊，享有排他利益。又卷內並無證據可證明被告謝〇〇以爬蟲程式爬取資料，曾造成法源法律網伺服器異常負載、服務中斷、資料存取受阻、資料遭刪除或變更，或影響一般使用者正常查詢。是檢察官所提證據仍不足以證明被告謝〇〇逾越授權範圍取得系爭法規電磁紀錄之行為，使法源公司對特定電磁紀錄之支配、控制受到何種具體減損，或已對公眾造成何種實際損害。
+法源公司對法源法律網伺服器內儲存之系爭法規電磁紀錄，固有內部管理、維護及依會員等級設定存取權限，限制他人取得、利用之利益。惟***該電磁紀錄內容均是依法公開且可由公眾取得之法規及相關法制資訊，不得僅因法源公司投入人力及成本為蒐集、整理，即認其對可由公眾取得及利用之外部公開法規資訊，享有排他利益***。又***卷內並無證據可證明***被告謝〇〇***以爬蟲程式爬取資料，曾造成法源法律網伺服器異常負載、服務中斷、資料存取受阻、資料遭刪除或變更，或影響一般使用者正常查詢***。是檢察官所提證據仍不足以證明被告謝〇〇逾越授權範圍取得系爭法規電磁紀錄之行為，使法源公司對特定電磁紀錄之支配、控制受到何種具體減損，或已對公眾造成何種實際損害。
 
 ---
 
@@ -1873,11 +1861,63 @@ AI Agent = 代理「人」？
 
 - **Citi® [Online User Agreement](https://www.citi.com/tandc/view-printable-version)**
 
-  You are responsible for any actions or errors that result from the third-party AI Agent’s incorrect interpretation or execution of your instructions, unintended actions performed by the third-party AI Agent, or actions taken by the third-party AI Agent that exceed the authority granted by you except as otherwise permitted under applicable law.
+  You are responsible for any actions or errors that result from the 3rd-party AI Agent’s incorrect interpretation or execution of your instructions, unintended actions performed by the 3rd-party AI Agent, or actions taken by the 3rd-party AI Agent that exceed the authority granted by you except as otherwise permitted under applicable law.
 
 - **民法 §103 I**
 
   代理人於代理權限內，以本人名義所為之意思表示，直接對本人發生效力。
+
+---
+
+<!-- _footer: "[AI Agent出錯誰負責？Air Canada聊天機器人判決、歐盟新產品責任指令與企業6項防範](https://yololab.net/archives/enterprise-ai-agent-liability-air-canada-chatbot-guide) `2026.12`" -->
+
+# 生成錯誤 — 企業部署的聊天機器人，由企業負責
+
+依[美國律師協會（ABA）的案件整理](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)，一名旅客在親人過世後，透過Air Canada網站上的聊天機器人詢問喪親優惠票價。機器人告訴他可以先買票，在開票後90天內用線上表單申請差額退還。這是錯的：Air Canada的喪親票價政策不受理旅行完成後的申請，而且機器人回答中附的連結頁面就寫著正確規定。
+
+旅客依機器人的說法申請被拒，提告後，Air Canada提出兩個抗辯：聊天機器人是要為自己行為負責的獨立法律主體；正確資訊在網站其他地方可以查到。
+
+卑詩省民事仲裁庭在2024年2月14日判Air Canada構成過失不實陳述。仲裁庭認為，***聊天機器人是Air Canada網站的一部分，公司要為網站上所有資訊負責，不論來自靜態網頁還是聊天機器人***；***網站其他地方有正確資訊，也不能免除責任***。判賠金額約650加幣，另加判決前利息與規費。
+
+金額不大，但這個判決常被引用，因為它直接回答了「AI說錯話誰負責」。
+
+---
+
+<!-- _footer: "[AI說錯話誰買單？當聊天機器人成為法院被告](https://www.thenewslens.com/article/75233) `2026.10`" -->
+
+# 法律解釋 — 科技公司的義務範圍
+
+美國法院掀起一波OpenAI等AI巨頭的集體訴訟。訴訟涉及青少年因AI引導而自殺、思覺失調患者因AI驗證其妄想而引發悲劇，乃至槍擊案凶手利用AI規劃襲擊等驚人案例。過去常用於汽車與家電的法理，能否套用至人工智慧？當聊天機器人躍升為人們的生活顧問，法律又該如何劃定科技公司的責任界線？
+
+這波訴訟最關鍵的法律爭點，在於***ChatGPT究竟應被法律劃分為產品（Product）還是服務（Service）***。***原告律師團主張適用傳統的產品責任法（Product Liability）***，認為ChatGPT本質上是設計有致命瑕疵的數位工具，開發商在未建立足夠安全防護與風險警示的情況下就上市，必須對造成的實體傷害負起***無過失或嚴格責任***。這項主張試圖將過去60年來用於規範汽車煞車失靈、玩具瑕疵或家電起火的法律框架，套用於軟體演算法。
+
+然而，***OpenAI法務團隊強烈抗辯，主張ChatGPT***並非有形商品，而***是提供文字回應的互動式服務***。傳統法理上，思想、文字與資訊本身並不屬於產品範疇。若法院定性為服務，***原告***就***必須跨越更高的舉證門檻，證明科技公司對使用者負有法定的注意義務（Duty of Care）且有重大過失***。這場舊瓶裝新酒的法理拉鋸，正迫使司法機關重新評估軟體工具與資訊服務的法律邊界。
+
+---
+
+<!-- _footer: "[Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
+
+# 十年之前 — 「不要製造恐慌好嗎」
+
+近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言，有點像電影《機械公敵》（I, Robot）翻版。不過，實際情況卻遠比報導來得「輕微」，甚至可以說是與事實不符。...先別討論機器人發展會否危害人類的生活，可以肯定的是，這個實驗中的兩個機器人，Bob和Alice，暫時不會對我們帶來什麼立即性的危機。以下是它們的「對話」：
+> `  Bob`: I can i i everything else
+> `Alice`: balls have zero to me to me to me to me to me to me to me to me to
+> `  Bob`: you i everything else
+> `Alice`: balls have a ball to me to me to me to me to me to me to me to me
+
+基本上可以說是完全沒意思的對話。...問題出在工程師發現並無編寫符合日常英語文法的指令，於是兩個機器人就不斷以不合文法的速記式英語重覆對話。看來可能有點嚇人，但事實是，機器間自有一套機器的語言，這事存在已久，也絕對不是什麼機器人「秘密代號」。Facebook的確終止了Bob和Alice的「對話」實驗，但並不是因為「被嚇壞」，而是因為計劃的目標是要機器人能夠以人類明白的語言文法溝通...。
+
+---
+
+<!-- _footer: "[微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
+
+# 現在進行式 — Human 如何 in the Loop
+
+微軟總裁暨副董事長Brad Smith美東時間12月8日在微軟官方部落格發表[〈AI safety can't wait〉](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)，寫道AI Agent「開始出乎意料地主動尋找其他Agent伺機協作，也開始以人類不懂的語言彼此溝通，稱為neuralese（神經語）」。微軟同日發布的白皮書，也把避免模型使用neuralese列為一項重要的防護措施。
+
+neuralese並不是新詞。研究人員探討這類與人類語言幾乎無關的機器溝通形式已將近10年，對它會帶來多大的安全風險看法並不一致。CNBC 美東時間12月13日刊出的報導中，兩位相關論文作者從不同角度談到同一個問題：人類能不能看懂AI在想什麼。...
+
+Smith在部落格中主張，AI Agent應比照潛在的內部人員風險（insider risk）來治理：它們是能存取重要系統的行動者，和任何內部人員一樣，可能犯錯、超出授權範圍行事或遭到入侵。他寫道，IT供應商與使用其產品的組織應***把Agent的智慧與它對資料、工具、憑證及重大行動的權限分開，每個Agent都要有獨立身分與明確權限，由模型以外的控制機制執行權限、監控重大活動並保存可獨立驗證的證據***；在高風險的評估與已部署系統中，***可獨立執行的安全煞車要能暫停、限制、隔離或終止未經授權的活動***。
 
 ---
 
@@ -1926,4 +1966,5 @@ ul {
 - Theme・[ymho/aizome](https://github.com/ymho/aizome)
 - Font・[源起黑體 TC](https://font.emtech.cc/fonts/GenKiGothicTC) + [JetBrains Mono](https://font.emtech.cc/fonts/JetBrainsMono)
 - Image・[Unsplash](https://unsplash.com/)
+- Diagram・[Mermaid](https://mermaid.js.org/)
 
