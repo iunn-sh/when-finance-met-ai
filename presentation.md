@@ -187,6 +187,24 @@ ul {
 
 ---
 
+<!-- _class: dense -->
+<!-- _footer: "[On-Premises地端、雲端哪個好？5大要點快速比較！](https://www.dottedsign.com/zh-tw/blog/product/on-premises) `2024.04` | [Cloud AI vs. On-Premise AI: What You Need to Know](https://www.tamr.com/blog/cloud-ai-vs-onpremise-ai-what-you-need-to-know) `2024.11`" -->
+
+# Cloud / On-Premises
+
+- ***Cloud***：中文譯為「雲端」，由供應商提供服務、支援營運與更新，使用者可遠端存取服務與資源。
+- ***On-Premises***：中文有人譯為「地端」，是指在公司內部、由公司人員管理伺服器的一種方式。
+
+|  | Cloud 雲端 | On-Premises 地端 |
+| --- | :--- | :--- |
+| **作業位置、託管方** | 雲端、服務供應商 | 企業內部、企業內部人員 |
+| **控制範圍** | 資料儲存在第三方伺服器 | 資料由企業掌控 |
+| **技術維護與安全性** | 依賴服務商的安全團隊 | 依賴內部IT / MLOps人員技術 |
+| **成本結構** | 訂閱：<br>前期成本較低、依用量付費 | 架設、維運：<br>前期投入成本高，後期高用量時單位成本較易攤平 |
+| **儲存與運算能力** | 可根據企業需求進行擴展，彈性擴縮運算資源 | 規模與能力受硬體規模限制；低延遲、可離線運作 |
+
+---
+
 <!-- _class: lead -->
 
 # 最新AI應用及發展軌跡
