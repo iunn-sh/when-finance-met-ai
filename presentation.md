@@ -371,6 +371,34 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 ---
 
+<!-- _class: cards card-top -->
+<!-- _footer: "[Understanding the Key Components of IAM in 2026](https://sennovate.com/blog/components-of-iam/) `2026.08`" -->
+
+# Identity and Access Management (IAM)
+
+- **Authentication 身分驗證**
+
+  Verifying Identity
+  - Are you who you say you are?
+  - Passwords / MFA / passkeys / biometrics
+- **Authorization 授權**
+
+  Enforcing the Right Access
+  - What are you allowed to do?
+  - Role-based / attribute-based policies
+- **Administration 管理**
+
+  Managing the Identity Lifecycle
+  - How is your access managed over time?
+  - Provisioning / role changes
+- **Auditing 稽核**
+
+  Proving Accountability
+  - Can you prove what happened?
+  - Logging / monitoring / reporting 
+
+---
+
 <!-- _class: cards -->
 <!-- _footer: "[什麼是資訊安全？](https://www.cloudflare.com/zh-tw/learning/security/what-is-information-security/)" -->
 
