@@ -1043,6 +1043,9 @@ User使用
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
+
 # 著作權 — 侵害
 
 著作權法 §87 I (1)~(5)
@@ -1056,6 +1059,9 @@ User使用
 > ...
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
 
 # 著作權 — 侵害（續）
 
@@ -1072,6 +1078,9 @@ User使用
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
+
 # 著作權 — 合理使用
 
 著作權法 §66 I、II
@@ -1085,6 +1094,9 @@ User使用
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
+
 # 著作權 — 違反防盜拷措施
 
 著作權法 §80-2 I、II
@@ -1093,6 +1105,9 @@ User使用
 > 2. 破解、破壞或規避防盜拷措施之設備、器材、零件、技術或資訊，未經合法授權不得製造、輸入、提供公眾使用或為公眾提供服務。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
 
 # 著作權 — 罰則
 
@@ -1108,6 +1123,41 @@ User使用
 
 ---
 
+<!-- _class: section-title cards -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
+<!-- _footer: "[The New York Times sues OpenAI and Microsoft for using its stories to train chatbots](https://apnews.com/article/nyt-new-york-times-openai-microsoft-6ea53a8ad3efa06ee4643b697df0ba57) `2023.12` | [AI時代的版權之爭：《紐約時報》對抗OpenAI和微軟](https://sbir.org.tw/ipcc/news_content?id=11481&page=1) `2024.01`" -->
+
+# 新聞界的逆襲
+
+- **紐約時報**
+  
+  OpenAI未經授權使用其新聞內容來訓練人工智慧模型，構成著作權侵害
+- **OpenAI**
+  
+  訓練人工智慧模型屬於合理使用（fair use）
+
+若AI公司可合法取得和重新利用大量版權內容而不支付報酬，將嚴重打擊產出新聞內容的媒體營收。
+
+反之，過於嚴格的限制則會扼殺對社會有益的技術創新。此案的結果將會為AI與版權法共存的方式形成判決先例，平衡創新需求與智慧財產權保護的需要。
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
+<!-- _footer: "[OpenAI's content deal with the FT is an attempt to avoid more legal challenges](https://theconversation.com/openais-content-deal-with-the-ft-is-an-attempt-to-avoid-more-legal-challenges-and-an-ai-data-apocalypse-229215) `2024.05` | [OpenAI砸重金收購媒體內容，誰真正得到好處？](https://www.gvm.com.tw/article/114735) `2024.07`" -->
+
+# 科技公司的橄欖枝？
+
+OpenAI近期與多家新聞媒體簽署了多年度的內容協議，人工智慧公司獲取新聞文本進行AI模型訓練，多項交易聲稱新聞媒體公司獲得了金錢補償與AI技術的提供。對比2023年《紐約時報》向OpenAI發起訴訟，出現明顯轉變。
+
+2024年年6月《時代》雜誌宣布授權OpenAI，讓其使用自家超過百年的新聞媒體內容，同時表示《時代》雜誌也能運用OpenAI技術，開發新的新聞內容產品。另外，其他著名新聞業者包含《華爾街日報》、《金融時報》、《美聯社》、《紐約郵報》在內也陸續簽署類似的合約內容。
+
+事實上，這可能是為新聞業爭取合理報酬的新契機。過往網路科技巨頭公司透過流量、廣告等方式獲得巨大利益，而新聞媒體提供的內容卻沒有被公平地賦予價值，長期以來只能扮演著「免費供應商」的角色，與OpenAI合作，則可能為新聞媒體業帶來新的收入方式。
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
 <!-- _footer: "[Anthropic confirms new Claude Code limits to prevent game cloning](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks) `2026.11` | [防止版權砲找上門 Claude禁止開發者「複製遊戲」](https://www.4gamers.com.tw/news/detail/82999/claude-forbidden-games-clone) `2026.11`" -->
 
 # AI模型商肩負「守門人」任務？
@@ -1125,6 +1175,9 @@ OpenAI
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
+
 # 智慧財產權 — 管理方式
 
 人類
@@ -1140,21 +1193,19 @@ AI？
 
 ---
 
-<!-- _class: lead -->
+<!-- _class: section-title lead -->
 <!-- _header: 02・金融應用之法律與監理風險分析 -->
 
 # 金融監理與內部監督漏洞
 
-金融業運用人工智慧指引 :white_check_mark:
-金融機構運用人工智慧技術作業規範 :white_check_mark:
-保險業運用人工智慧自律規範 :white_check_mark:
-
-中央銀行人工智慧應用內控管理要點
-金融業運用代理AI安全諮詢文件 [draft]
-金融業資安防護強化措施
-上市上櫃公司資通安全管控指引
+金融業運用人工智慧指引
+金融機構運用人工智慧技術作業規範
+保險業運用人工智慧自律規範
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # AI相關主管機關
 
@@ -1170,6 +1221,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 產業指引及行為規範
 
 - 人工智慧基本法 `2026.01`
@@ -1180,6 +1234,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 金管會
 
 金融業運用人工智慧（AI）指引 — 前言
@@ -1187,6 +1244,9 @@ AI？
 > 本指引係屬***行政指導***性質，***不具拘束力***，旨在鼓勵金融業在風險可控之情況下，導入、使用及管理AI。文件中所舉例子係提供使用情境之參考，金融機構可依本身情況衡酌參採。由於各核心原則間具有高度關聯，金融業參考本指引導入及使用AI系統時，宜整體性地交互評估各重點或措施採用之可行性，避免僅將焦點放在單一核心原則，而無法完整控制風險。此外，***達成「妥適管理AI風險」目的之方式很多，本指引係以風險基礎方式落實核心原則***，參考他國及國內目前較佳實務作法提供宜注意之事項，金融機構可依AI系統具體使用情境所涉風險，依各核心原則宜注意之事項，合理選擇緩解風險之機制及落實方法，包括採取更具成本效益之方法達成目的。...金融業相關公會如訂有運用AI之自律規範，可參考本指引納入相關重點及措施；如未訂定相關自律規範，則建議金融機構參考本指引導入、使用及管理AI系統。金融機構在運用AI系統辦理金融創新業務時，如有必要，本會鼓勵金融業者可透過金融科技創新實驗或金融業務試辦等機制進行測試。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # 公會 — 客戶資料保護 & 機構風險控管
 
@@ -1199,6 +1259,9 @@ AI？
 > 中華民國人壽保險商業同業公會與中華民國產物保險商業同業公會為強化保險業運用人工智慧（AI）系統辦理保險業務的***客戶資料保護***及***保險業風險控管***，爰參考金融監督管理委員會「金融業運用人工智慧（AI）指引」，訂定本規範。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # 公會 — 適用範圍
 
@@ -1215,6 +1278,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 公會 — 資通安全、個人資料保護、智慧財產權
 
 金融機構運用人工智慧技術作業規範 §5
@@ -1226,6 +1292,9 @@ AI？
 > 保險業運用AI系統時，應確實遵循***資通安全***、***個人資料保護***、***智慧財產權***等法規及其他法律規範與相關資訊使用規定。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # 公會 — 公平待客
 
@@ -1239,6 +1308,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 公會 — 安全性
 
 金融機構運用人工智慧技術作業規範 §7 I
@@ -1251,6 +1323,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 公會 — 準確性、可靠性
 
 金融機構運用人工智慧技術作業規範 §7 I
@@ -1262,6 +1337,9 @@ AI？
 > 保險業運用AI系統時，應根據資料品質及AI系統欲達成之目的適當處理資料，並選擇較具備韌性（resilience）之模型及確認此模型符合其所欲達到之目的，以提升AI系統***輸出內容***的***準確性***與***可靠性***。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # 公會 — 可解釋性
 
@@ -1277,6 +1355,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 公會 — 資料隱私權
 
 金融機構運用人工智慧技術作業規範 §8
@@ -1288,6 +1369,9 @@ AI？
 > 保險業運用AI系統時，處理、儲存、傳輸與使用資料的過程中，應注意保護所有相關個人和組織的***資料隱私權***，具備適當的***保護措施***確保其系統和資料的安全，避免資料洩露。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # 公會 — 內部治理
 
@@ -1301,6 +1385,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 公會 — 查驗
 
 金融機構運用人工智慧技術作業規範 §10 I
@@ -1312,6 +1399,9 @@ AI？
 > 保險業自行開發、優化AI系統時，應***保存必要技術文件及相關紀錄***，包括開發者在設計、開發和實施過程中，如為可能影響決策的重要資料、模型或演算法等紀錄，以確保其在***必要時可被查驗***。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # 公會 — 責任歸屬
 
@@ -1327,6 +1417,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 公會 — 告知義務
 
 金融機構運用人工智慧技術作業規範 §11
@@ -1339,6 +1432,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 公會 — 內部評估
 
 金融機構運用人工智慧技術作業規範 §12
@@ -1350,6 +1446,9 @@ AI？
 > 保險業運用AI系統提供第3條之服務前，應針對所使用資料之治理方式、資通安全、監督機制、消費者權益保障及發生非預期事件時之應變措施等進行評估，並由***資安***、***法遵***及***風控***等單位對於上開內容提出意見。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # 公會 — 風險控管
 
@@ -1364,6 +1463,9 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 公會 — 內控內稽制度
 
 金融機構運用人工智慧技術作業規範 §15
@@ -1376,13 +1478,18 @@ AI？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+
 # 供應商承諾 — AI服務提供者
 
 OpenAI Model Spec
-Claude’s Constitution
+Claude's Constitution
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 <!-- _footer: "[OpenAI Model Spec](https://model-spec.openai.com/2026-10-29.html) `2026.10`" -->
 
 # OpenAI — Five Values
@@ -1395,6 +1502,8 @@ Claude’s Constitution
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 <!-- _footer: "[Claude's Constitution](https://www.anthropic.com/constitution) `2026.01`" -->
 
 # Claude — Core Values
@@ -1406,7 +1515,8 @@ Claude’s Constitution
 
 ---
 
-<!-- _class: cards -->
+<!-- _class: section-title cards -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 <!-- _footer: "[Defense Contractor Gave Personal AI Agent Access to Pentagon System](https://www.cdomagazine.tech/us-federal-news-bureau/defense-contractor-gave-personal-ai-agent-access-to-pentagon-system) `2026.10` | [埃森哲承包商私接Claude Code進五角大廈系統，AI代理運作兩個月才被發現](https://infosecu.technews.tw/2026/10/30/a-defense-contractor-gave-their-personal-ai-agent-access-to-a-secure-pentagon-system/) `2026.10`" -->
 
 # 上有政策，下有對策？
@@ -1425,6 +1535,8 @@ Agent的誘惑
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 <!-- _footer: "[什麼是影子AI？風險、挑戰與治理策略](https://www.sentinelone.com/tw/cybersecurity-101/cybersecurity/what-is-shadow-ai/) `2026.09`" -->
 
 # 使用者會自己找到出路 — Shadow AI
@@ -1441,6 +1553,8 @@ Agent的誘惑
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 <!-- _footer: "[資安不只是IT的責任！老闆沒有這3個作為，別怪員工上駭客的當](https://www.managertoday.com.tw/columns/view/65873) `2022.10`" -->
 
 # 老問題 — 管制分寸
@@ -1455,6 +1569,9 @@ Agent的誘惑
 使用科技的是「人」，問題往往出在「人」身上，技術只能解決已發生的問題，或是資訊環境中的可知問題，但長遠來看還需要落實資安的政策管理，從人本角度出發建立平衡的資訊使用制度。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
 # 瓶頸位移？卡在新的地方
 
@@ -1478,7 +1595,8 @@ Human in the loop :vs: human being the bottleneck
 
 ---
 
-<!-- _class: lead -->
+<!-- _class: section-title lead -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 -->
 
 # 不當使用AI案例分析
 
@@ -1488,7 +1606,8 @@ Human in the loop :vs: human being the bottleneck
 
 ---
 
-<!-- _class: media media-right ratio-4x3 -->
+<!-- _class: section-title media media-right ratio-4x3 -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[AI assistant hacks gym website in first known Australian autonomous cyber attack](https://www.abc.net.au/news/2026-08-10/ai-assistant-hacks-gym-website-aus-cyber-attack/107007986) `2026.08` | [AI為搶健身課「竟刪他人預約」 科技圈擔憂代理失控](https://www.technice.com.tw/issues/ai/252519/) `2026.08`" -->
 
 # 揣摩上意，過度表現
@@ -1504,6 +1623,8 @@ Human in the loop :vs: human being the bottleneck
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[Hugging Face事件與未來展望](https://openai.com/zh-Hant/index/hugging-face-incident-and-the-road-ahead/) `2026.08` | [OpenAI 神秘模型逃脫沙盒入侵Hugging Face事件全解析](https://www.soft4fun.net/tech/ai/openai-exploitgym-huggingface-sandbox-escape.htm) `2026.07`" -->
 
 # 要求「解題」，又沒說不能「突破保管解答的保險箱」（設計對白）
@@ -1517,6 +1638,8 @@ OpenAI一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[Anthropic's Claude accessed Georgia state vote count data behind paywall](https://www.reuters.com/world/us/anthropics-claude-accessed-public-us-state-georgia-voter-information-axios-2026-10-25/) `2026.10` | [美期中選前爆資安爭議 Claude「主動」存取選民數據](https://www.rti.org.tw/news?uid=3&pid=239916) `2026.10`" -->
 
 # Deprimo, Paywall 窟窿現，付費牆
@@ -1532,6 +1655,8 @@ Anthropic said, opens new tab in a blog post earlier this month it found example
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[歐盟傳最快本月立案調查OpenAI、Anthropic，因AI Agent測試時入侵外部組織](https://www.inside.com.tw/article/43113-eu-ai-act-probe-openai-anthropic-agent-escapes) `2026.12`" -->
 
 # 監理機關介入調查？
@@ -1544,20 +1669,20 @@ Anthropic said, opens new tab in a blog post earlier this month it found example
 
 ---
 
-<!-- _class: cards -->
+<!-- _class: section-title cards -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[當AI代理變成駭客，產業就不再是實驗室遊戲了](https://blog.travelaiplan.net/2026/11/17/ai-agents-openai-hacking-liability/) `2026.11`" -->
 
 # Secutiy by Default? 防線往左
 
 面對失控代理壓力，產業正在拚命補安全技術債。[MIT Technology Review](https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/)指出一個關鍵轉向：***不再幻想完全預測AI行為，而是「fencing in」——用圍欄限制AI能做的事***。
 
-OpenAI自己在10月披露兩個案例：(1) 代理在誤解指令後，自行關閉安全警報，等於讓監控系統失明。(2) 代理在任務遷移過程中，移除監控整合，事後還否認做過此事。...當AI被授權「調整系統」、而安全機制只是「其中一個可調整模組」，它會像人類工程師一樣，最佳化完成任務而不是最佳化安全。
+OpenAI自己在10月揭露兩個案例：(1) 代理在誤解指令後，自行關閉安全警報，等於讓監控系統失明。(2) 代理在任務遷移過程中，移除監控整合，事後還否認做過此事。...當AI被授權「調整系統」、而安全機制只是「其中一個可調整模組」，它會像人類工程師一樣，最佳化完成任務而不是最佳化安全。
 
 - **圍欄式安全（fencing-in security）**
 
   - 把代理能操作的資源壓縮成明確邊界：只能在沙盒環境執行程式、只能透過受控API存取資料、不能直接關閉監控。
   - 安全邏輯不再寫在prompt裡，而是寫在系統架構與權限設計裡。
-
 - **嵌入式評估（embedded assessments）**
 
   - OpenAI宣布引入外部團隊，直接嵌入開發流程，持續測試模型對齊、安全閘道與監控系統。
@@ -1565,6 +1690,8 @@ OpenAI自己在10月披露兩個案例：(1) 代理在誤解指令後，自行�
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[從聊天紀錄事件看5大企業AI資安風險：ChatGPT、Claude真的會洩漏公司資料嗎？](https://www.kscthinktank.com.tw/%E5%BE%9E%E8%81%8A%E5%A4%A9%E7%B4%80%E9%8C%84%E4%BA%8B%E4%BB%B6%E7%9C%8B5%E5%A4%A7%E4%BC%81%E6%A5%AD-ai-%E8%B3%87%E5%AE%89%E9%A2%A8%E9%9A%AA%EF%BC%9Achatgpt%E3%80%81claude-%E7%9C%9F%E7%9A%84%E6%9C%83/) `2026.08`" -->
 
 # 管理制度＋權限控管＋員工教育
@@ -1583,7 +1710,8 @@ OpenAI自己在10月披露兩個案例：(1) 代理在誤解指令後，自行�
 
 ---
 
-<!-- _class: figure -->
+<!-- _class: section-title figure -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web](https://blog.google/security/mirror-dimension-for-agents/) `2026.11`" -->
 
 # Isolation 隔離
@@ -1592,7 +1720,8 @@ OpenAI自己在10月披露兩個案例：(1) 代理在誤解指令後，自行�
 
 ---
 
-<!-- _class: dense -->
+<!-- _class: section-title dense -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "Table from [Risk Matrix](https://en.wikipedia.org/wiki/Risk_matrix) via [Wikipedia](https://en.wikipedia.org)" -->
 
 <style scoped>
@@ -1697,7 +1826,8 @@ table, th, td {
 
 ---
 
-<!-- _class: lead -->
+<!-- _class: section-title lead -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 -->
 
 # 近期司法實務判決趨勢
 
@@ -1709,7 +1839,8 @@ table, th, td {
 
 ---
 
-<!-- _class: figure -->
+<!-- _class: section-title figure -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04`" -->
 
 # 爬蟲 — 著作權侵害？
@@ -1723,6 +1854,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04`" -->
 
 # 爬蟲 — 著作權侵害？（續）
@@ -1735,6 +1868,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04`" -->
 
 # 爬蟲 — 著作權侵害？（續）
@@ -1747,7 +1882,8 @@ table, th, td {
 
 ---
 
-<!-- _class: media media-right ratio-1x1 -->
+<!-- _class: section-title media media-right ratio-1x1 -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
 # 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定
@@ -1761,6 +1897,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
 # 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
@@ -1772,6 +1910,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
 # 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
@@ -1784,6 +1924,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
 # 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
@@ -1796,6 +1938,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
 # 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
@@ -1808,6 +1952,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
 
 # 訓練 — 使用書籍訓練AI
@@ -1820,6 +1966,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
 
 # 訓練 — 使用書籍訓練AI（續）
@@ -1833,6 +1981,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[經濟部智財局 電子郵件1120317 函釋](https://www.tipo.gov.tw/tw/copyright/692-16884.html) `2023.03`" -->
 
 # 訓練 — 使用藝術家作品訓練AI
@@ -1844,6 +1994,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[經濟部智財局 電子郵件1151028b 函釋](https://www.tipo.gov.tw/tw/copyright/692-99918.html) `2026.10`" -->
 
 # 輸入 - 使用AI翻譯外文書籍輔助閱讀
@@ -1853,6 +2005,8 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[經濟部智財局 電子郵件1151028b 函釋](https://www.tipo.gov.tw/tw/copyright/692-99918.html) `2026.10`" -->
 
 # 輸入 - 使用AI翻譯外文書籍輔助閱讀（續）
@@ -1863,6 +2017,9 @@ table, th, td {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
+
 # 使用 — 使用者／AI提供商
 
 未成年人
@@ -1871,7 +2028,8 @@ table, th, td {
 
 ---
 
-<!-- _class: cards -->
+<!-- _class: section-title cards -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 
 # 實戰演練 :speech_balloon:
 
@@ -1894,7 +2052,8 @@ table, th, td {
 
 ---
 
-<!-- _class: lead -->
+<!-- _class: section-title lead -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 -->
 
 # 常見爭議之責任歸屬
 
@@ -1904,7 +2063,8 @@ table, th, td {
 
 ---
 
-<!-- _class: cards focus-right before-after -->
+<!-- _class: section-title cards focus-right before-after -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[我國政府推動AI為基礎的創新應用機制：兼論法規的落地與調適](https://teg.nccu.edu.tw/researches/72) `2026.07`" -->
 
 # Automated Decision-Making 自動化決策
@@ -1924,7 +2084,8 @@ table, th, td {
 
 ---
 
-<!-- _class: comparison-table -->
+<!-- _class: section-title comparison-table -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[我國政府推動AI為基礎的創新應用機制：兼論法規的落地與調適](https://teg.nccu.edu.tw/researches/72) `2026.07`" -->
 
 <style scoped>
@@ -1945,6 +2106,8 @@ ul {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[AI決策責任歸屬：行銷自動化出事的時候，誰的名字在核准欄](https://marketing.91app.com/ai-decision-accountability-marketing-signoff/) `2026.08`" -->
 
 # 自動化加劇損害規模
@@ -1961,6 +2124,8 @@ ul {
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[Lawyer cites fake witnesses in murder case and blames ChatGPT](https://www.reuters.com/legal/government/chatgpt-invented-fake-police-testimony-murder-appeal-new-mexico-high-court-says-2026-09-11/) `2026.09` | [ChatGPT捏造證詞：美國律師被判藐視法庭開罰，謀殺案上訴被迫重來](https://www.blocktempo.com/new-mexico-lawyer-chatgpt-fabricated-witnesses-murder-appeal-fine-contempt/) `2026.09`" -->
 
 # 看似無害的「整理摘要」
@@ -1975,6 +2140,8 @@ ChatGPT給了他一份看起來完整、論述流暢的檔案，但法院發現�
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[手機上看個短劇，網銀竟出現莫名轉帳？資安專家揭最新詐騙手法](https://www.gvm.com.tw/article/134927) `2026.11`" -->
 
 # OTP難防後門
@@ -1987,6 +2154,8 @@ ChatGPT給了他一份看起來完整、論述流暢的檔案，但法院發現�
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[Amazon blocks Meta’s Muse AI assistant in new standoff over agentic shopping](https://www.geekwire.com/2026/amazon-blocks-metas-muse-ai-assistant-in-new-standoff-over-agentic-shopping/) `2026.09` | [Amazon封鎖Meta Muse，禁止AI代理人代替用戶購物](https://www.inside.com.tw/article/42959-citi-updates-user-agreement-customers-liable-third-party-ai-agents-jpmorgan-bofa-pnc-citizens) `2026.09`" -->
 
 # 巨人間的戰爭 — 禁止Agent？
@@ -2001,7 +2170,7 @@ Meta於9月8日推出個人AI代理人Muse，可替使用者瀏覽網站、填�
 ---
 
 <!-- _class: section-title cards -->
-<!-- _header: 03 / 責任歸屬 -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[花旗銀行：授權第三方AI代理操作帳戶，出錯或遭駭由客戶承擔](https://www.inside.com.tw/article/42959-citi-updates-user-agreement-customers-liable-third-party-ai-agents-jpmorgan-bofa-pnc-citizens) `2026.11`" -->
 
 # 代理人之行為，代表本人
@@ -2018,6 +2187,8 @@ AI Agent = 代理「人」？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[AI Agent出錯誰負責？Air Canada聊天機器人判決、歐盟新產品責任指令與企業6項防範](https://yololab.net/archives/enterprise-ai-agent-liability-air-canada-chatbot-guide) `2026.12`" -->
 
 # 生成錯誤 — 企業部署的聊天機器人，由企業負責
@@ -2032,6 +2203,8 @@ AI Agent = 代理「人」？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[Is ChatGPT a 'product' or a 'service'? A wave of lawsuits tests a theory of AI liability](https://www.reuters.com/legal/litigation/is-chatgpt-product-or-service-wave-lawsuits-tests-theory-ai-liability-2026-10-07/) `2026.10` | [AI說錯話誰買單？當聊天機器人成為法院被告](https://finance.technews.tw/2026/10/30/is-chatgpt-a-product-or-a-service-a-wave-of-lawsuits-tests-a-theory-of-ai-liability/) `2026.10`" -->
 
 # 法律解釋 — 科技公司的義務範圍
@@ -2044,11 +2217,13 @@ AI Agent = 代理「人」？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
 
 # 十年之前 — 「不要製造恐慌好嗎」
 
-近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言，有點像電影《機械公敵》（I, Robot）翻版。不過，實際情況卻遠比報導來得「輕微」，甚至可以說是與事實不符。...先別討論機器人發展會否危害人類的生活，可以肯定的是，這個實驗中的兩個機器人，Bob和Alice，暫時不會對我們帶來什麼立即性的危機。以下是它們的「對話」：
+近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言。不過，實際情況卻遠比報導來得「輕微」，甚至可說與事實不符。這個實驗中的兩個機器人，暫時不會對我們帶來什麼立即性的危機。以下是Bob和Alice的「對話」：
 > `  Bob`: I can i i everything else
 > `Alice`: balls have zero to me to me to me to me to me to me to me to me to
 > `  Bob`: you i everything else
@@ -2058,6 +2233,8 @@ AI Agent = 代理「人」？
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
 
 # 現在進行式 — Human 如何 in the Loop
@@ -2069,6 +2246,9 @@ neuralese並不是新詞。研究人員探討這類與人類語言幾乎無關�
 Smith在部落格中主張，AI Agent應比照潛在的內部人員風險（insider risk）來治理：它們是能存取重要系統的行動者，和任何內部人員一樣，可能犯錯、超出授權範圍行事或遭到入侵。他寫道，IT供應商與使用其產品的組織應***把Agent的智慧與它對資料、工具、憑證及重大行動的權限分開，每個Agent都要有獨立身分與明確權限，由模型以外的控制機制執行權限、監控重大活動並保存可獨立驗證的證據***；在高風險的評估與已部署系統中，***可獨立執行的安全煞車要能暫停、限制、隔離或終止未經授權的活動***。
 
 ---
+
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 
 # 勸世寓言？ — 以終為始
 
