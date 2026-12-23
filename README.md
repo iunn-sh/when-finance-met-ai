@@ -7,6 +7,7 @@
 * Theme [ymho/aizome](https://github.com/ymho/aizome)
 * Font [源起黑體 TC](https://font.emtech.cc/fonts/GenKiGothicTC) + [JetBrains Mono](https://font.emtech.cc/fonts/JetBrainsMono)
 * Image [Unsplash](https://unsplash.com/)
+* Diagram [Mermaid](https://mermaid.js.org/)
 
 ```
 # install

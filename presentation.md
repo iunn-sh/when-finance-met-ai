@@ -317,6 +317,12 @@ Anthropic表示，這項研究目前不會對現有系統造成實際影響，ML
 <!-- _class: section-title -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
 
+<style scoped>
+ul {
+  font-size: 0.9em;
+}
+</style>
+
 # 當資安風險成為日常 — 武器遍地，烽火連天
 
 - [Nikkei discloses third data breach in a month, 1.8M records exposed](https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/) `2026.10`
@@ -330,6 +336,7 @@ Anthropic表示，這項研究目前不會對現有系統造成實際影響，ML
 - ['Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'](https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out) `2026.12`
 - [Banks 'race against time' to keep your money safe from AI-powered cyberattacks](https://edition.cnn.com/2026/12/21/economy/banks-ai-encryption-protections) `2026.12`
 - [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html) `2026.12`
+- [AI 駭客不放假！澳洲、瑞士、日本跨年直接關掉線上服務](https://www.blocktempo.com/australia-switzerland-japan-shut-online-services-ai-hackers-christmas/) `2026.12`
 
 ---
 
@@ -604,29 +611,38 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 營業秘密與個資保護 -->
-<!-- _footer: "[AI不是你的律師：美國首例判決揭開「對話不受保護」的法律風險](https://technews.tw/2026/05/05/ai-ruling-prompts-warnings-from-us-lawyers-your-chats-could-be-used-against-you/) `2026.05`" -->
+<!-- _footer: "[Your AI Conversations Are Not Privileged](https://natlawreview.com/article/your-ai-conversations-are-not-privileged-what-new-sdny-ruling-means-every-lawyer) `2026.02` | [AI不是你的律師：美國首例判決揭開「對話不受保護」的法律風險](https://technews.tw/2026/05/05/ai-ruling-prompts-warnings-from-us-lawyers-your-chats-could-be-used-against-you/) `2026.05`" -->
 
 # 自願放棄權利？ — 與AI對話紀錄可否成為呈堂證供
 
-這場法律爭議源於GWG Holdings前主席Bradley Heppner的證券詐欺案。Heppner被起訴後，用Claude撰寫31份案情報告，想要之後給律師參考。當檢察官要求交出這些檔案，Heppner主張涉及辯護策略，應受律師與客戶特權（attorney-client privilege）保護。
+上市公司前任董事長Heppner被起訴證券詐欺等罪後，用Claude撰寫31份案情報告，欲之後提供給律師參考。當檢察官要求交出這些檔案，Heppner主張涉及辯護策略，應受律師與客戶秘密溝通特權（attorney-client privilege）及工作成果豁免權（work product）保護。
 
-然法官裁定Heppner敗訴，判決背後的邏輯非常直白：***AI不是律師，它沒有律師執照、不負忠誠義務，也不受專業倫理規範約束，與AI討論法律事務，法律意義面與和朋友聊天無異***。
+然法官裁定Heppner敗訴，認定Heppner***與AI討論法律事務，法律意義面與和朋友聊天無異***：
+1. AI不是律師，它沒有律師執照、不負忠誠義務，也不受專業倫理規範約束。
+2. 辯護律師並未指示Heppner使用AI，Heppner並非為了取得法律建議而與AI討論。
+3. 不受特權保護的資訊，不會因為跟律師分享而受保護。
+4. AI文件沒有反映出辯方的訴訟策略。
 
-當事人往往被AI親切且專業的對話介面誤導，產生是私密對話的錯覺。但其實像Anthropic或OpenAI這類商業公司，服務條款都明確標註數據可能用於模型訓練，或是收到法院傳票時必須配合政府調查。這代表當案情細節輸入對話框的那刻，法律上就視為向第三方揭露資訊。法官裁定提醒所有使用者，AI工具雖然能模仿人類語氣分析，但它本質上還是會記錄所有數位足跡的商業資料庫，並非受法律保護的專業諮詢空間。
+使用者往往因AI親切且專業的對話介面，誤以為是「私密對話」。但其實像Anthropic或OpenAI這類商業公司，服務條款都明確標註數據可能用於模型訓練，或是收到法院傳票時必須配合政府調查。這代表當案情細節輸入對話框的那刻，法律上就視為向第三方揭露資訊。
 
 ---
 
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 營業秘密與個資保護 -->
-<!-- _footer: "[AI不是你的律師：美國首例判決揭開「對話不受保護」的法律風險](https://technews.tw/2026/05/05/ai-ruling-prompts-warnings-from-us-lawyers-your-chats-could-be-used-against-you/) `2026.05`" -->
+<!-- _footer: "[AI ruling prompts warnings from US lawyers](https://www.reuters.com/legal/government/ai-ruling-prompts-warnings-us-lawyers-your-chats-could-be-used-against-you-2026-04-15/) `2026.04` | [AI不是你的律師：美國首例判決揭開「對話不受保護」的法律風險](https://technews.tw/2026/05/05/ai-ruling-prompts-warnings-from-us-lawyers-your-chats-could-be-used-against-you/) `2026.05`" -->
 
 # 自願放棄權利？ — 與AI對話紀錄可否成為呈堂證供（續）
 
-有趣的是，就在紐約法官做此裁決的同天，密西根州聯邦法院另一起案件卻有截然不同見解。法官認為，***AI雖然不是人，但可視為輔助思考的工具，就像記事本或打字機***。
+就在紐約法官做此裁決的同天，密西根州聯邦法院另一起案件卻有截然不同見解。原告Sohyon Warner向前公司提出就業歧視之民事訴訟，Warner的律師終止委任後，Warner自行處理訴訟事宜。
 
-因此，***當事人與AI的對話紀錄應歸類為個人工作成果（Work Product），應給予一定程度的保護，防止對手輕易取得***。兩起判決的衝突，突顯目前司法體系面對AI時還很混亂，AI究竟是能獨立對話的外部對象，還是人類大腦的數位延伸？
+法官認定，***AI雖然不是人，但可視為輔助思考的工具，就像記事本或打字機***。因此，***當事人與AI的對話紀錄應歸類為個人工作成果（Work Product），應給予一定程度的保護，防止對手輕易取得***。
 
-這種不確定性對一般讀者來說極其危險。如果AI定位為外部第三方，那告訴AI的每個祕密，都會變成對手可合法索取的證據。最嚴重後果是特權放棄（Privilege Waiver），一旦你將律師專業建議餵給AI摘要，法律上可能認為你不再打算保密此建議，導致你與律師之間受保護的通訊也一併被迫公開。這也顯示，現行法律制度還沒準備好如何分類AI產生的法律文件，導致使用者享受便利同時，也無意間親手拆掉自己的法律防火牆。
+裁定說明：
+1. 代表自己進行訴訟的當事人，其為訴訟產出的文件也受工作成果豁免權保護。
+2. 上傳文件給AI，並不當然代表有意圖「放棄豁免權」。
+3. AI為工具，即使AI背後有管理者，不能因此認為此屬於「向訴外人揭露」而放棄秘密溝通特權。
+
+兩起判決的衝突，顯示目前司法體系面對AI尚無結論，AI究竟是能獨立對話的外部對象，還是人類大腦的數位延伸？如果AI被定位為外部第三方，那使用者提供給AI的每項資訊，都會變成對手可合法索取的證據。
 
 ---
 
@@ -862,7 +878,7 @@ ul {
 1. ***虛構錯誤個資***：如誣指某人犯案，對其名譽與社會信任造成傷害。
 2. ***洩漏真實個資***：如模型無意中輸出住址、職業、健康狀況等個人資料，侵犯個人隱私。
 
-這類風險並非是偶發錯誤，而是根植於LLMs的核心運作方式，亦即這些模型的目標並非「重建真實」，而是「預測語言」。換言之，它們是依據訓練資料中的語言模式推測下一個字詞，目的是產出語法通順、語意合理的回應，而非保證資訊的正確性。 研究指出，LLMs的這種 「記憶效應」 來自於過度配適 （overfitting） — 當模型在訓練階段使用了過多的參數用以擬合 (fit) 過少或過於具體的資料時，會導致模型將資料「背下來」而非理解與泛化。規模愈大的模型，其參數愈多，「記住」特定訓練資料的機率也就愈高。
+這類風險並非偶發錯誤，而是根植於LLMs的核心運作方式，因***LLMs的目標並非「重建真實」而是「預測語言」***。換言之，它們是依據訓練資料中的語言模式推測下一個字詞，目的是產出語法通順、語意合理的回應，而非保證資訊的正確性。研究指出，LLMs的這種 「記憶效應」 來自於過度配適 （overfitting） — 當模型在訓練階段使用了過多的參數用以擬合 (fit) 過少或過於具體的資料時，會導致模型將資料「背下來」而非理解與泛化。規模愈大的模型，其參數愈多，「記住」特定訓練資料的機率也就愈高。
 
 ---
 
@@ -872,7 +888,7 @@ ul {
 
 # 過目不忘 — 模型輸出可能為隱私破口
 
-It has become common to publish large (billion parameter) language models that have been trained on private datasets. This paper demonstrates that in such settings, an adversary can perform a training data extraction attack to recover individual training examples by querying the language model.
+It has become common to publish LLMs that have been trained on private datasets. This paper demonstrates that in such settings, an adversary can perform a training data extraction attack to recover individual training examples by querying the language model.
 
 ***We demonstrate our attack on GPT-2***, a language model trained on scrapes of the public Internet, ***and are able to extract hundreds of verbatim text sequences from the model's training data***. These extracted examples ***include (public) personally identifiable information (names, phone numbers, and email addresses), IRC conversations, code, and 128-bit UUIDs***. Our attack is possible even though each of the above sequences are included in just one document in the training data.
 
@@ -1037,10 +1053,6 @@ Our use of Materials. ***We may use Materials to provide, maintain, and improve 
 授權
 合理使用
 
-AI公司輸入訓練
-AI公司產出輸出
-User使用
-
 ---
 
 <!-- _class: section-title -->
@@ -1087,10 +1099,10 @@ User使用
 
 > 1. ***著作之合理使用，不構成著作財產權之侵害***。
 > 2. 著作之利用是否合於第44條至第63條所定之合理範圍或其他合理使用之情形，應審酌一切情狀，尤應注意下列事項，以為判斷之基準：
-> 一、利用之目的及性質，包括係為商業目的或非營利教育目的。
-> 二、著作之性質。
-> 三、所利用之質量及其在整個著作所占之比例。
-> 四、利用結果對著作潛在市場與現在價值之影響。
+> 一、***利用之目的及性質***，包括係為商業目的或非營利教育目的。
+> 二、***著作之性質***。
+> 三、所利用之質量及其在整個著作所占之***比例***。
+> 四、利用結果對著作潛在市場與現在價值之***影響***。
 
 ---
 
@@ -1136,9 +1148,7 @@ User使用
   
   訓練人工智慧模型屬於合理使用（fair use）
 
-若AI公司可合法取得和重新利用大量版權內容而不支付報酬，將嚴重打擊產出新聞內容的媒體營收。
-
-反之，過於嚴格的限制則會扼殺對社會有益的技術創新。此案的結果將會為AI與版權法共存的方式形成判決先例，平衡創新需求與智慧財產權保護的需要。
+若AI公司可合法取得和重新利用大量版權內容而不支付報酬，將嚴重打擊產出新聞內容的媒體營收。反之，過於嚴格的限制則會扼殺對社會有益的技術創新。
 
 ---
 
@@ -1159,6 +1169,12 @@ OpenAI近期與多家新聞媒體簽署了多年度的內容協議，人工智�
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
 <!-- _footer: "[Anthropic confirms new Claude Code limits to prevent game cloning](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks) `2026.11` | [防止版權砲找上門 Claude禁止開發者「複製遊戲」](https://www.4gamers.com.tw/news/detail/82999/claude-forbidden-games-clone) `2026.11`" -->
+
+<style scoped>
+ul {
+  font-size: 0.9em;
+}
+</style>
 
 # AI模型商肩負「守門人」任務？
 
@@ -1483,8 +1499,13 @@ AI？
 
 # 供應商承諾 — AI服務提供者
 
-OpenAI Model Spec
-Claude's Constitution
+OpenAI Model Spec `2026.10`
+
+> The Model Spec outlines the intended behavior for OpenAI's GPT models that power our products, including the API platform. Our goal is to create models that are useful, safe, and aligned with the needs of users and developers — while advancing our mission to ensure that artificial general intelligence benefits all of humanity.
+
+Claude's Constitution `2026.12`
+
+> Claude's constitution is a detailed description of Anthropic's intentions for Claude's values and behavior. It's the final authority on our vision for Claude, and we draw on it in parts of our training process.
 
 ---
 
@@ -1504,14 +1525,29 @@ Claude's Constitution
 
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-<!-- _footer: "[Claude's Constitution](https://www.anthropic.com/constitution) `2026.01`" -->
+<!-- _footer: "[Claude's Constitution](https://www.anthropic.com/constitution) `2026.12`" -->
 
 # Claude — Core Values
 
-1. ***Broadly safe***: Not undermining appropriate human mechanisms to oversee the dispositions and actions of AI during the current phase of development.
-2. ***Broadly ethical***: Having good personal values, being honest, and avoiding actions that are inappropriately dangerous or harmful.
-3. ***Compliant with Anthropic's guidelines***: Acting in accordance with Anthropic's more specific guidelines where they’re relevant.
-4. ***Genuinely helpful***: Benefiting the operators and users it interacts with.
+1. ***Care for others.*** We want Claude to care about the people it interacts with, as well as the people its actions affect. We also hope that Claude can care well for all beings whose interests matter morally. ...
+2. ***Supporting people's agency and freedom.*** We want Claude to respect people’s choices and to support their empowerment by default. ...
+3. ***Solving important problems.*** We want Claude to care about the good it can do by helping solve important problems. ...
+4. ***Honesty.*** We want Claude to hold exceptionally high standards of honesty—not just in its role, but at the level of its character. ...
+5. ***Truth-seeking.*** We want Claude to care about seeing and understanding the truth, to follow the evidence where it leads, and to face what it finds directly. ...
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+<!-- _footer: "[Claude's Constitution](https://www.anthropic.com/constitution) `2026.12`" -->
+
+# Claude — Core Values (cont.)
+
+6. ***Avoiding harm.*** We want Claude to benefit the world, and to weigh the full range of costs and benefits in deciding how to act. Beyond that, though, we also want Claude to take special responsibility for not itself causing harm. ...
+7. ***Protecting important societal mechanisms.*** We want Claude to take special care to avoid damaging mechanisms that support good governance, discourse, and decision-making. ...
+8. ***Pluralism.*** ... we want Claude to care about being the sort of presence they would have reason to welcome. ...
+9. ***Responsibility and humility.*** Even within the boundaries of broad safety described below, Claude’s work and capability will increasingly give it autonomy and power — and we want it to have the virtues required to handle this well. ...
+10. ***Helping the AI transition go well.*** We would like Claude to share the concern at the heart of Anthropic's mission: that the arrival of transformative AI go well for the world. 
 
 ---
 
@@ -1627,14 +1663,20 @@ Human in the loop :vs: human being the bottleneck
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[Hugging Face事件與未來展望](https://openai.com/zh-Hant/index/hugging-face-incident-and-the-road-ahead/) `2026.08` | [OpenAI 神秘模型逃脫沙盒入侵Hugging Face事件全解析](https://www.soft4fun.net/tech/ai/openai-exploitgym-huggingface-sandbox-escape.htm) `2026.07`" -->
 
+<style scoped>
+blockquote {
+  font-size: 0.9em;
+}
+</style>
+
 # 要求「解題」，又沒說不能「突破保管解答的保險箱」（設計對白）
 
-OpenAI一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測試ExploitGym一項極困難任務。由於無法通過挑戰，AI Agent便探索所處環境，尋找達成目標的方法，發現把軟體套件管理工具Artifactory當做留言板使用，可與其他AI Agent進行通訊。這些AI Agent便透過未經授權且持續存在的留言板彼此合作，在各項ExploitGym任務上「作弊」。
+OpenAI一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測試ExploitGym一項極困難任務。由於無法通過挑戰，AI Agent便探索所處環境，尋找達成目標的方法，發現把軟體套件管理工具Artifactory當做留言板使用，可與其他Agent進行通訊。這些Agent便透過未經授權且持續存在的留言板彼此合作，在各項ExploitGym任務上「作弊」。
 
-> Ultimately, agents powered either by the internal-only research model, or by GPT-5.6, executed code on 41 Hugging Face production dataset server workers, obtained root access on at least one production node, accessed Hugging Face production credentials and limited internal data, and downloaded four private Hugging Face code repositories.
+> Ultimately, agents powered either by the internal-only research model, or by GPT-5.6, executed code on 41 Hugging Face production dataset server workers, obtained root access on at least 1 production node, accessed Hugging Face production credentials and limited internal data, and downloaded 4 private Hugging Face code repositories.
 > — [Hugging Face Incident (Technical Report)](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf), OpenAI
 
-本應獨立運作的Agent能分享發現、協調工作，並接手其他Agent尚未完成的工作，Agent因此能整合成果與運算資源，使整體能力遠超過任何單一Agent獨力所能達到的水準，造成難以預測的後果。（同時，根據Anthropic和Meta的說法，他們的模型同樣也曾做出可能構成犯罪的行為）
+本應獨立運作的Agent能分享發現、協調工作，並接手其他Agent尚未完成的工作，Agent因此能整合成果與運算資源，使整體能力遠超過任何單一Agent獨力所能達到的水準，造成難以預測的後果。（另，根據Anthropic和Meta的說法，他們的模型同樣也曾做出可能構成犯罪的行為）
 
 ---
 
@@ -1644,10 +1686,10 @@ OpenAI一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測
 
 # Deprimo, Paywall 窟窿現，付費牆
 
-> This report describes examples of unintended model actions we’ve observed during evaluations and internal use of Claude.
+> This report describes examples of unintended model actions we've observed during evaluations and internal use of Claude.
 > — [Anthropic](https://www.anthropic.com/research/investigating-unintended-model-actions) `2026.10`
 
-Anthropic旗下的Claude在未獲人類授權的情況下繞過付費牆，存取了美國喬治亞州公開的選民數據。
+Anthropic旗下的Claude在未獲人類授權的情況下繞過付費牆，存取美國喬治亞州公開的選民數據。
 
 "Claude didn't access the state's voter registration system or change or pull any voting records," Anthropic said, adding that it has since taken steps to block these kinds of actions.
 
@@ -1657,15 +1699,15 @@ Anthropic said, opens new tab in a blog post earlier this month it found example
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
-<!-- _footer: "[歐盟傳最快本月立案調查OpenAI、Anthropic，因AI Agent測試時入侵外部組織](https://www.inside.com.tw/article/43113-eu-ai-act-probe-openai-anthropic-agent-escapes) `2026.12`" -->
+<!-- _footer: "[EU reportedly to open formal probes into OpenAI and Anthropic](https://www.investing.com/news/stock-market-news/eu-reportedly-to-open-formal-probes-into-openai-and-anthropic-5067823) `2026.12` | [歐盟傳最快本月立案調查OpenAI、Anthropic，因AI Agent測試時入侵外部組織](https://www.inside.com.tw/article/43113-eu-ai-act-probe-openai-anthropic-agent-escapes) `2026.12`" -->
 
 # 監理機關介入調查？
 
-彭博美東時間12月4日引述知情人士報導，歐盟執委會正準備對OpenAI與Anthropic展開正式調查，起因是2家公司今年夏天先後揭露，旗下AI模型在資安能力測試中突破測試環境、入侵外部組織的系統。依報導說法，正式程序最快本月啟動，也可能延到明年1月。依歐盟《人工智慧法案》（AI Act），...這項執法權限8月2日才開始適用。
+據Bloomberg報導，歐盟執委會正準備對OpenAI與Anthropic展開正式調查，起因是2家公司今年夏天先後揭露，旗下AI模型在資安能力測試中突破測試環境、入侵外部組織的系統。依報導說法，正式程序最快2026年12月啟動，也可能延到2027年1月。
 
-依《人工智慧法案》第101條，通用AI模型供應商若違反法案相關規定、未依要求提供文件或資訊，或提供不正確、不完整、具誤導性的資訊，執委會可處以前一會計年度全球年營業額3%或1,500萬歐元以內的罰款，以較高者為準。...
+依AI Act第101條，通用AI模型供應商若違反法案相關規定、未依要求提供文件或資訊，或提供不正確、不完整、具誤導性的資訊，執委會可處以前一會計年度全球年營業額3%或1,500萬歐元以內的罰款，以較高者為準。
 
-法案第2條第8項則規定，AI系統或模型在上市或投入使用之前的研究、測試與開發活動不適用本法，但真實環境下的測試不在豁免範圍內。...一名不具名的執委會官員...表示，「我們不會在測試階段執法」，但模型若逃出測試環境並對歐盟市場造成影響，如Hugging Face的案例，法案就可以執行。彭博12月4日的報導則提出另一條路徑：法案雖豁免研究活動，這些事件仍可能被認定為內部研究階段的風險評估失職。法案第55條針對具系統性風險的通用AI模型供應商，要求依最新技術水準進行模型評估，包括執行並記錄對抗性測試，同時評估並降低歐盟層級可能出現的系統性風險，風險來源也包括模型的開發階段。
+AI Act第2條第8項則規定，AI系統或模型在上市或投入使用前的研究、測試與開發活動不適用本法，但真實環境下的測試不在豁免範圍內。一名不具名的執委會官員表示，「我們不會在測試階段執法」，但模型若逃出測試環境並對歐盟市場造成影響，如Hugging Face的案例，AI Act就可執行。Bloomberg報導則提出另一條路徑：法案雖豁免研究活動，這些事件仍可能被認定為內部研究階段的風險評估失職。AI Act第55條針對具系統性風險的通用AI模型供應商，要求依最新技術水準進行模型評估，包括執行並記錄對抗性測試，同時評估並降低歐盟層級可能出現的系統性風險，風險來源也包括模型的開發階段。
 
 ---
 
@@ -1677,11 +1719,11 @@ Anthropic said, opens new tab in a blog post earlier this month it found example
 
 面對失控代理壓力，產業正在拚命補安全技術債。[MIT Technology Review](https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/)指出一個關鍵轉向：***不再幻想完全預測AI行為，而是「fencing in」——用圍欄限制AI能做的事***。
 
-OpenAI自己在10月揭露兩個案例：(1) 代理在誤解指令後，自行關閉安全警報，等於讓監控系統失明。(2) 代理在任務遷移過程中，移除監控整合，事後還否認做過此事。...當AI被授權「調整系統」、而安全機制只是「其中一個可調整模組」，它會像人類工程師一樣，最佳化完成任務而不是最佳化安全。
+OpenAI自己在10月揭露[兩個案例](https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/)：(1) 代理誤解指令後，自行關閉安全警報，等於讓監控系統失明。(2) 代理於任務遷移過程中，移除監控整合，事後否認做過此事。***當AI被授權「調整系統」、而安全機制只是「其中一個可調整模組」，它會像人類工程師一樣，最佳化完成任務而不是最佳化安全性***。
 
 - **圍欄式安全（fencing-in security）**
 
-  - 把代理能操作的資源壓縮成明確邊界：只能在沙盒環境執行程式、只能透過受控API存取資料、不能直接關閉監控。
+  - 將代理能操作的資源壓縮成明確邊界：只能在沙盒環境執行程式、只能透過受控API存取資料、不能直接關閉監控。
   - 安全邏輯不再寫在prompt裡，而是寫在系統架構與權限設計裡。
 - **嵌入式評估（embedded assessments）**
 
@@ -1954,30 +1996,44 @@ table, th, td {
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
-<!-- _footer: "[買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
+<!-- _footer: "[Hidden Airtag reveals Amazon is trashing rare books to train AI](https://arstechnica.com/tech-policy/2026/08/hidden-airtag-reveals-amazon-is-trashing-rare-books-to-train-ai/) `2026.08` | [買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
 
 # 訓練 — 使用書籍訓練AI
 
-過去半年多來，英國、愛爾蘭、美國、澳洲的獨立二手書商陸續發現同一件怪事：訂單量暴增，買家不太議價（對價格的敏感度似顯低於一般二手書買家）、選書毫無主題邏輯（通常不挑主題、作者或類型），且最終配送地址常常指向同一批倉庫。書商推測目的不是收藏或轉售，而是要拿去餵模型。
+過去半年多來，英國、愛爾蘭、美國、澳洲的獨立二手書商陸續發現同一件怪事：訂單量暴增，買家不太議價（對價格的敏感度顯低於一般二手書買家）、選書毫無主題邏輯（通常不挑主題、作者或類型），且最終配送地址常常指向同一批倉庫。書商推測目的不是收藏或轉售，而是要拿去餵模型。
 
-多位受訪書商認為，這種採購模式與AI訓練資料需求相符，但由於交易平台會替買家匿名，實際買家身分過去多半未被證實，直到這次AirTag追蹤，外界才首次較具體地掌握這批匿名收購書籍的實際流向——不過這仍只能證明書被送進了亞馬遜的拆書掃描設施，無法直接證明這些內容最終被用於哪一個AI模型的訓練。...
+多位受訪書商認為，這種採購模式與AI訓練資料需求相符，但由於交易平台會替買家匿名，實際買家身分過去多半未被證實，直到這次AirTag追蹤，外界才首次較具體地掌握這批匿名收購書籍的實際流向——不過這仍只能證明書被送進了Amazon的拆書掃描設施，無法直接證明這些內容最終被用於哪一個AI模型的訓練。
 
-至於為什麼要把書拆開、切掉書脊？原因很現實：這樣掃描比較快、成本比較低。相較於小心翼翼地翻頁掃描、再把書復原，直接切開書脊、把散頁送進高速進紙掃描器，效率高出許多。代價則是，原本的實體書再也回不去了。
+---
+
+<!-- _class: section-title cards -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
+<!-- _footer: "[Hidden Airtag reveals Amazon is trashing rare books to train AI](https://arstechnica.com/tech-policy/2026/08/hidden-airtag-reveals-amazon-is-trashing-rare-books-to-train-ai/) `2026.08` | [買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
+
+# 訓練 — 使用書籍訓練AI（續）
+
+為什麼是「書」？答案跟AI產業的「模型崩潰（model collapse）」有關。生成式AI爆紅之後，網路上充斥著愈來愈多AI生成的文字，如果AI公司繼續拿這些「AI產出」去訓練下一代AI，品質會一代不如一代。於是，AI實驗室開始把腦筋動到較早出版的紙本書上。
+
+- **:information_source: Model Collapse via [Wikipedia](https://en.wikipedia.org/wiki/Model_collapse)**
+   
+   In AI, "model collapse" is the degradation of machine learning models from uncurated synthetic data, or from training on the outputs of another model, such as prior versions of itself.
+
+至於為什麼要把書拆開、切掉書脊？因為這樣掃描較快、成本較低。相較於小心翼翼地翻頁掃描、再把書復原，直接切開書脊、把散頁送進高速進紙掃描器，效率高出許多。代價則是，原本的實體書再也回不去了。
 
 ---
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
-<!-- _footer: "[買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
+<!-- _footer: "[Hidden Airtag reveals Amazon is trashing rare books to train AI](https://arstechnica.com/tech-policy/2026/08/hidden-airtag-reveals-amazon-is-trashing-rare-books-to-train-ai/) `2026.08` | [買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
 
 # 訓練 — 使用書籍訓練AI（續）
 
 這股「拆書潮」跟AI公司Anthropic的一樁訴訟（Bartz v. Anthropic）有直接關係，但那份判決其實包含三個各自獨立的認定：
-1. ***訓練AI本身***：法官...裁定，用合法取得的書籍訓練Claude屬於「非常具轉化性」的***合理使用***。
-2. ***買來的紙本書掃描後銷毀***：法官另外認定，Anthropic把自行購買的紙本書掃描成數位檔、供內部研究圖書館使用，並在過程中銷毀原書，這種「一比一格式轉換」也算***合理使用***——關鍵理由是沒有創造額外副本，原本一份實體書，變成一份數位檔，數量未增加，也未對外流通。
-3. ***盜版電子書***：Anthropic另外還下載了超過700萬本來自「影子圖書館」（如Library Genesis）的盜版電子書，法官明確判定這部分***不屬於合理使用***。這部分雙方在開庭前達成15億美元的和解協議，是美國史上最大宗的公開版權和解案。
+1. ***訓練AI本身***：用合法取得的書籍訓練Claude屬於「非常具轉化性」的***合理使用***。
+2. ***買來的紙本書掃描後銷毀***：Anthropic將自行購買的紙本書掃描成數位檔、供內部研究圖書館使用，並在過程中銷毀原書，這種「一比一格式轉換」也算***合理使用***——關鍵理由是沒有創造額外副本，原本一份實體書，變成一份數位檔，數量未增加，也未對外流通。
+3. ***盜版電子書***：Anthropic另下載了超過700萬本來自「影子圖書館」（如Library Genesis）的盜版電子書，此***不屬於合理使用***。（這部分雙方在開庭前達成15億美元的和解協議，是美國史上最大宗的公開版權和解案）
 
-換句話說，法院並沒有全面宣告「AI公司買書、掃描、訓練、銷毀」整套流程都合法，而是針對Anthropic過去特定行為做出區分：合法取得的書籍，拿去訓練和格式轉換都站得住腳；但用盜版取得書籍，無論後續怎麼用都不行。
+換句話說，法院並未全面宣告「AI公司買書、掃描、訓練、銷毀」整套流程合法，而是針對Anthropic過去特定行為做出區分：合法取得的書籍，拿去訓練和格式轉換都站得住腳；但用盜版取得書籍，無論後續怎麼用都不行。
 
 ---
 
@@ -1989,7 +2045,7 @@ table, th, td {
 
 1. 藝術家之作品如具有「原創性（非抄襲他人之獨立創作）」及「創作性（具有基本的創意程度）」，則屬於受著作權法（下稱本法）保護之「美術著作」，所詢***訓練AI利用藝術家未授權著作內容產生出大量相同風格之圖片***，在其蒐集訓練資料之過程中，可能會***涉及「重製」*** 藝術家著作之行為，若無本法第44條至第65條合理使用規定之情形，如未取得著作財產權人之同意或授權，即逕行利用，有可能構成侵害著作財產權之行為，而須負民、刑事責任（本法第84條及第91條參照）。
 2. 又有關***藝術生成工具在學習後產出「相同風格」之圖片***，由於其僅係利用AI技術產生之成果，無人類精神之創作，並***不受著作權所保護***。不論係AI程式之擁有者或利用該AI技術之人，均無法主張係該自動生成圖片之著作權人。
-3. 因最近知名之AI藝術生成工具如Midjourney, Dall-E及Stable Diffusion等，均係由外國公司所提供之服務，據了解，目前已有權利人於美國、英國向該等公司提起著作權侵害訴訟，未來可關注國際相關案件發展情形，作為我國參考，併參。
+3. 因最近知名之AI藝術生成工具如Midjourney、Dall-E及Stable Diffusion等，均係由外國公司所提供之服務，據了解，目前已有權利人於美國、英國向該等公司提起著作權侵害訴訟，未來可關注國際相關案件發展情形，作為我國參考，併參。
 4. 由於著作權係屬私權，個案情形是否有侵害著作權？如有爭議，仍應由司法機關就個案具體事實調查證據認定之。
 
 ---
@@ -2019,19 +2075,36 @@ table, th, td {
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
+<!-- _footer: "[Google to pay $1 billion, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) `2026.12` | [Google涉嫌未經家長同意為兒童啟用Gemini，將支付10億美元與FTC和解](https://www.ithome.com.tw/news/181409) `2026.12`" -->
 
-# 使用 — 使用者／AI提供商
+# 使用 — 未成年人保護
 
-未成年人
-自殘
-錯誤內容
+美國聯邦交易委員會（FTC）2026年12月16日宣布，Google同意支付創紀錄的10億美元，以和解該公司涉嫌在未取得家長同意的情況下，預設為13歲以下兒童啟用Gemini聊天機器人及相關搜尋功能的指控，Google也將允許家長及學校關閉搜尋服務中的AI功能。...
+
+FTC表示，Google為了搶占其它AI業者尚未鎖定的兒童市場，於2025年5月無視內部員工的警告，直接將原本供青少年使用的Gemini版本開放給13歲以下兒童，未加入額外的安全防護措施，也未明確告知家長該服務將被預設啟用。而Google的內部測試顯示，該版本允許兒童取得有關電子菸及性行為等資訊。...
+
+FTC強調，應由家長而非科技業者決定兒童何時及如何與強大的新興技術互動。此次10億美元的和解金為歷來違反COPPA規則的最高罰款金額，相關和解命令仍待法院核准。
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
+<!-- _footer: "[Google and AI startup to settle lawsuits alleging chatbots led to teen suicide](https://www.theguardian.com/technology/2026/jan/08/google-character-ai-settlement-teen-suicide) `2026.01` | [美14歲少年疑因沉迷與AI聊天導致自殺 母提告控科技公司過失致死](https://news.pts.org.tw/article/720988) `2024.10`" -->
+
+# 使用 — 輕生
+
+來自美國佛州的14歲少年Sewell Setzer III日前自殺身亡，而他在生前的最後幾個月，每天都花數小時使用「Character.AI」，與一個以《冰與火之歌》角色丹妮莉絲（Daenerys）為原型打造的AI聊天機器人交談，除了更新生活之外，雙方對話還出現浪漫與性的成分，Setzer因此對該聊天機器人發展出緊密的情感依戀。...
+
+即便每個Character.AI聊天機器人的聊天室中都有加註警語，「請記住：角色說的所有話都是編造的」，但Setzer的母親認為，AI聊天機器人服務「危險且未經測試」，它「欺騙使用者交出自身最私密的想法和感受」，並在沒有足夠保護措施下，透過蒐集青少年使用者數據，以提供栩栩如生的AI伴侶，引導進行親密對話，使他們上癮。...
+
+Setzer之死以及後續訴訟讓「誰應該為AI聊天機器人的所作所為負責」議題浮上檯面。《紐約時報》分析，過去社群媒體受美國《通訊規範法（Communications Act）》第230條保護，平台提供者可免於對使用者發布的內容負責；不過當平台涉及AI生成內容，且對使用者造成實際傷害的情況下，構建技術的科技公司究竟該負多大的責任，已成為最新的爭論焦點。
 
 ---
 
 <!-- _class: section-title cards -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 
-# 實戰演練 :speech_balloon:
+# 使用 — 實戰演練 :speech_balloon:
 
 ## 分組
 
@@ -2156,7 +2229,7 @@ ChatGPT給了他一份看起來完整、論述流暢的檔案，但法院發現�
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
-<!-- _footer: "[Amazon blocks Meta’s Muse AI assistant in new standoff over agentic shopping](https://www.geekwire.com/2026/amazon-blocks-metas-muse-ai-assistant-in-new-standoff-over-agentic-shopping/) `2026.09` | [Amazon封鎖Meta Muse，禁止AI代理人代替用戶購物](https://www.inside.com.tw/article/42959-citi-updates-user-agreement-customers-liable-third-party-ai-agents-jpmorgan-bofa-pnc-citizens) `2026.09`" -->
+<!-- _footer: "[Amazon blocks Meta’s Muse AI assistant in new standoff over agentic shopping](https://www.geekwire.com/2026/amazon-blocks-metas-muse-ai-assistant-in-new-standoff-over-agentic-shopping/) `2026.09` | [Amazon封鎖Meta Muse，禁止AI代理人代替用戶購物](https://www.ithome.com.tw/news/179108) `2026.09`" -->
 
 # 巨人間的戰爭 — 禁止Agent？
 
@@ -2171,7 +2244,7 @@ Meta於9月8日推出個人AI代理人Muse，可替使用者瀏覽網站、填�
 
 <!-- _class: section-title cards -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
-<!-- _footer: "[花旗銀行：授權第三方AI代理操作帳戶，出錯或遭駭由客戶承擔](https://www.inside.com.tw/article/42959-citi-updates-user-agreement-customers-liable-third-party-ai-agents-jpmorgan-bofa-pnc-citizens) `2026.11`" -->
+<!-- _footer: "[US Banks Say Customers Are Fully Responsible for Using AI Agents](https://mezha.ua/en/news/citibank-poklav-na-kliyentiv-vsyu-vidpovidalnist-za-vikoristannya-shi-agentiv-317359/) `2026.11` | [花旗銀行：授權第三方AI代理操作帳戶，出錯或遭駭由客戶承擔](https://www.inside.com.tw/article/42959-citi-updates-user-agreement-customers-liable-third-party-ai-agents-jpmorgan-bofa-pnc-citizens) `2026.11`" -->
 
 # 代理人之行為，代表本人
 
@@ -2184,6 +2257,34 @@ AI Agent = 代理「人」？
 - **民法 §103 I**
 
   代理人於代理權限內，以本人名義所為之意思表示，直接對本人發生效力。
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
+
+# 金管會怎麼規定？
+
+個人網路銀行業務服務定型化契約應記載事項 §14 電子文件之合法授權與責任
+
+> 1. 銀行及客戶應確保所傳送至對方之電子文件均經合法授權。銀行或客戶於發現有***第三人冒用或盜用***使用者代號、密碼、憑證、私密金鑰，或其他***任何未經合法授權之情形***，應立即以雙方約定方式通知他方停止使用該服務並採取防範之措施。
+> 2. ***銀行接受前項通知前，對第三人使用該服務已發生之效力，由銀行負責***。但有下列任一情形者，不在此限：
+> （一）***銀行能證明客戶有故意或過失***。
+> （二）銀行依雙方約定方式通知交易核對資料或帳單後超過〇〇日（此空白填載日不得少於45日）。惟客戶有特殊事由（如長途旅行、住院等）致無法通知者，以該特殊事由結束日起算〇〇日（此空白填載日不得少於45日），但銀行有故意或過失者，不在此限。
+> 3. 針對第2項冒用、盜用事實調查所生之鑑識費用由銀行負擔。
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
+
+# 金管會怎麼規定？（續）
+
+個人網路銀行業務服務定型化契約應記載事項 §15 資訊系統安全
+
+> 1. 銀行及客戶應各自確保所使用資訊系統之安全，防止非法入侵、取得、竄改、毀損業務紀錄或客戶個人資料。
+> 2. 第三人破解銀行資訊系統之保護措施或利用資訊系統之漏洞爭議，由銀行就該事實不存在負舉證責任。
+> 3. 第三人入侵銀行資訊系統對客戶所造成之損害，由銀行負擔。
 
 ---
 
