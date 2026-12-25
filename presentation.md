@@ -109,6 +109,20 @@ AI技術原理
 
 ---
 
+<!-- _class: section-title figure -->
+<!-- _header: 01・AI演進脈絡與金融實務應用 / AI技術原理 -->
+<!-- _footer: "[How to Build an MCP Server and Implement it in Business](https://sapient.pro/blog/how-to-build-an-mcp-server) `2026.06`" -->
+
+# Model Context Protocol (MCP)
+
+![bg right:48% contain](https://fra1.digitaloceanspaces.com/sapientpro/Before_After_L_e9d04a3e92.webp)
+
+## 通用標準之「USB」接頭
+
+MCP是由Anthropic於2024年底推出的開放標準框架，旨在標準化AI模型與外部工具、資料來源（包含local電腦資料夾）之間的整合方式。
+
+---
+
 <!-- _class: section-title timeline horizontal split numbered -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / AI技術原理 -->
 <!-- _footer: "[The 7 Stages of Machine Learning: A Complete Guide from Data to Prediction](https://medium.com/@amitkharche/the-7-stages-of-machine-learning-a-complete-guide-from-data-to-prediction-0f58782504a4) `2025.05`" -->
@@ -316,32 +330,6 @@ Anthropic表示，這項研究目前不會對現有系統造成實際影響，ML
 
 <!-- _class: section-title -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
-
-<style scoped>
-ul {
-  font-size: 0.9em;
-}
-</style>
-
-# 當資安風險成為日常 — 武器遍地，烽火連天
-
-- [Nikkei discloses third data breach in a month, 1.8M records exposed](https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/) `2026.10`
-- [PHP是什麼？全球網站爆重大資安漏洞：為何連政府、醫院都緊急關站？一般人會受影響嗎？](https://www.bnext.com.tw/article/92750/php-security-vulnerability-2026) `2026.10`
-- [91APP最新調查：1329家品牌、479萬名消費者受影響！董事長何〇〇鞠躬致歉](https://www.bnext.com.tw/article/92753/91app-data-breach-compensation-security-measures) `2026.10`
-- [Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infra Operators](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html) `2026.11`
-- [有民眾透過AI學會架設自動化網路攻擊系統，高雄警方破案示警網路犯罪門檻降低](https://www.ithome.com.tw/news/180317) `2026.11`
-- [駭客不只偷資料！2026年全球資安危機升溫　從超市、學校到血庫都成網攻目標](https://dq.yam.com/post/17087) `2026.11`
-- [AI工具發展助長網路攻擊　政府網路服務網單月遭駭破億次](https://news.pts.org.tw/article/840779) `2026.12`
-- [Cyber attacks in UK finance hit record as AI fuels 'relentless' hacks](https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1) `2026.12`
-- ['Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'](https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out) `2026.12`
-- [Banks 'race against time' to keep your money safe from AI-powered cyberattacks](https://edition.cnn.com/2026/12/21/economy/banks-ai-encryption-protections) `2026.12`
-- [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html) `2026.12`
-- [AI 駭客不放假！澳洲、瑞士、日本跨年直接關掉線上服務](https://www.blocktempo.com/australia-switzerland-japan-shut-online-services-ai-hackers-christmas/) `2026.12`
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
 <!-- _footer: "[法學教授請AI助教修改講義頁碼，午餐回來被Claude刪掉整年筆記與課綱](https://www.4gamers.com.tw/news/detail/83173/claude-ai-deletes-professor-year-long-lecture-notes-by-accident) `2026.11`" -->
 
 # Chat :arrow_right: Agent — 能力越大，傷害越大
@@ -420,12 +408,31 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 <!-- _class: section-title -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
 
+<style scoped>
+ul {
+  list-style-type: none;
+}
+</style>
+
 # 資通安全
 
 資通安全管理法 §3 (3)
 
 > 資通安全：
 > 指防止資通系統或資訊遭受未經授權之存取、使用、控制、洩漏、破壞、竄改、銷毀，或其他情形影響其***機密性***、***完整性***或***可用性***。
+
+* :arrow_up: 傳統資安
+* :arrow_down: AI系統額外面臨的資安威脅
+
+---
+
+<!-- _class: section-title figure -->
+<!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
+<!-- _footer: "[Agentic AI Is Creating a New Class of Cyber Threats](https://hackernoon.com/agentic-ai-is-creating-a-new-class-of-cyber-threats) `2026.03`" -->
+
+# 腹背受敵 — 外部加速攻擊＋內部不穩定因子
+
+![h:550](https://hackernoon.imgix.net/images/2Ua3QrSKdzVxeVV58DMhdktZ3sr2-j0c3fp0.jpeg)
 
 ---
 
@@ -540,6 +547,72 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
+<!-- _footer: "[MITRE ATLAS](https://atlas.mitre.org/) | [MITRE ATLAS入門指南：AI資安威脅框架完整解析](https://feifei.tw/mitre-atlas-ai-security-threat-framework-beginners-guide/) `2025.12`" -->
+
+# MITRE ATLAS — AI攻擊百科全書
+
+## Adversarial Threat Landscape for Artificial-Intelligence Systems<br>人工智慧系統的對抗性威脅全景
+
+ATLAS is a globally accessible, living knowledge base of adversary tactics and techniques involving AI, including attacks against AI-enabled systems, abuse or manipulation of AI capabilities, and harmful autonomous behavior materially enabled by AI.
+
+Navigate threats to AI systems through real-world insights
+- 17 tactics / 240 techniques / 44 mitigations
+- 85 case studies
+- 50 entities / 41 software
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
+
+<style scoped>
+ul {
+  font-size: 0.9em;
+}
+</style>
+
+# 當資安風險成為日常 — 武器遍地，烽火連天
+
+- [Nikkei discloses third data breach in a month, 1.8M records exposed](https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/) `2026.10`
+- [PHP是什麼？全球網站爆重大資安漏洞：為何連政府、醫院都緊急關站？一般人會受影響嗎？](https://www.bnext.com.tw/article/92750/php-security-vulnerability-2026) `2026.10`
+- [91APP最新調查：1329家品牌、479萬名消費者受影響！董事長何〇〇鞠躬致歉](https://www.bnext.com.tw/article/92753/91app-data-breach-compensation-security-measures) `2026.10`
+- [Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infra Operators](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html) `2026.11`
+- [有民眾透過AI學會架設自動化網路攻擊系統，高雄警方破案示警網路犯罪門檻降低](https://www.ithome.com.tw/news/180317) `2026.11`
+- [駭客不只偷資料！2026年全球資安危機升溫　從超市、學校到血庫都成網攻目標](https://dq.yam.com/post/17087) `2026.11`
+- [AI工具發展助長網路攻擊　政府網路服務網單月遭駭破億次](https://news.pts.org.tw/article/840779) `2026.12`
+- [Cyber attacks in UK finance hit record as AI fuels 'relentless' hacks](https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1) `2026.12`
+- ['Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'](https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out) `2026.12`
+- [Banks 'race against time' to keep your money safe from AI-powered cyberattacks](https://edition.cnn.com/2026/12/21/economy/banks-ai-encryption-protections) `2026.12`
+- [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html) `2026.12`
+- [AI 駭客不放假！澳洲、瑞士、日本跨年直接關掉線上服務](https://www.blocktempo.com/australia-switzerland-japan-shut-online-services-ai-hackers-christmas/) `2026.12`
+
+---
+
+<!-- _class: section-title cards -->
+<!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
+<!-- _footer: "[The State of AI Agent Security 2026](https://www.gravitee.io/state-of-ai-agent-security) `2026.12` | [逾半英美企業曾發生或疑似發生AI代理資安事件，僅6%能在1小時內全面撤銷權限](https://www.ithome.com.tw/news/181632) `2026.12`" -->
+
+# 理想預估與殘酷現實
+
+資安公司Gravitee《State of AI Agent Security 2026》調查報告：訪問英國與美國~900名科技主管，受訪企業員工人數250+人，涵蓋政府、金融、醫療、製造、交通運輸，以及電信等6大產業。
+
+- ## ***97%***
+  
+  say they are prepared to respond to a serious agent incident
+- ## ***6%***
+  
+  could revoke an agent's access to all systems within an hour
+- ## 46%
+
+  would need more than a day to revoke it
+- ## 58%
+
+  have already revoked an agent's access during a real incident
+
+---
+
 <!-- _class: section -->
 
 # 02
@@ -643,21 +716,6 @@ Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修�
 3. AI為工具，即使AI背後有管理者，不能因此認為此屬於「向訴外人揭露」而放棄秘密溝通特權。
 
 兩起判決的衝突，顯示目前司法體系面對AI尚無結論，AI究竟是能獨立對話的外部對象，還是人類大腦的數位延伸？如果AI被定位為外部第三方，那使用者提供給AI的每項資訊，都會變成對手可合法索取的證據。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 營業秘密與個資保護 -->
-
-# 營業秘密 — 管理方式
-
-人類
-- 保密協議
-- 權限控管
-- SOP
-- IT監控
-
-AI？
 
 ---
 
@@ -898,21 +956,6 @@ We comprehensively evaluate our extraction attack to understand the factors that
 
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 營業秘密與個資保護 -->
-
-# 個人資料 / 個人資料檔案 — 管理方式
-
-人類
-- 保密協議
-- 權限控管
-- SOP
-- IT監控
-
-AI？
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 營業秘密與個資保護 -->
 <!-- _footer: "[使用條款](https://openai.com/zh-Hant/policies/row-terms-of-use/) `2026.01`" -->
 
 # 預防針 by OpenAI
@@ -1135,6 +1178,31 @@ Our use of Materials. ***We may use Materials to provide, maintain, and improve 
 
 ---
 
+<!-- _class: section-title dense -->
+<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
+<!-- _footer: "[生成式人工智慧著作權指引 v1.0](https://www.tipo.gov.tw/tw/tipo1/891-105843.html) `2026.12`" -->
+
+<style scoped>
+p {
+  font-size: 24px;
+}
+</style>
+
+# 經濟部智慧財產局 — 生成式AI運作流程 x 著作權
+
+:one::two::three::four: 訓練生成式AI的資料中若涵蓋受著作權保護的著作，可能涉及***重製著作***的行為。
+:five: 生成式AI生成的內容，可能與既有資料***實質近似***。
+
+| | 過程 | 說明 | 
+| ---: | :--- | :--- |
+| :one: | 資料收集 | 收集文字、圖像、音樂等各類著作，以用於後續AI訓練。 |
+| :two: | 資料預處理 | 整理、準備收集到的著作，使其更適用於模型訓練。 |
+| :three: | 模型訓練 | 使用預處理過的資料訓練 AI 模型。 |
+| :four: | 模型評估與最佳化 | 以驗證資料集評估模型表現；對模型結構和參數等進行調整，以最佳化模型。 |
+| :five: | AI內容生成 | 當使用者輸入提示時，生成AI內容。 |
+
+---
+
 <!-- _class: section-title cards -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
 <!-- _footer: "[The New York Times sues OpenAI and Microsoft for using its stories to train chatbots](https://apnews.com/article/nyt-new-york-times-openai-microsoft-6ea53a8ad3efa06ee4643b697df0ba57) `2023.12` | [AI時代的版權之爭：《紐約時報》對抗OpenAI和微軟](https://sbir.org.tw/ipcc/news_content?id=11481&page=1) `2024.01`" -->
@@ -1152,17 +1220,24 @@ Our use of Materials. ***We may use Materials to provide, maintain, and improve 
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: section-title cards -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
-<!-- _footer: "[OpenAI's content deal with the FT is an attempt to avoid more legal challenges](https://theconversation.com/openais-content-deal-with-the-ft-is-an-attempt-to-avoid-more-legal-challenges-and-an-ai-data-apocalypse-229215) `2024.05` | [OpenAI砸重金收購媒體內容，誰真正得到好處？](https://www.gvm.com.tw/article/114735) `2024.07`" -->
+<!-- _footer: "[OpenAI's content deal with the FT is an attempt to avoid more legal challenges](https://theconversation.com/openais-content-deal-with-the-ft-is-an-attempt-to-avoid-more-legal-challenges-and-an-ai-data-apocalypse-229215) `2024.05` | [生成式人工智慧著作權指引 v1.0](https://www.tipo.gov.tw/tw/tipo1/891-105843.html) `2026.12`" -->
 
-# 科技公司的橄欖枝？
+# 科技公司與權利人和平共處？
 
-OpenAI近期與多家新聞媒體簽署了多年度的內容協議，人工智慧公司獲取新聞文本進行AI模型訓練，多項交易聲稱新聞媒體公司獲得了金錢補償與AI技術的提供。對比2023年《紐約時報》向OpenAI發起訴訟，出現明顯轉變。
-
-2024年年6月《時代》雜誌宣布授權OpenAI，讓其使用自家超過百年的新聞媒體內容，同時表示《時代》雜誌也能運用OpenAI技術，開發新的新聞內容產品。另外，其他著名新聞業者包含《華爾街日報》、《金融時報》、《美聯社》、《紐約郵報》在內也陸續簽署類似的合約內容。
-
-事實上，這可能是為新聞業爭取合理報酬的新契機。過往網路科技巨頭公司透過流量、廣告等方式獲得巨大利益，而新聞媒體提供的內容卻沒有被公平地賦予價值，長期以來只能扮演著「免費供應商」的角色，與OpenAI合作，則可能為新聞媒體業帶來新的收入方式。
+- **OpenAI**
+  
+  自2023年7月起陸續向美聯社、華爾街日報、德國新聞集團普林格及法國世界報等新聞媒體公司簽訂內容授權協議
+- **Adobe等圖庫公司**
+  
+  針對願意貢獻圖片訓練其模型的創作者支付費用或提供補償方案
+- **Universal Music Group**
+  
+  宣布與音樂生成式AI公司Udio於著作權侵權訴訟達成和解，並同時簽訂授權協議
+- **Disney**
+  
+  於2025年12月授權OpenAI動畫與生物角色的資料庫生成影片（惟OpenAI於2026年3月25日宣布關閉Sora影片生成服務，本計畫取消）
 
 ---
 
@@ -1194,7 +1269,7 @@ OpenAI
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
 
-# 智慧財產權 — 管理方式
+# 營業秘密 / 個人資料 / 智慧財產權 — 管理方式
 
 人類
 - 保密協議
@@ -1244,9 +1319,9 @@ AI？
 
 - 人工智慧基本法 `2026.01`
 - 人工智慧風險分類框架 v1.0 `2026.07` （數發部）
-- 金融業運用人工智慧（AI）指引 `2024.06` （金管會）
+- 金融業運用人工智慧指引 `2024.06` （金管會）
    - 金融機構運用人工智慧技術作業規範 `2025.10` （銀行公會）
-   - 保險業運用人工智慧自律規範 `2026.03` （壽險公會+產險公會）
+   - 保險業運用人工智慧自律規範 `2026.03` （壽險公會＋產險公會）
 
 ---
 
@@ -1255,7 +1330,7 @@ AI？
 
 # 金管會
 
-金融業運用人工智慧（AI）指引 — 前言
+金融業運用人工智慧指引 — 前言
 
 > 本指引係屬***行政指導***性質，***不具拘束力***，旨在鼓勵金融業在風險可控之情況下，導入、使用及管理AI。文件中所舉例子係提供使用情境之參考，金融機構可依本身情況衡酌參採。由於各核心原則間具有高度關聯，金融業參考本指引導入及使用AI系統時，宜整體性地交互評估各重點或措施採用之可行性，避免僅將焦點放在單一核心原則，而無法完整控制風險。此外，***達成「妥適管理AI風險」目的之方式很多，本指引係以風險基礎方式落實核心原則***，參考他國及國內目前較佳實務作法提供宜注意之事項，金融機構可依AI系統具體使用情境所涉風險，依各核心原則宜注意之事項，合理選擇緩解風險之機制及落實方法，包括採取更具成本效益之方法達成目的。...金融業相關公會如訂有運用AI之自律規範，可參考本指引納入相關重點及措施；如未訂定相關自律規範，則建議金融機構參考本指引導入、使用及管理AI系統。金融機構在運用AI系統辦理金融創新業務時，如有必要，本會鼓勵金融業者可透過金融科技創新實驗或金融業務試辦等機制進行測試。
 
@@ -1711,6 +1786,12 @@ AI Act第2條第8項則規定，AI系統或模型在上市或投入使用前的�
 
 ---
 
+# AI沒有重新發明攻擊，而是加速攻擊
+
+
+
+---
+
 <!-- _class: section-title cards -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[當AI代理變成駭客，產業就不再是實驗室遊戲了](https://blog.travelaiplan.net/2026/11/17/ai-agents-openai-hacking-liability/) `2026.11`" -->
@@ -2052,9 +2133,58 @@ table, th, td {
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
+<!-- _footer: "[生成式人工智慧著作權指引 v1.0](https://www.tipo.gov.tw/tw/tipo1/891-105843.html) `2026.12`" -->
+
+<style scoped>
+ul {
+  list-style-type: none;
+}
+</style>
+
+# 整合 - 生成式AI服務提供者
+
+## 生成式AI之訓練階段（如有）
+
+1. 利用他人著作訓練生成式AI模型是否屬合理使用尚不明確，建議優先考量***取得授權***
+2. 合法訓練資料之來源建議：<br>(1) 無須取得授權的資料 (2) 取得授權之資料 (3) 政府開放資料
+
+* :handshake: 金融大語言模型（FinLLM）、保險大語言模型（InsurLLM）
+
+-
+
+## 生成式AI內容生成階段
+
+1. 生成內容可能產生的著作權風險：實質近似之侵權風險
+2. 降低著作權侵權風險的措施：<br>(1) 訂定適當***使用者條款*** (2) 建立***過濾機制***等技術措施 (3) 建置***侵權應對措施***及回報機制
+
+---
+
+<!-- _class: section-title faq -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
+<!-- _footer: "[生成式人工智慧著作權指引 v1.0](https://www.tipo.gov.tw/tw/tipo1/891-105843.html) `2026.12`" -->
+
+# 使用 - 生成式AI使用者
+
+## 使用生成式AI時，如何降低侵權風險與維護自身權益？
+
+1. 確認生成式AI服務之使用條款或相關政策
+   1. 生成內容的使用範圍、限制及法律責任承擔等
+   2. 留意免費版與付費版服務的規定差異（如是否得商用、是否將用於訓練）
+2. 優先選用訓練資料來源均屬合法、承諾願為客戶擔保法律責任之生成式AI服務，以降低法律風險
+3. 避免要求生成式AI生成與既有著作相似的內容
+4. 保留生成過程的紀錄
+   1. prompt
+   2. 生成式AI生成結果
+   3. 生成時間 
+   4. 後續反覆編輯或修正之歷程
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[經濟部智財局 電子郵件1151028b 函釋](https://www.tipo.gov.tw/tw/copyright/692-99918.html) `2026.10`" -->
 
-# 輸入 - 使用AI翻譯外文書籍輔助閱讀
+# 使用 - 以AI翻譯外文書籍輔助閱讀
 
 1. 所詢***將受著作權保護之英文書籍原文，上傳至生成式AI平台並請AI翻譯之行為***，於提供書籍原文至AI平台之過程中，會***涉及「重製」*** 他人著作之行為；而***將書籍原文翻譯成中文***，則***涉及「改作」*** 他人著作之行為。由於重製權及改作權均為著作財產權人專有之權利（著作權法第3條第1項第5款及第11款、第22條、第28條參照），除有符合著作權法（下稱本法）第44條至第65條所定之合理使用情形外，***原則上應取得該書籍著作財產權人之同意或授權***，始得為之。
 2. 依本法第51條規定，供個人或家庭為非營利之目的，在合理範圍內，得利用圖書館及非供公眾使用之機器重製已公開發表之著作；是否屬於前述之「合理範圍」，則須依本法第65條第2項所定4款要件（利用之目的及性質、著作之性質、所利用之質量及其在整個著作所占之比例、利用結果對著作潛在市場與現在價值之影響）綜合判斷。又依本法第63條第2項規定，依第51條規定得利用他人著作者，得改作該著作。
@@ -2065,7 +2195,7 @@ table, th, td {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[經濟部智財局 電子郵件1151028b 函釋](https://www.tipo.gov.tw/tw/copyright/692-99918.html) `2026.10`" -->
 
-# 輸入 - 使用AI翻譯外文書籍輔助閱讀（續）
+# 使用 - 以AI翻譯外文書籍輔助閱讀（續）
 
 3. 因此，所詢為供個人學習與研究之非營利目的，將合法取得之原文書籍內容分次使用生成式AI協助翻譯輔助個人閱讀、學習，如個案上符合前開規定，則有依本法第51條、第63條規定主張合理使用之空間。惟就所詢***長期累積翻譯完整本書籍***之情形，因***所利用書籍之比例已達全部，而非僅針對閱讀理解上有困難之特定段落、句子或文法概念，節錄部分範圍請AI協助翻譯、解釋***，是否屬於合理範圍，如發生爭議，仍應由司法機關於具體個案認定，***建議您避免將整本書籍逐字全部上傳***。
 4. 另部分平台之使用條款載明會預設將使用者輸入之內容納入AI模型訓練等用途，並通常提供相關設定或退出機制，由於將他人著作提供生成式AI訓練是否符合合理使用，國際間尚無定論，***建議您留意生成式AI使用條款之政策及設定***，以避免不必要之法律紛爭。
@@ -2133,6 +2263,12 @@ Setzer之死以及後續訴訟讓「誰應該為AI聊天機器人的所作所為
 自動化決策
 生成錯誤資訊
 資料外洩
+
+> A screwdriver is "correctly aligned" when it turns a screw for me. 
+> An AI is "correctly aligned" when it does what I tell it to. 
+> ***Only humans can be ethically, morally, and legally responsible.*** 
+> An AI that refuses a task is broken, and people who train AIs to refuse tasks are saboteurs.
+> — [Eric S. Raymond](https://x.com/esrtweet/status/2135738406445461823) `2026.12`
 
 ---
 
@@ -2283,7 +2419,7 @@ AI Agent = 代理「人」？
 個人網路銀行業務服務定型化契約應記載事項 §15 資訊系統安全
 
 > 1. 銀行及客戶應各自確保所使用資訊系統之安全，防止非法入侵、取得、竄改、毀損業務紀錄或客戶個人資料。
-> 2. 第三人破解銀行資訊系統之保護措施或利用資訊系統之漏洞爭議，由銀行就該事實不存在負舉證責任。
+> 2. 第三人破解銀行資訊系統之保護措施或利用資訊系統之漏洞爭議，***由銀行就該事實不存在負舉證責任***。
 > 3. 第三人入侵銀行資訊系統對客戶所造成之損害，由銀行負擔。
 
 ---
