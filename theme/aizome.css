@@ -451,8 +451,6 @@ section.cards > ul > li {
   min-height: 150px;
 }
 
-
-
 /* Roadmap via ordered list */
 section.roadmap > ol {
   list-style: none;
@@ -547,7 +545,7 @@ section.quote blockquote p {
 
 /* Dense appendix */
 section.dense {
-  font-size: 19px;
+  /*font-size: 19px;*/
   --body-top: 116px;
 }
 
@@ -620,10 +618,10 @@ section.cards > ul > li > p > strong {
 }
 
 /* Display slides retain a small title and emphasize the main message. */
-section.lead,
-section.stat { justify-content: center; }
+section.lead { justify-content: center; background: var(--accent-soft);}
 section.lead h2 { font-size: 46px; line-height: 1.4; }
 section.lead > p { max-width: 920px; font-size: 27px; }
+section.stat { justify-content: center; }
 section.stat { text-align: center; }
 section.stat h2 { font-size: 112px; line-height: 1.1; color: var(--accent); margin: 0; }
 section.stat > p { margin: 16px 0 0; }
