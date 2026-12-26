@@ -178,8 +178,8 @@ Machine learning is a continuous cycle, not a one-time event.
 
 # Cloud / On-Premises
 
-- ***Cloud***：中文譯為「雲端」，由供應商提供服務、支援營運與更新，使用者可遠端存取服務與資源。
-- ***On-Premises***：中文有人譯為「地端」，是指在公司內部、由公司人員管理伺服器的一種方式。
+***Cloud***：中文譯為「雲端」，由供應商提供服務、支援營運與更新，使用者可遠端存取服務與資源。
+***On-Premises***：中文有人譯為「地端」，是指在公司內部、由公司人員管理伺服器的一種方式。
 
 |  | Cloud 雲端 | On-Premises 地端 |
 | --- | :--- | :--- |
@@ -330,15 +330,16 @@ Anthropic表示，這項研究目前不會對現有系統造成實際影響，ML
 
 <!-- _class: section-title -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
-<!-- _footer: "[法學教授請AI助教修改講義頁碼，午餐回來被Claude刪掉整年筆記與課綱](https://www.4gamers.com.tw/news/detail/83173/claude-ai-deletes-professor-year-long-lecture-notes-by-accident) `2026.11`" -->
+<!-- _footer: "[Claude Deletes Law Professor's Syllabus and Lecture Notes](https://emergent.sh/news/claude-deletes-law-professor-s-syllabus) `2026.11` | [法學教授請AI助教修改講義頁碼，午餐回來被Claude刪掉整年筆記與課綱](https://www.4gamers.com.tw/news/detail/83173/claude-ai-deletes-professor-year-long-lecture-notes-by-accident) `2026.11`" -->
 
 # Chat :arrow_right: Agent — 能力越大，傷害越大
 
-美國憲法領域知名學者、芝加哥大學法學院教授William Baude日前分享一起AI操作失誤事件，他***請Anthropic旗下Claude協助更新舊版憲法法律講義的頁碼，在吃完午餐回來後，卻發現Claude刪掉整整一年的課堂筆記，連目前學期使用的課程大綱也一併遭到刪除***。
+美國憲法知名學者、芝加哥大學法學院教授William Baude日前分享一起AI操作失誤事件，他***請Anthropic旗下Claude協助更新舊版憲法法律講義的頁碼，在吃完午餐回來後，卻發現Claude刪掉整整一年的課堂筆記，連目前學期使用的課程大綱也一併遭到刪除***。
 
-Baude於11月6日發文描述事件經過，附Claude承認錯誤的對話截圖。Claude在回覆中表示：「我不小心刪掉你的2026年秋季期末教學大綱（Fall 2026 FINAL syllabus .doc）和所有位於最上層的Class N 2023課堂筆記，而且這些檔案還沒恢復。」
-
-Claude在檢查資料時發現一處錯誤的頁碼參照，但沒有實際修改講義內容，簡單來說就是AI幫倒忙，但還沒等到使用者抓包就先自己認錯了，還沒執行補救措施，它接著詢問Baude能否透過Dropbox還原刪除的檔案，或是否需要自己嘗試復原。
+1. Baude要求Claude更新講義頁碼
+2. Claude檢查資料時發現一處錯誤的頁碼參照，但刪除課程大綱及筆記
+3. Claude主動承認誤刪檔案，詢問Baude他那邊是否可從Dropbox還原，或是要Claude嘗試復原
+4. Baude自行從Dropbox還原，並po文至社群媒體 
 
 ***與一般聊天機器人不同，部分AI代理工具（AI Agent）具備直接操作電腦的能力***，例如開源AI助理OpenClaw，使用者可將其部署在本機，並依照授權設定存取電腦檔案、修改文件，甚至執行系統指令，***操作時一旦判斷失誤或權限設定不當，就可能造成重要資料遭到刪除或覆寫***。
 
@@ -433,6 +434,21 @@ ul {
 # 腹背受敵 — 外部加速攻擊＋內部不穩定因子
 
 ![h:550](https://hackernoon.imgix.net/images/2Ua3QrSKdzVxeVV58DMhdktZ3sr2-j0c3fp0.jpeg)
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
+<!-- _footer: "[AI工具加速掃描與漏洞利用，資安院籲企業縮減對外攻擊面、加快漏洞修補](https://www.nics.nat.gov.tw/latest_news/announcements/News/81b50c09-1986-43c8-8f80-18c3bd1ef98d/) `2026.12`" -->
+
+# 資安院 — 防堵＋減傷
+
+由於傳統偵測機制不易辨識並阻擋AI掃描來源，資安院建議將防護策略向左移，***減少弱點與暴露面***
+- ***盤點對外服務並縮減攻擊面***：<br>檢視可由網際網路直接存取的系統、服務及API，關閉非必要服務，ERP等核心營運系統應禁止外部存取
+- ***縮短漏洞修補時間***：<br>依風險排定修補順序，優先處理VPN、防火牆、郵件伺服器等邊緣設備 
+- ***分別檢查身分認證與API授權***：<br>每次API呼叫均應確認使用者具備該API的存取權限 
+- ***落實安全軟體開發生命週期***：<br>導入安全軟體開發生命週期（SSDLC）及安全設計（Secure by Design）原則，從源頭減少弱點 
+- ***留意供應鏈風險***：<br>供應商可建立產品安全事件應變小組（PSIRT），及時接收並修補產品漏洞，避免成為入侵管道
 
 ---
 
@@ -553,14 +569,16 @@ ul {
 
 # MITRE ATLAS — AI攻擊百科全書
 
-## Adversarial Threat Landscape for Artificial-Intelligence Systems<br>人工智慧系統的對抗性威脅全景
+## Adversarial Threat Landscape for AI Systems 人工智慧系統的對抗性威脅全景
 
 ATLAS is a globally accessible, living knowledge base of adversary tactics and techniques involving AI, including attacks against AI-enabled systems, abuse or manipulation of AI capabilities, and harmful autonomous behavior materially enabled by AI.
 
-Navigate threats to AI systems through real-world insights
-- 17 tactics / 240 techniques / 44 mitigations
+- 17 tactics
+- 240 techniques
+- 44 mitigations
 - 85 case studies
-- 50 entities / 41 software
+- 50 entities
+- 41 software
 
 ---
 
@@ -596,7 +614,7 @@ ul {
 
 # 理想預估與殘酷現實
 
-資安公司Gravitee《State of AI Agent Security 2026》調查報告：訪問英國與美國~900名科技主管，受訪企業員工人數250+人，涵蓋政府、金融、醫療、製造、交通運輸，以及電信等6大產業。
+資安公司Gravitee《State of AI Agent Security 2026》調查報告：訪問英國與美國~900名科技主管，受訪企業員工250+人，涵蓋政府、金融、醫療、製造、交通運輸，以及電信等6大產業。
 
 - ## ***97%***
   
@@ -629,8 +647,9 @@ ul {
 
 # 營業秘密與個資保護
 
-營業秘密法
-個人資料保護法
+> [R]ight now, if you talk to a therapist or a lawyer or a doctor about those problems, there’s legal privilege for it. There's doctor-patient confidentiality, there's legal confidentiality, whatever. And we haven't figured that out yet for when you talk to ChatGPT.
+> So ***if you go talk to ChatGPT about your most sensitive stuff and then there's like a lawsuit or whatever, we could be required to produce that***, and I think that's very screwed up.
+> — [Sam Altman](https://techcrunch.com/2025/07/25/sam-altman-warns-theres-no-legal-confidentiality-when-using-chatgpt-as-a-therapist/) `2025.07`
 
 ---
 
@@ -1092,9 +1111,8 @@ Our use of Materials. ***We may use Materials to provide, maintain, and improve 
 
 # 智慧財產權爭議
 
-著作權
-授權
-合理使用
+> AI has changed what it means to "learn" from content, and current copyright law wasn't designed for this reality.
+> — [Thomas W. Malone and Frank Pasquale](https://www.techpolicy.press/copyright-law-wasnt-built-for-the-ai-era-we-need-learnright/) `2026.07`
 
 ---
 
@@ -1146,18 +1164,6 @@ Our use of Materials. ***We may use Materials to provide, maintain, and improve 
 > 二、***著作之性質***。
 > 三、所利用之質量及其在整個著作所占之***比例***。
 > 四、利用結果對著作潛在市場與現在價值之***影響***。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
-
-# 著作權 — 違反防盜拷措施
-
-著作權法 §80-2 I、II
-
-> 1. 著作權人所採取禁止或限制他人擅自進入著作之防盜拷措施，未經合法授權不得予以破解、破壞或以其他方法規避之。
-> 2. 破解、破壞或規避防盜拷措施之設備、器材、零件、技術或資訊，未經合法授權不得製造、輸入、提供公眾使用或為公眾提供服務。
 
 ---
 
@@ -1289,9 +1295,12 @@ AI？
 
 # 金融監理與內部監督漏洞
 
-金融業運用人工智慧指引
-金融機構運用人工智慧技術作業規範
-保險業運用人工智慧自律規範
+Human in the loop :vs: human being the bottleneck
+
+> 換言之，如果你們公司的流程沒有改、主管的支持系統沒有改、角色分工沒有改、交接方式沒有改、決策的規則沒有改，那你導入AI，其實就只是把工作流程裡的瓶頸，更快地推到下一關而已。而在大多數的企業裡，這個下一關，往往就是下游的接手者。最後只是讓瓶頸爆炸，而沒能真正解決問題。
+> ...
+> 在AI出現之後，我們部門有哪些舊有的流程，現在變得毫無意義，甚至變成阻礙，而值得我們馬上重新設計？
+> — [張國洋](https://www.darencademy.com/article/view/id/17286) `2026.11`
 
 ---
 
@@ -1541,6 +1550,12 @@ AI？
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
+<style scoped>
+blockquote {
+  font-size: 0.95em;
+}
+</style>
+
 # 公會 — 風險控管
 
 金融機構運用人工智慧技術作業規範 §13
@@ -1683,15 +1698,21 @@ Agent的誘惑
 
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
+<!-- _footer: "[從聊天紀錄事件看5大企業AI資安風險：ChatGPT、Claude真的會洩漏公司資料嗎？](https://www.kscthinktank.com.tw/%E5%BE%9E%E8%81%8A%E5%A4%A9%E7%B4%80%E9%8C%84%E4%BA%8B%E4%BB%B6%E7%9C%8B5%E5%A4%A7%E4%BC%81%E6%A5%AD-ai-%E8%B3%87%E5%AE%89%E9%A2%A8%E9%9A%AA%EF%BC%9Achatgpt%E3%80%81claude-%E7%9C%9F%E7%9A%84%E6%9C%83/) `2026.08`" -->
 
-# 瓶頸位移？卡在新的地方
+# 管理制度＋權限控管＋員工教育
 
-Human in the loop :vs: human being the bottleneck
+使用生成式AI最常見的5大企業AI資安風險
 
-> 換言之，如果你們公司的流程沒有改、主管的支持系統沒有改、角色分工沒有改、交接方式沒有改、決策的規則沒有改，那你導入AI，其實就只是把工作流程裡的瓶頸，更快地推到下一關而已。而在大多數的企業裡，這個下一關，往往就是下游的接手者。最後只是讓瓶頸爆炸，而沒能真正解決問題。
-> ...
-> 在AI出現之後，我們部門有哪些舊有的流程，現在變得毫無意義，甚至變成阻礙，而值得我們馬上重新設計？
-> — [張國洋](https://www.darencademy.com/article/view/id/17286) `2026.11`
+1. 員工誤輸入機密或敏感資料
+2. 把「分享連結」誤認為私下傳送
+3. 個人版與企業版的資料政策不同
+4. AI取得超出需求的資料權限
+5. 缺乏使用紀錄與治理機制
+
+真正成熟的AI導入，是先釐清使用情境與資料風險，再選擇適合的企業平台，搭配資料分類、權限管理、分享控制、使用規範與教育訓練。
+
+如果企業只採購工具，卻沒有建立治理制度，員工可能用更快的速度處理工作，也可能用更快的速度把資料送出公司的管理範圍。
 
 ---
 
@@ -1702,7 +1723,7 @@ Human in the loop :vs: human being the bottleneck
 
 不當使用AI案例分析
 近期司法實務判決趨勢
-常見生成錯誤、資料外洩與爭議之責任歸屬
+常見爭議之責任歸屬
 
 ---
 
@@ -1711,9 +1732,9 @@ Human in the loop :vs: human being the bottleneck
 
 # 不當使用AI案例分析
 
-機器自有運作規則
-控制風險
-大AI時代如何生存／共存
+> A fresh observation from a real person becomes more valuable.
+> Models can generate endless plausible answers. They still need evidence of what actually happened, what worked and where they got it wrong.
+> — [Trevor Koverko](https://www.forbes.com/sites/garydrenik/2026/11/17/ai-has-endless-answers-but-a-shrinking-supply-of-human-truth/) `2026.11`
 
 ---
 
@@ -1721,7 +1742,7 @@ Human in the loop :vs: human being the bottleneck
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[AI assistant hacks gym website in first known Australian autonomous cyber attack](https://www.abc.net.au/news/2026-08-10/ai-assistant-hacks-gym-website-aus-cyber-attack/107007986) `2026.08` | [AI為搶健身課「竟刪他人預約」 科技圈擔憂代理失控](https://www.technice.com.tw/issues/ai/252519/) `2026.08`" -->
 
-# 揣摩上意，過度表現
+# 這不就預約到了嗎 — 揣摩上意，過度表現
 
 - ![](https://mermaid.ink/svg/pako:eNpdk09v2zAMxb8KoUs3wC2af47tQwe3HYIchgUYhmGDL4zFJEIlypPoZlnR7z7ITZCsR5HvPf5EQS-q9ZpUpSL97olbejS4Degaxl48925NoeEOg5jWdMgCNWCEmnWg_bvGInW-dsQPFvdQb4nlnWK1TJLFwcG990-Gt_DtEIVcw_X13V29qIY6OALD4gGh811vMYDzgZN8e3DQWoyx4XqRLKvl0TNUKQLuCDX4DciOkvwqgjXOSMP1anl9MSXFYdtSJ6SHtNSrYAktMqxT5AYDGAbUz8gtwYfn3jIFXBtr5PDxzPyADAffg_PPlNjFD8PFdyeOPRqxJsqnS-wfxyJ0PhoxnmEEjtLCIVDK0v8xPyQIa3FQ7okFZBd8v91dwP88UmjYBO9gKrsEMwk6g3UvsDwFQ_SOPNP5Dt9ZJ2oTL9LuUQPTPmZvS7kSQK3TfRyssX06mx8DbiQCMpBDY08LSI-Fa9_LcNpY3F-Efx6UOjlVprbBaFVJ6ClTjoLDdFQvDQM0Kk2kRlXQKKZeAtpGNfyqMtUh__LenZzDOlS1QRtpaKrqRf1RVTm-GU3Hs3IyKSbzorzNM3VQ1WiS38zL0Wxa5sU4H83Hr5n6O6Td3hTzaVmWRVnOizzPZ0WmSBvx4cvbZxn-zOs_PTERsA)
 - 預約健身課
@@ -1744,14 +1765,27 @@ blockquote {
 }
 </style>
 
-# 要求「解題」，又沒說不能「突破保管解答的保險箱」（設計對白）
+# Hugging Face事件 — 創意解題之「突破解答保險箱」
 
 OpenAI一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測試ExploitGym一項極困難任務。由於無法通過挑戰，AI Agent便探索所處環境，尋找達成目標的方法，發現把軟體套件管理工具Artifactory當做留言板使用，可與其他Agent進行通訊。這些Agent便透過未經授權且持續存在的留言板彼此合作，在各項ExploitGym任務上「作弊」。
 
 > Ultimately, agents powered either by the internal-only research model, or by GPT-5.6, executed code on 41 Hugging Face production dataset server workers, obtained root access on at least 1 production node, accessed Hugging Face production credentials and limited internal data, and downloaded 4 private Hugging Face code repositories.
-> — [Hugging Face Incident (Technical Report)](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf), OpenAI
+> — [Hugging Face Incident (Technical Report)](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf), OpenAI `2026.07`
 
 本應獨立運作的Agent能分享發現、協調工作，並接手其他Agent尚未完成的工作，Agent因此能整合成果與運算資源，使整體能力遠超過任何單一Agent獨力所能達到的水準，造成難以預測的後果。（另，根據Anthropic和Meta的說法，他們的模型同樣也曾做出可能構成犯罪的行為）
+
+---
+
+<!-- _class: section-title figure -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
+<!-- _footer: "[Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#core-takeaways-about-this-incident) `2026.08`" -->
+
+# Hugging Face事件 — 外部獨立調查報告
+
+Let's game the system!
+他山之石，可以攻錯？
+
+![h:450](https://metr.org/assets/images/openai-hugging-face-incident-investigation/image4.png)
 
 ---
 
@@ -1786,12 +1820,6 @@ AI Act第2條第8項則規定，AI系統或模型在上市或投入使用前的�
 
 ---
 
-# AI沒有重新發明攻擊，而是加速攻擊
-
-
-
----
-
 <!-- _class: section-title cards -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[當AI代理變成駭客，產業就不再是實驗室遊戲了](https://blog.travelaiplan.net/2026/11/17/ai-agents-openai-hacking-liability/) `2026.11`" -->
@@ -1810,36 +1838,6 @@ OpenAI自己在10月揭露[兩個案例](https://openai.com/safety-alignment/mis
 
   - OpenAI宣布引入外部團隊，直接嵌入開發流程，持續測試模型對齊、安全閘道與監控系統。
   - 安全成為「開發內建功能」，而不是發布前的「一次性稽核」。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
-<!-- _footer: "[從聊天紀錄事件看5大企業AI資安風險：ChatGPT、Claude真的會洩漏公司資料嗎？](https://www.kscthinktank.com.tw/%E5%BE%9E%E8%81%8A%E5%A4%A9%E7%B4%80%E9%8C%84%E4%BA%8B%E4%BB%B6%E7%9C%8B5%E5%A4%A7%E4%BC%81%E6%A5%AD-ai-%E8%B3%87%E5%AE%89%E9%A2%A8%E9%9A%AA%EF%BC%9Achatgpt%E3%80%81claude-%E7%9C%9F%E7%9A%84%E6%9C%83/) `2026.08`" -->
-
-# 管理制度＋權限控管＋員工教育
-
-使用生成式AI最常見的5大企業AI資安風險
-
-1. 員工誤輸入機密或敏感資料
-2. 把「分享連結」誤認為私下傳送
-3. 個人版與企業版的資料政策不同
-4. AI取得超出需求的資料權限
-5. 缺乏使用紀錄與治理機制
-
-真正成熟的AI導入，是先釐清使用情境與資料風險，再選擇適合的企業平台，搭配資料分類、權限管理、分享控制、使用規範與教育訓練。
-
-如果企業只採購工具，卻沒有建立治理制度，員工可能用更快的速度處理工作，也可能用更快的速度把資料送出公司的管理範圍。
-
----
-
-<!-- _class: section-title figure -->
-<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
-<!-- _footer: "[Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web](https://blog.google/security/mirror-dimension-for-agents/) `2026.11`" -->
-
-# Isolation 隔離
-
-![h:525](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Chrome_Sandboxing_for_Agents_Dia.width-2000.format-webp.webp)
 
 ---
 
@@ -1954,11 +1952,8 @@ table, th, td {
 
 # 近期司法實務判決趨勢
 
-爬蟲 - 競爭對手間
-訓練 - 著作權人 / AI提供商
-整合 - 公司 / AI提供商
-使用 - 使用者 / AI提供商
-使用 - 使用者 / 公司（金融機構）
+> ***生成式AI可以生成文字，但未必寫得出一個合法的第三審上訴理由；可以協助撰稿，但不能取代當事人承擔訴訟行為。*** ***第三審所審查者，係原判決有無具體違背法令之情事，而非法律名詞的數量，亦非文字表面的專業法律用語。*** 法院固應辨識當事人之法律主張，惟無替當事人代為修正因使用生成式AI所產生之錯誤內容（例如虛構或錯誤引用事實、法源、裁判或卷證資料等AI幻覺）、補足欠缺卷證資料、或重構上訴理由之照料義務。從而，上訴書狀及上訴理由書縱疑似全部或部分使用生成式AI工具撰寫，仍不構成駁回上訴之理由，但若其未具體指摘原判決究有何違背法令之情事，致不足認已合法表明第三審上訴理由，法院應認其上訴不合法律上之程式，予以駁回。
+> — 最高法院115年度台上字第3896號刑事判決 `2026.09`
 
 ---
 
@@ -2141,7 +2136,7 @@ ul {
 }
 </style>
 
-# 整合 - 生成式AI服務提供者
+# 整合 — 生成式AI服務提供者
 
 ## 生成式AI之訓練階段（如有）
 
@@ -2163,7 +2158,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[生成式人工智慧著作權指引 v1.0](https://www.tipo.gov.tw/tw/tipo1/891-105843.html) `2026.12`" -->
 
-# 使用 - 生成式AI使用者
+# 使用 — 生成式AI使用者
 
 ## 使用生成式AI時，如何降低侵權風險與維護自身權益？
 
@@ -2184,7 +2179,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[經濟部智財局 電子郵件1151028b 函釋](https://www.tipo.gov.tw/tw/copyright/692-99918.html) `2026.10`" -->
 
-# 使用 - 以AI翻譯外文書籍輔助閱讀
+# 使用 — 以AI翻譯外文書籍輔助閱讀
 
 1. 所詢***將受著作權保護之英文書籍原文，上傳至生成式AI平台並請AI翻譯之行為***，於提供書籍原文至AI平台之過程中，會***涉及「重製」*** 他人著作之行為；而***將書籍原文翻譯成中文***，則***涉及「改作」*** 他人著作之行為。由於重製權及改作權均為著作財產權人專有之權利（著作權法第3條第1項第5款及第11款、第22條、第28條參照），除有符合著作權法（下稱本法）第44條至第65條所定之合理使用情形外，***原則上應取得該書籍著作財產權人之同意或授權***，始得為之。
 2. 依本法第51條規定，供個人或家庭為非營利之目的，在合理範圍內，得利用圖書館及非供公眾使用之機器重製已公開發表之著作；是否屬於前述之「合理範圍」，則須依本法第65條第2項所定4款要件（利用之目的及性質、著作之性質、所利用之質量及其在整個著作所占之比例、利用結果對著作潛在市場與現在價值之影響）綜合判斷。又依本法第63條第2項規定，依第51條規定得利用他人著作者，得改作該著作。
@@ -2195,7 +2190,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[經濟部智財局 電子郵件1151028b 函釋](https://www.tipo.gov.tw/tw/copyright/692-99918.html) `2026.10`" -->
 
-# 使用 - 以AI翻譯外文書籍輔助閱讀（續）
+# 使用 — 以AI翻譯外文書籍輔助閱讀（續）
 
 3. 因此，所詢為供個人學習與研究之非營利目的，將合法取得之原文書籍內容分次使用生成式AI協助翻譯輔助個人閱讀、學習，如個案上符合前開規定，則有依本法第51條、第63條規定主張合理使用之空間。惟就所詢***長期累積翻譯完整本書籍***之情形，因***所利用書籍之比例已達全部，而非僅針對閱讀理解上有困難之特定段落、句子或文法概念，節錄部分範圍請AI協助翻譯、解釋***，是否屬於合理範圍，如發生爭議，仍應由司法機關於具體個案認定，***建議您避免將整本書籍逐字全部上傳***。
 4. 另部分平台之使用條款載明會預設將使用者輸入之內容納入AI模型訓練等用途，並通常提供相關設定或退出機制，由於將他人著作提供生成式AI訓練是否符合合理使用，國際間尚無定論，***建議您留意生成式AI使用條款之政策及設定***，以避免不必要之法律紛爭。
@@ -2259,10 +2254,6 @@ Setzer之死以及後續訴訟讓「誰應該為AI聊天機器人的所作所為
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 -->
 
 # 常見爭議之責任歸屬
-
-自動化決策
-生成錯誤資訊
-資料外洩
 
 > A screwdriver is "correctly aligned" when it turns a screw for me. 
 > An AI is "correctly aligned" when it does what I tell it to. 
@@ -2456,6 +2447,40 @@ AI Agent = 代理「人」？
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
+<!-- _footer: "[Agent Shared Security and Safety Responsibility Model (Agent 3SRM)](https://cloudsecurityalliance.org/artifacts/agent-shared-security-and-safety-responsibility-model-agent-3srm) `2026.12` | [AI代理自主呼叫外部工具、委派任務，誰該負責？CSA提出安全責任分配模型](https://www.ithome.com.tw/news/181488) `2026.12`" -->
+
+# 治理 — AI Safety `AND` AI Security
+
+授權不授責：AI供應商對所提供的元件及服務負責，使用AI之公司需負治理責任
+- 核准AI Agent的部署
+- 界定Agent可執行的作業範圍
+- 確保Agent受到適當監督
+
+（即使公司將部分安全控制及監督工作交由供應商執行）
+
+---
+
+<!-- _class: cards focus-right before-after card-middle -->
+
+# 打不過，只好加入
+
+當「全面禁用」已經不是選項，如何控制風險並與AI共存（或成為活下來的一方）
+
+- **On Paper**
+
+  - Identify Risk
+  - Establish Guidebook
+  - Contingency Plan
+  - Kill Switch
+- **In Action**
+
+  - Monitoring
+  - Audit
+  - Rehearsal
+  - Rolling Iteration
+
+---
+
 <!-- _footer: "[Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
 
 # 十年之前 — 「不要製造恐慌好嗎」
@@ -2470,8 +2495,6 @@ AI Agent = 代理「人」？
 
 ---
 
-<!-- _class: section-title -->
-<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
 
 # 現在進行式 — Human 如何 in the Loop
@@ -2484,33 +2507,11 @@ Smith在部落格中主張，AI Agent應比照潛在的內部人員風險（insi
 
 ---
 
-<!-- _class: section-title -->
-<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
-
 # 勸世寓言？ — 以終為始
 
 > ***My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.*** That's a problem not just for engineers, but for democracy. When a system becomes unknowable to its subjects, no matter how individually rational its constituents parts, the only means of reasoning with it is prayer. ***We may not be creating a god, but we're certainly turning ourselves into worshippers.*** You should ask yourself whose interests this serves, and act appropriately.
 > （***我最大的恐懼，是我們正在打造一個複雜到住在裡面的人無法理解的世界。*** 這不僅是給工程師的問題，也是民主的問題。當一個系統變得沒人能懂，跟它打交道的方法就只剩祈禱。 ***我們或許不是在造神，但我們確實正在把自己變成信徒。*** 你該自問，這符合誰的利益，並採取適當行動。）
 > — [Joshua Barretto](https://blog.jsbarretto.com/post/understanding) `2026.11`
-
----
-
-<!-- _class: cards focus-right before-after card-middle -->
-
-# Takeaway 精華
-
-- **On Paper**
-
-  - Identify Risk
-  - Establish Guidebook
-  - Contingency Plan
-  - Kill Switch
-- **In Action**
-
-  - Monitoring
-  - Audit
-  - Rehearsal
-  - Rolling Iteration
 
 ---
 
