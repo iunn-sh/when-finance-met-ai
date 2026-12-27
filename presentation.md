@@ -24,14 +24,14 @@ title: 當金融遇見AI
 
 # Outline
 
-1. **AI演進脈絡與金融實務應用**
+1. **[AI演進脈絡與金融實務應用](#ai-evolution)**
   AI技術原理
   最新AI應用及發展軌跡
-2. **金融應用之法律與監理風險分析**
+2. **[金融應用之法律與監理風險分析](#ai-risk)**
   營業秘密與個資保護
   智慧財產權爭議
   金融監理與內部監督漏洞
-3. **國內外實務爭訟與監理違規案例探討**
+3. **[國內外實務爭訟與監理違規案例探討](#ai-case-study)**
   不當使用AI案例分析
   近期司法實務判決趨勢
   常見爭議之責任歸屬
@@ -48,6 +48,8 @@ title: 當金融遇見AI
 ---
 
 <!-- _class: section decision -->
+
+<a id="ai-evolution"></a>
 
 # 01
 ## AI演進脈絡與金融實務應用
@@ -115,7 +117,7 @@ AI技術原理
 
 # Model Context Protocol (MCP)
 
-> 通用標準之「USB」接頭
+## 「通用標準之USB接頭」
 
 MCP是由Anthropic於2024年底推出的開放標準框架，旨在標準化AI模型與外部工具、資料來源（包含local電腦資料夾）之間的整合方式。
 
@@ -180,8 +182,8 @@ Machine learning is a continuous cycle, not a one-time event.
 
 # Cloud / On-Premises
 
-***Cloud***：中文譯為「雲端」，由供應商提供服務、支援營運與更新，使用者可遠端存取服務與資源。
-***On-Premises***：中文有人譯為「地端」，是指在公司內部、由公司人員管理伺服器的一種方式。
+***Cloud***：譯為「雲端」，由供應商提供服務、支援營運與更新，使用者可遠端存取服務與資源。
+***On-Premises***：有人譯為「地端」，是指在公司內部、由公司人員管理伺服器的一種方式。
 
 |  | Cloud 雲端 | On-Premises 地端 |
 | --- | :--- | :--- |
@@ -266,7 +268,7 @@ Machine learning is a continuous cycle, not a one-time event.
 
 圍棋是迄今為止人類發明的最複雜的遊戲。在小小的19乘19的棋盤上，雙方各持黑白，輪流下子，只要一方將另一方子圍住就可以吃掉。西洋棋只有64個格子，而圍棋卻有361個格子，其策略選取的複雜度不可同日而語；圍棋每一步的變化加上「打劫」等特殊規則，所產生的運算複雜度更是天文數字量級。
 
-1997年IBM的Deep Blue打敗西洋棋世界冠軍；2011年IBM的Watson在益智問答電視比賽中徹底打敗兩名世界冠軍。短短不到幾年的時間，人工智慧又攻破了幾乎永遠不可能被攻破的領域——圍棋。如果說，1997年Deep Blue只是硬體速度的勝利和計算機的勝利，AlphaGo今天的勝利才真正是人工智慧的勝利，它標誌著真正人工智慧的時代已經開啟。
+1997年IBM的Deep Blue打敗西洋棋世界冠軍；2011年IBM的Watson在益智問答電視比賽中徹底打敗兩名世界冠軍。短短不到幾年的時間，人工智慧又攻破了原以為幾乎不可能的領域——圍棋。如果說，1997年Deep Blue只是硬體速度的勝利和計算機的勝利，AlphaGo今天的勝利才真正是人工智慧的勝利，它標誌著真正人工智慧的時代已經開啟。
 
 ---
 
@@ -278,9 +280,11 @@ Machine learning is a continuous cycle, not a one-time event.
 
 1994年開始，有個名為CASP的蛋白質結構預測競賽，人稱「蛋白質領域的奧運」，每兩年舉辦一次，主辦方會公布胺基酸序列，讓全球頂尖團隊設法用演算法去預測蛋白質結構。
 
-然而，長久以來，CASP的預測準確率始終在 ***40%*** 左右徘徊，進展緩慢。直到2018年，DeepMind團隊帶著AI模型AlphaFold首次參加CASP13競賽。結果一鳴驚人，準確率提升到將近 ***60%*** 。不過，距離90%的實證等級準確度仍有不小的差距，團隊一度陷入瓶頸。後來，數學物理博士Jumper加入團隊。Jumper對蛋白質理論模擬很有興趣，他與Hassabis利用Google Transformer的架構重新改造出AlphaFold2。
+長久以來，CASP的預測準確率始終在 ***40%*** 左右徘徊，進展緩慢。
 
-2020年，脫胎換骨的AlphaFold2再次參加CASP14競賽。結果讓整個生物化學界為之震撼：AlphaFold2的預測準確率達到了驚人的 ***90%*** 左右，已經可以和費時費力的X光繞射結果相媲美。
+2018年，DeepMind團隊帶著AI模型AlphaFold首次參加CASP13競賽。結果一鳴驚人，準確率提升到將近 ***60%*** 。不過，距離90%的實證等級準確度仍有不小的差距，團隊一度陷入瓶頸。後來，數學物理博士Jumper加入團隊，他與Hassabis利用Google Transformer的架構重新改造出AlphaFold2。
+
+2020年，AlphaFold2再次參加CASP14競賽。結果讓整個生物化學界為之震撼：AlphaFold2的預測準確率達到了驚人的 ***90%*** 左右，已經可以和費時費力的X光繞射結果相媲美。
 
 2022年，CASP15比賽規則變得更複雜，新增蛋白質複合體等類別，該屆DeepMind沒有參賽，但很多參賽者都使用了AlphaFold2的基礎。
 
@@ -605,7 +609,7 @@ ul {
 - ['Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'](https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out) `2026.12`
 - [Banks 'race against time' to keep your money safe from AI-powered cyberattacks](https://edition.cnn.com/2026/12/21/economy/banks-ai-encryption-protections) `2026.12`
 - [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html) `2026.12`
-- [AI 駭客不放假！澳洲、瑞士、日本跨年直接關掉線上服務](https://www.blocktempo.com/australia-switzerland-japan-shut-online-services-ai-hackers-christmas/) `2026.12`
+- [AI駭客不放假！澳洲、瑞士、日本跨年直接關掉線上服務](https://www.blocktempo.com/australia-switzerland-japan-shut-online-services-ai-hackers-christmas/) `2026.12`
 
 ---
 
@@ -634,6 +638,8 @@ ul {
 
 <!-- _class: section -->
 
+<a id="ai-risk"></a>
+
 # 02
 ## 金融應用之法律與監理風險分析
 
@@ -645,6 +651,7 @@ ul {
 
 <!-- _class: section-title lead decision -->
 <!-- _header: 02・金融應用之法律與監理風險分析 -->
+<!-- _footer: "[Can you trust AI to keep your secrets? Probably not, lawyers say.](https://www.businessinsider.com/ai-secrets-sensitive-legal-risk-confidentiality-lawsuit-2025-8) `2025.08`" -->
 
 # 營業秘密與個資保護
 
@@ -656,6 +663,7 @@ ul {
 
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 營業秘密與個資保護 -->
+<!-- _footer: "[淺談營業秘密合理保密措施之可行作法](https://www.tipo.gov.tw/tw/tipo1/307-23745.html) `2025.05`" -->
 
 # 營業秘密 — 定義
 
@@ -665,6 +673,8 @@ ul {
 > 一、非一般涉及該類資訊之人所知者。
 > 二、因其秘密性而具有實際或潛在之經濟價值者。
 > 三、所有人已採取***合理之保密措施***者。
+
+營業秘密價值乃在其秘密性，營業秘密一旦被揭露，其經濟價值即將銳減甚至消失，此即所謂「一旦喪失就永遠喪失（once lost, is lost forever）」，故營業秘密所有人如有保密意圖，且已採取合理之保密措施，以維護其秘密性，而將營業秘密「合理揭露」提供予特定之他人，不論係基於事業活動之信賴關係，或僱傭、銷售等契約中之保密條款，仍不失其秘密性，顯見營業秘密之秘密性，係屬相對而非絕對。
 
 ---
 
@@ -952,11 +962,13 @@ ul {
 
 # 文字接龍 — "It's not a Bug, It's a Feature."
 
-所謂幻覺，指的是AI模型在輸出內容時，產生了看似合理、語法正確，但實際上與真實不相符的資訊。在某些使用情境下，大型語言模型（LLMs）所產生的問題並不僅止於「說錯話」。除了可能生成錯誤資訊外，它們有時也可能洩露真實個資 — 包含使用者未曾授權公開的資訊，甚或是過往網頁中已被刪除的內容。這些風險反映出生成式AI面臨的雙重挑戰：
+幻覺（hallucination）是指AI模型在輸出內容時，產生看似合理、語法正確，但與真實不相符的資訊。在某些使用情境下，大型語言模型（LLMs）除可能生成錯誤資訊外，有時也可能洩露真實個資——包含使用者未曾授權公開的資訊，甚或是已被刪除的網頁內容。這些風險反映出生成式AI面臨的雙重挑戰：
 1. ***虛構錯誤個資***：如誣指某人犯案，對其名譽與社會信任造成傷害。
 2. ***洩漏真實個資***：如模型無意中輸出住址、職業、健康狀況等個人資料，侵犯個人隱私。
 
-這類風險並非偶發錯誤，而是根植於LLMs的核心運作方式，因***LLMs的目標並非「重建真實」而是「預測語言」***。換言之，它們是依據訓練資料中的語言模式推測下一個字詞，目的是產出語法通順、語意合理的回應，而非保證資訊的正確性。研究指出，LLMs的這種 「記憶效應」 來自於過度配適 （overfitting） — 當模型在訓練階段使用了過多的參數用以擬合 (fit) 過少或過於具體的資料時，會導致模型將資料「背下來」而非理解與泛化。規模愈大的模型，其參數愈多，「記住」特定訓練資料的機率也就愈高。
+這類風險並非偶發錯誤，而是根植於LLMs的核心運作方式，因***LLMs的目標並非「重建真實」而是「預測語言」***。換言之，LLMs是依據訓練資料中的語言模式推測下一個字詞，目的是產出語法通順、語意合理的回應，而非保證資訊的正確性。
+
+研究指出，LLMs的這種 「記憶效應」 來自於過度配適 （overfitting）——當模型在訓練階段使用了過多的參數用以擬合（fit）過少或過於具體的資料時，會導致模型將資料「背下來」而非理解與泛化。規模愈大的模型，其參數愈多，「記住」特定訓練資料的機率也就愈高。
 
 ---
 
@@ -1212,12 +1224,13 @@ Our use of Materials. ***We may use Materials to provide, maintain, and improve 
 
 - **紐約時報**
   
-  OpenAI未經授權使用其新聞內容來訓練人工智慧模型，構成著作權侵害
+  OpenAI未經授權使用其新聞內容來訓練AI模型，構成著作權侵害
 - **OpenAI**
   
-  訓練人工智慧模型屬於合理使用（fair use）
+  訓練AI模型屬於合理使用（fair use）
 
-若AI公司可合法取得和重新利用大量版權內容而不支付報酬，將嚴重打擊產出新聞內容的媒體營收。反之，過於嚴格的限制則會扼殺對社會有益的技術創新。
+> ***The entire reason that AI models are rapidly reshaping the economy and national security is that they help people***, including those working in creative fields, ***make things and get things done***. ... Such creative benefits often overlap with national security interests, because LLM can ... ***help national security officials analyze and draw inferences from (unprotected) real-world facts*** such as those conveyed in New York Times articles.
+> — [Legal brief](https://www.reuters.com/legal/litigation/us-government-backs-openai-new-york-times-copyright-case-2026-09-02/), U.S. Government `2026.09`
 
 ---
 
@@ -1373,125 +1386,22 @@ Human in the loop :vs: human being the bottleneck
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: section-title dense -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
 
-# 公會 — 資通安全、個人資料保護、智慧財產權
+# 公會 — 義務規範
 
-金融機構運用人工智慧技術作業規範 §5
-
-> 金融機構運用人工智慧技術時，應確實遵循***資通安全***、***個人資料保護***、***智慧財產權***等金融法規及其他法律規範與相關資訊使用規定。
-
-保險業運用人工智慧自律規範 §6
-
-> 保險業運用AI系統時，應確實遵循***資通安全***、***個人資料保護***、***智慧財產權***等法規及其他法律規範與相關資訊使用規定。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-
-# 公會 — 公平待客
-
-金融機構運用人工智慧技術作業規範 §6 I
-
-> 金融機構運用人工智慧時，在演算法設計、開發、資料蒐集、訓練資料選擇、處理、模型建置/生成/優化，及後續應用於金融服務過程中，應採取措施以符合金融服務業***公平待客***原則。
-
-保險業運用人工智慧自律規範 §9 I
-
-> 保險業運用AI系統時，在演算法設計、開發、資料蒐集、訓練資料選擇、處理、模型建置／生成／優化，及後續應用於第3條第1項之互動或服務過程中，應採取措施以符合金融服務業***公平待客***原則。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-
-# 公會 — 安全性
-
-金融機構運用人工智慧技術作業規範 §7 I
-
-> 金融機構運用人工智慧技術的模型訓練階段中（包括進行預訓練、優化訓練等），在選擇模型或演算法等相關工具時，應注意其***安全性***，並採取有效措施，包含但不限於資料品質處理、模型驗證與監控等，以提高訓練品質防止生成不適當資訊，提升人工智慧技術的輸出或生成內容的準確性與可靠性。
-
-保險業運用人工智慧自律規範 §14
-
-> 保險業運用AI系統時，應遵循資訊安全相關規範，建立適當之資安防護或管控措施，防範各種安全威脅和攻擊，如駭客攻擊、惡意軟體等，並持續監控運作結果，確保AI系統之***安全性***。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-
-# 公會 — 準確性、可靠性
-
-金融機構運用人工智慧技術作業規範 §7 I
-
-> 金融機構運用人工智慧技術的模型訓練階段中（包括進行預訓練、優化訓練等），在選擇模型或演算法等相關工具時，應注意其安全性，並採取有效措施，包含但不限於資料品質處理、模型驗證與監控等，以提高訓練品質防止生成不適當資訊，提升人工智慧技術的***輸出或生成內容***的***準確性***與***可靠性***。
-
-保險業運用人工智慧自律規範 §13
-
-> 保險業運用AI系統時，應根據資料品質及AI系統欲達成之目的適當處理資料，並選擇較具備韌性（resilience）之模型及確認此模型符合其所欲達到之目的，以提升AI系統***輸出內容***的***準確性***與***可靠性***。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-
-# 公會 — 可解釋性
-
-金融機構運用人工智慧技術作業規範 §7 II
-
-> 金融機構運用人工智慧技術，若涉及金融交易者應理解其如何做出決策並提高***模型***的***可解釋性***，以確保對人工智慧的運作之有效管理。
-
-保險業運用人工智慧自律規範 §15
-
-> 1. 保險業自行或委託第三方業者研發***AI系統***，應依可解釋性之要求，提出***可解釋性報告***。
-> 2. 保險業於建置AI系統後，應知悉該AI系統之架構、演算法及其所使用之功能（feature） 及決策因素，且該AI系統之運作過程可被理解及解釋。
-> 3. 保險業宜規劃適當揭露並更新客戶或網站之約定服務條款，例如向客戶說明AI系統會提供之功能、客戶可能會受到之影響，以及客戶如何參與、退出及提出問題等。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-
-# 公會 — 資料隱私權
-
-金融機構運用人工智慧技術作業規範 §8
-
-> 金融機構運用人工智慧時，處理、儲存、傳輸與使用資料的過程中，應注意保護所有相關個人和組織的***資料隱私權***，具備適當的***保護措施***確保其系統和資料的安全，避免資料洩露，並使用相關***安全技術***防止、偵測和回應各種安全威脅和攻擊，如駭客攻擊、惡意軟體等。
-
-保險業運用人工智慧自律規範 §10
-
-> 保險業運用AI系統時，處理、儲存、傳輸與使用資料的過程中，應注意保護所有相關個人和組織的***資料隱私權***，具備適當的***保護措施***確保其系統和資料的安全，避免資料洩露。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-
-# 公會 — 內部治理
-
-金融機構運用人工智慧技術作業規範 §9 前段
-
-> 金融機構應指定高階主管或委員會負責人工智慧相關監督管理並建立***內部治理架構***，指派單位或人員負責人工智慧之推動及管理，落實辦理人才培育，提供適當之培訓資源。
-
-保險業運用人工智慧自律規範 §7
-
-> 保險業應指定可督導跨部門業務之高階主管或委員會負責運用AI系統之相關監督管理並建立***內部治理架構***，指派單位或人員負責人工智慧之推動及管理，落實辦理人才培育，提供適當之培訓資源。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-
-# 公會 — 查驗
-
-金融機構運用人工智慧技術作業規範 §10 I
-
-> 1. 金融機構自行開發、優化人工智慧技術時，應***保存必要技術文件及相關紀錄***，包括開發者在設計、開發和實施過程中，如為可能影響決策的重要資料、模型或演算法等紀錄，以確保其在***必要時可被查驗***。
-
-保險業運用人工智慧自律規範 §8
-
-> 保險業自行開發、優化AI系統時，應***保存必要技術文件及相關紀錄***，包括開發者在設計、開發和實施過程中，如為可能影響決策的重要資料、模型或演算法等紀錄，以確保其在***必要時可被查驗***。
+| 主題 | 金融機構運用人工智慧技術作業規範 | 保險業運用人工智慧自律規範 |
+| --- | --- | --- |
+| 資通安全 / 個資保護 / 智慧財產權 | §5 | §6 |
+| 公平待客 | §6 I | §9 I |
+| 安全性 | §7 I | §14 | 
+| 準確性 / 可靠性 | §7 I | §13 |
+| 可解釋性 | §7 II | §15 | 
+| 資料隱私權 | §8 | §10 |
+| 內部治理架構 / 培訓 | §9 前段 | §7 |
+| 紀錄保存 / 查驗 | §10 I | §8 |
+| 告知義務 | §11 | §11 |
 
 ---
 
@@ -1509,21 +1419,6 @@ Human in the loop :vs: human being the bottleneck
 
 > 2. 保險業委託第三方業者導入AI系統時，宜要求提供相關資訊，並明訂雙方權利義務關係之責任範疇。
 > 3. 保險業使用第三方業者之AI系統時應執行***調查、評估及監督***作業，以確保第三方業者在人工智慧運算有自行留存軌跡紀錄，俾利後續查驗。
-
----
-
-<!-- _class: section-title -->
-<!-- _header: 02・金融應用之法律與監理風險分析 / 金融監理與內部監督漏洞 -->
-
-# 公會 — 告知義務
-
-金融機構運用人工智慧技術作業規範 §11
-
-> 金融機構運用人工智慧技術與消費者互動時，應***告知***該互動或服務係利用上開技術自動完成，或***揭露***該互動或自動化金融服務適用的人群、場合、用途。另***宜由消費者自行選擇是否使用，並提醒消費者該項服務有無替代方案***，但法令另有其規定者，從其規定。
-
-保險業運用人工智慧自律規範 §11
-
-> 保險業運用AI系統與消費者直接互動時，應***告知***該互動或服務係利用上開AI系統自動完成，或***揭露***該互動或自動化保險服務適用的人群、場合、用途。另***宜由消費者自行選擇是否使用，並提醒消費者該項服務有無替代方案***，但法令另有其規定者，從其規定。
 
 ---
 
@@ -1642,11 +1537,12 @@ Claude's Constitution `2026.12`
 
 # 上有政策，下有對策？
 
-Agent的誘惑
+Connect personal Claude Code AI agent to a secure DoD production env. 
+(allowing agent to write / deploy code)
 
 - **WIRED**
 
-  Accenture約聘人員將其在美國國防部安全系統的登入憑證等交給Claude Code agent，且約聘人員的登入憑證、密碼以及NIPRNet架構圖，據悉已被該agent傳送至美國NIST標記為高風險的第三方網站。
+  Accenture約聘人員將其在美國國防部安全系統Prod環境的登入憑證等交給Claude Code agent，且約聘人員的登入憑證、密碼及NIPRNet架構圖，據悉已被該agent傳送至美國NIST標記為高風險的第三方網站。
 - **Accenture**
 
   業經調查，該指控並無依據。
@@ -1662,13 +1558,13 @@ Agent的誘惑
 
 # 使用者會自己找到出路 — Shadow AI
 
-影子AI是指***員工未經正式IT核准或安全監督，擅自使用AI工具，導致組織面臨無法監控或控管的資料暴露風險***。
+影子AI：***員工未經正式核准或安全監督，擅自使用AI工具，致公司面臨無法監控或控管的資料暴露風險***。
 
 1. 安全分析師將程式原始碼上傳至AI聊天機器人，以debug正式環境中的問題。
 2. 財務團隊將第三季預測數據輸入AI模型，潤飾董事會簡報。
 3. 行銷主管在視訊會議中使用AI工具，摘要與客戶通話中取得的競爭情報。
 
-三者都讓受管制資料暴露於公司無法控制的外部AI模型，而AI模型能學習、儲存並重現敏感資訊。當員工將公司專有資訊貼入影子AI，該資料可能成為模型使用的訓練素材，使暴露風險延伸至公司的安全邊界之外，造成現有基礎架構中的盲點並擴大公司的被攻擊面。
+三者都讓受管制資料暴露於公司無法控制的外部AI模型，而AI模型能學習、儲存並重現敏感資訊。當員工將公司專有資訊貼入影子AI，該資料可能成為模型使用的訓練素材，使暴露之***風險延伸至公司的安全邊界之外***，造成現有基礎架構中的盲點並***擴大公司的被攻擊面***。
 
 ***影子AI之所以盛行，是因為它比核准流程更快解決實際業務問題***。新AI工具的安全審查形成組織瓶頸，員工卻得立即分析客戶意見、準備簡報或debug程式碼。
 
@@ -1680,9 +1576,9 @@ Agent的誘惑
 
 # 老問題「管制分寸」 — 管理制度＋權限控管＋員工教育
 
-***防範「內賊」並不是唯一行動準則，解決資訊使用上「規範」和「人性」之間的衝突才是終極目標***。曾經發生過另一個案例：某主管擔心系統登入安全性，要求員工頻繁更換密碼，且每組密碼皆須符合高複雜度。結果主管自己因為記憶困難，便將多組密碼寫在便條紙上。
+***防範「內賊」並不是唯一行動準則，解決資訊使用上「規範」和「人性」之間的衝突才是終極目標***。曾經發生過一個案例：某主管擔心系統登入安全性，要求員工頻繁更換密碼，且每組密碼皆須符合高複雜度。結果主管自己因為記憶困難，便將多組密碼寫在便條紙上。
 
-使用科技的是「人」，問題往往出在「人」身上，技術只能解決已發生的問題，或是資訊環境中的可知問題，但長遠來看還需要落實資安的政策管理，從人本角度出發建立平衡的資訊使用制度。
+使用科技的是「人」，問題往往出在「人」身上；技術只能解決已發生的問題，或是資訊環境中的可知問題，但長遠來看還需要落實資安的政策管理，從人本角度出發建立平衡的資訊使用制度。
 
 成熟的AI導入，需先***釐清使用情境與資料風險***，再***選擇適合的企業平台***，搭配***資料分類***、***權限管理***、***分享控制***、***使用規範***與***教育訓練***。
 
@@ -1691,6 +1587,8 @@ Agent的誘惑
 ---
 
 <!-- _class: section -->
+
+<a id="ai-case-study"></a>
 
 # 03
 ## 國內外實務爭訟與監理違規案例探討
@@ -1712,17 +1610,17 @@ Agent的誘惑
 
 ---
 
-<!-- _class: section-title media media-right ratio-4x3 -->
+<!-- _class: section-title media media-wide media-right -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
 <!-- _footer: "[AI assistant hacks gym website in first known Australian autonomous cyber attack](https://www.abc.net.au/news/2026-08-10/ai-assistant-hacks-gym-website-aus-cyber-attack/107007986) `2026.08` | [AI為搶健身課「竟刪他人預約」 科技圈擔憂代理失控](https://www.technice.com.tw/issues/ai/252519/) `2026.08`" -->
 
-# 這不就預約到了嗎 — 揣摩上意，過度表現
+# 小心許願 — 揣摩上意，過度表現
 
-- ![](https://mermaid.ink/svg/pako:eNpdk09v2zAMxb8KoUs3wC2af47tQwe3HYIchgUYhmGDL4zFJEIlypPoZlnR7z7ITZCsR5HvPf5EQS-q9ZpUpSL97olbejS4Degaxl48925NoeEOg5jWdMgCNWCEmnWg_bvGInW-dsQPFvdQb4nlnWK1TJLFwcG990-Gt_DtEIVcw_X13V29qIY6OALD4gGh811vMYDzgZN8e3DQWoyx4XqRLKvl0TNUKQLuCDX4DciOkvwqgjXOSMP1anl9MSXFYdtSJ6SHtNSrYAktMqxT5AYDGAbUz8gtwYfn3jIFXBtr5PDxzPyADAffg_PPlNjFD8PFdyeOPRqxJsqnS-wfxyJ0PhoxnmEEjtLCIVDK0v8xPyQIa3FQ7okFZBd8v91dwP88UmjYBO9gKrsEMwk6g3UvsDwFQ_SOPNP5Dt9ZJ2oTL9LuUQPTPmZvS7kSQK3TfRyssX06mx8DbiQCMpBDY08LSI-Fa9_LcNpY3F-Efx6UOjlVprbBaFVJ6ClTjoLDdFQvDQM0Kk2kRlXQKKZeAtpGNfyqMtUh__LenZzDOlS1QRtpaKrqRf1RVTm-GU3Hs3IyKSbzorzNM3VQ1WiS38zL0Wxa5sU4H83Hr5n6O6Td3hTzaVmWRVnOizzPZ0WmSBvx4cvbZxn-zOs_PTERsA)
+- ![h:550](https://mermaid.ink/svg/pako:eNpdk09v2zAMxb8KoUs3wC2af47tQwe3HYIchgUYhmGDL4zFJEIlypPoZlnR7z7ITZCsR5HvPf5EQS-q9ZpUpSL97olbejS4Degaxl48925NoeEOg5jWdMgCNWCEmnWg_bvGInW-dsQPFvdQb4nlnWK1TJLFwcG990-Gt_DtEIVcw_X13V29qIY6OALD4gGh811vMYDzgZN8e3DQWoyx4XqRLKvl0TNUKQLuCDX4DciOkvwqgjXOSMP1anl9MSXFYdtSJ6SHtNSrYAktMqxT5AYDGAbUz8gtwYfn3jIFXBtr5PDxzPyADAffg_PPlNjFD8PFdyeOPRqxJsqnS-wfxyJ0PhoxnmEEjtLCIVDK0v8xPyQIa3FQ7okFZBd8v91dwP88UmjYBO9gKrsEMwk6g3UvsDwFQ_SOPNP5Dt9ZJ2oTL9LuUQPTPmZvS7kSQK3TfRyssX06mx8DbiQCMpBDY08LSI-Fa9_LcNpY3F-Efx6UOjlVprbBaFVJ6ClTjoLDdFQvDQM0Kk2kRlXQKKZeAtpGNfyqMtUh__LenZzDOlS1QRtpaKrqRf1RVTm-GU3Hs3IyKSbzorzNM3VQ1WiS38zL0Wxa5sU4H83Hr5n6O6Td3hTzaVmWRVnOizzPZ0WmSBvx4cvbZxn-zOs_PTERsA)
 - 預約健身課
 
   - 目標：預約熱門的清晨運動課程
-  - 工人智慧：手動重新整理但總是只進候補名單
+  - 工人智慧：手動重新整理但總只進候補
   - 人工智慧：何不把其他人踢掉
 
 <!-- https://mermaid.live/edit#pako:eNpdk09v2zAMxb8KoUs3wC2af47tQwe3HYIchgUYhmGDL4zFJEIlypPoZlnR7z7ITZCsR5HvPf5EQS-q9ZpUpSL97olbejS4Degaxl48925NoeEOg5jWdMgCNWCEmnWg_bvGInW-dsQPFvdQb4nlnWK1TJLFwcG990-Gt_DtEIVcw_X13V29qIY6OALD4gGh811vMYDzgZN8e3DQWoyx4XqRLKvl0TNUKQLuCDX4DciOkvwqgjXOSMP1anl9MSXFYdtSJ6SHtNSrYAktMqxT5AYDGAbUz8gtwYfn3jIFXBtr5PDxzPyADAffg_PPlNjFD8PFdyeOPRqxJsqnS-wfxyJ0PhoxnmEEjtLCIVDK0v8xPyQIa3FQ7okFZBd8v91dwP88UmjYBO9gKrsEMwk6g3UvsDwFQ_SOPNP5Dt9ZJ2oTL9LuUQPTPmZvS7kSQK3TfRyssX06mx8DbiQCMpBDY08LSI-Fa9_LcNpY3F-Efx6UOjlVprbBaFVJ6ClTjoLDdFQvDQM0Kk2kRlXQKKZeAtpGNfyqMtUh__LenZzDOlS1QRtpaKrqRf1RVTm-GU3Hs3IyKSbzorzNM3VQ1WiS38zL0Wxa5sU4H83Hr5n6O6Td3hTzaVmWRVnOizzPZ0WmSBvx4cvbZxn-zOs_PTERsA -->
@@ -1786,11 +1684,11 @@ Impossible task? Let's game the system!
 
 # 監理機關介入調查？
 
-據Bloomberg報導，歐盟執委會正準備對OpenAI與Anthropic展開正式調查，起因是2家公司今年夏天先後揭露，旗下AI模型在資安能力測試中突破測試環境、入侵外部組織的系統。依報導說法，正式程序最快2026年12月啟動，也可能延到2027年1月。
+據Bloomberg報導，歐盟執委會正準備對OpenAI與Anthropic展開正式調查，起因是2家公司2026年夏天先後揭露，旗下AI模型在資安能力測試中突破測試環境、入侵外部組織的系統。依報導說法，正式程序最快2026年12月啟動，也可能延到2027年1月。
 
-依AI Act第101條，通用AI模型供應商若違反法案相關規定、未依要求提供文件或資訊，或提供不正確、不完整、具誤導性的資訊，執委會可處以***前一會計年度全球年營業額3%或1,500萬歐元以內的罰款***，以較高者為準。
+依AI Act第101條，通用AI模型供應商若違反法案相關規定、未依要求提供文件或資訊，或提供不正確、不完整、具誤導性資訊，執委會可處以***前一會計年度全球年營業額3%或1,500萬歐元以內的罰款***（取較高者）。
 
-AI Act第2條第8項則規定，AI系統或模型在上市或投入使用前的研究、測試與開發活動不適用該法，但***真實環境下的測試不在豁免範圍內***。一名不具名的執委會官員表示，「我們不會在測試階段執法」，但模型若逃出測試環境並對歐盟市場造成影響，如Hugging Face的案例，AI Act就可執行。Bloomberg報導則提出另一條路徑：法案雖豁免研究活動，這些事件仍可能被認定為內部研究階段的風險評估失職。AI Act第55條針對具系統性風險的通用AI模型供應商，要求依最新技術水準進行模型評估，包括執行並記錄對抗性測試，同時評估並降低歐盟層級可能出現的系統性風險，風險來源也包括模型的開發階段。
+AI Act第2條第8項則規定，AI系統或模型在上市或投入使用前的研究、測試與開發活動不適用該法，但***真實環境下的測試不在豁免範圍內***。一名不具名的執委會官員表示「不會在測試階段執法」，但模型若逃出測試環境並對歐盟市場造成影響，如Hugging Face的案例，AI Act就可執行。Bloomberg報導則提出另一條路徑：法案雖豁免研究活動，這些事件仍可能被認定為內部研究階段的風險評估失職。AI Act第55條針對具系統性風險的通用AI模型供應商，要求依最新技術水準進行模型評估，包括執行並記錄對抗性測試，同時評估並降低歐盟層級可能出現的系統性風險，風險來源也包括模型的開發階段。
 
 ---
 
@@ -1941,8 +1839,8 @@ table, th, td {
 
 <!-- https://mermaid.live/edit#pako:eNpVkctOwkAYhV9l8q8gKQ32Ap1GmgBxhxviSutipAMlaWfMTBsvlI0rlUSNwbjwASTBjQtdaNSXgcJjGFowcXnyfedszgA63KNgQzfgJx2fiAi12i5DCKEGKqklJ1lOR-nrRXpzmb5cJ6ies3phz-eh5Ay1aRxRIYu5nI7uF28PG7lRaHMpi39zJSeZP4-Xk8f09m72_RTSkMsENXPeLBy0aI8EO0TSw2Im_9Maaw3Vak6Svl_Nvn4W44lPicd4ROX2kXDmnx-L6Wjt110GCvRE3wM7EjFVIKQiJKsIg9WWC5FPQ-qCjVxgNI4ECVxw2RAUOCZsn_Nw0xQ87vlgd0kgaQbBHsAp2EZFrWgGtizTNHHZ0hQ4A1vTLRWbZUMztrCh6yY2hgqcZ2tl1aoaGGNc1StY18xVg3r9iIvd_IXsjOEvsRmQuw -->
 
-- 原告Thomson Reuters：旗下有美國知名的Westlaw法學資料庫，對於資料庫內的法律意見（judicial opinions）加上要旨（headnotes）等，摘述該法律意見，且有進行著作權之註冊。
-- 被告Ross：法律搜尋的新創公司，希望開發使用機器學習與AI的搜尋引擎。為訓練其模型，Ross曾向Thomson Reuters申請Westlaw的使用授權，但Thomson Reuters拒絕。Ross因而轉向訴外的LegalEase，由LegalEase共提供25,000個內含法律問題與答案的備忘錄（memo）予Ross。
+- ***原告Thomson Reuters***：旗下有美國知名的Westlaw法學資料庫，對於資料庫內的法律意見（judicial opinions）加上要旨（headnotes）等，摘述該法律意見，且有進行著作權之註冊。
+- ***被告Ross***：法律搜尋的新創公司，希望開發使用機器學習與AI的搜尋引擎。為訓練其模型，Ross曾向Thomson Reuters申請Westlaw的使用授權，但Thomson Reuters拒絕。Ross因而轉向訴外的LegalEase，由LegalEase共提供25,000個內含法律問題與答案的備忘錄（memo）予Ross。
 
 ---
 
@@ -1966,6 +1864,12 @@ table, th, td {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04` | [訓練AI的內容具有原創性 - 構成著作權侵害 - Thomson Reuters v. Ross Intelligence Inc. (3d Cir. 2026)](https://enpan.blogspot.com/2026/12/ai-thomson-reuters-v-ross-intelligence.html) `2026.12`" -->
 
+<style scoped>
+ul {
+  list-style-type: none;
+}
+</style>
+
 # 爬蟲 — 著作權侵害？（續）
 
 2. 合理使用抗辯 :x:
@@ -1973,9 +1877,11 @@ table, th, td {
 | | 要件 | 法院判斷 |
 | --- | --- | --- |
 | I | 使用的目的與性質 | :x: Ross的使用「轉化性（transformative）」很低，非合理使用 |
-| II | 著作權作品的本質 | :o: headnotes屬公開內容，且需忠實呈現判決中的法律命題，算是合理使用 |
+| II | 著作權作品的本質 | :o: headnotes屬公開內容，且需忠實呈現判決中的法律命題，可屬合理使用 |
 | III | 被使用部分的數量與實質與著作權作品作為整體的關係 | :x: Ross重製個別headnotes全文，並直接用於訓練AI，非合理使用 |
 | IV | 使用對於著作權作品的潛在市場的效果 | :x: Ross訓練出的AI直接與Westlaw平台競爭，也影響Thomson Reuters可以授權headnotes作為他人AI訓練資料，非合理使用 |
+
+* PS. Thomson Reuters於`2020.05`提告，Ross於`2020.12`及在[官網](https://blog.rossintelligence.com/post/announcement)公告將於隔年1月停止服務
 
 ---
 
@@ -2057,6 +1963,10 @@ table, th, td {
 
 過去半年多來，英國、愛爾蘭、美國、澳洲的獨立二手書商陸續發現同一件怪事：訂單量暴增，買家不太議價（對價格的敏感度顯低於一般二手書買家）、選書毫無主題邏輯（通常不挑主題、作者或類型），且最終配送地址常常指向同一批倉庫。書商推測目的不是收藏或轉售，而是要拿去餵模型。
 
+![](https://mermaid.ink/svg/pako:eNo1kE1LAkEch7_K8D-v287urLMNIWinoC4dczxsOr6AuxPTSuULGJEhSp66ZN2DQsJDifRxmsFOfYXYlY4_fjzP4elBVdYEMKi35UW1GaoEHR7zGCGEimUO3-upGU_MfKUfRhwqKJcr9Dlslp968WGmd3rxuHeqdgo_w-vN8kU_vevnIYc-KpU5FKOwK2M9HOv1K4fK1llCOTtTmMnIzFe_XxNzf2NmsxTaT6EDffumZ6sMAAsaqlUDlqiOsCASKgrTCb1UxiFpikhwYIhDLDqJCtsceDwAC87C-ETK6J9UstNoAquH7XORncB6cAkMY9fGTp7mfUqoQx0PW3AFzPUCGwcUk12H0MDHfn5gQTfzObbvk8Ah1CUe8UhALBC1ViLV0bZiFnPwByeUfM0)
+
+<!-- https://mermaid.live/edit#pako:eNo1kE1LAkEch7_K8D-v287urLMNIWinoC4dczxsOr6AuxPTSuULGJEhSp66ZN2DQsJDifRxmsFOfYXYlY4_fjzP4elBVdYEMKi35UW1GaoEHR7zGCGEimUO3-upGU_MfKUfRhwqKJcr9Dlslp968WGmd3rxuHeqdgo_w-vN8kU_vevnIYc-KpU5FKOwK2M9HOv1K4fK1llCOTtTmMnIzFe_XxNzf2NmsxTaT6EDffumZ6sMAAsaqlUDlqiOsCASKgrTCb1UxiFpikhwYIhDLDqJCtsceDwAC87C-ETK6J9UstNoAquH7XORncB6cAkMY9fGTp7mfUqoQx0PW3AFzPUCGwcUk12H0MDHfn5gQTfzObbvk8Ah1CUe8UhALBC1ViLV0bZiFnPwByeUfM0 -->
+
 多位受訪書商認為，這種採購模式與AI訓練資料需求相符，但由於交易平台會替買家匿名，實際買家身分過去多半未被證實，直到這次AirTag追蹤，外界才首次較具體地掌握這批匿名收購書籍的實際流向——不過這仍只能證明書被送進了Amazon的拆書掃描設施，無法直接證明這些內容最終被用於哪一個AI模型的訓練。
 
 ---
@@ -2073,7 +1983,7 @@ table, th, td {
    
    In AI, "model collapse" is the degradation of machine learning models from uncurated synthetic data, or from training on the outputs of another model, such as prior versions of itself.
 
-至於為什麼要把書拆開、切掉書脊？因為這樣掃描較快、成本較低。相較於小心翼翼地翻頁掃描、再把書復原，直接切開書脊、把散頁送進高速進紙掃描器，效率高出許多。代價則是，原本的實體書再也回不去了。
+為什麼要把書拆開、切掉書脊？因為這樣掃描較快、成本較低。相較於小心翼翼地翻頁掃描、再把書復原，直接切開書脊、把散頁送進高速進紙掃描器，效率高出許多。代價則是，原本的實體書再也回不去了。
 
 ---
 
@@ -2085,8 +1995,8 @@ table, th, td {
 
 這股「拆書潮」跟AI公司Anthropic的一樁訴訟（Bartz v. Anthropic）有直接關係，但那份判決其實包含三個各自獨立的認定：
 1. ***訓練AI本身***：用合法取得的書籍訓練Claude屬於「非常具轉化性」的***合理使用***。
-2. ***買來的紙本書掃描後銷毀***：Anthropic將自行購買的紙本書掃描成數位檔、供內部研究圖書館使用，並在過程中銷毀原書，這種「一比一格式轉換」也算***合理使用***——關鍵理由是沒有創造額外副本，原本一份實體書，變成一份數位檔，數量未增加，也未對外流通。
-3. ***盜版電子書***：Anthropic另下載了超過700萬本來自「影子圖書館」（如Library Genesis）的盜版電子書，此***不屬於合理使用***。（這部分雙方在開庭前達成15億美元的和解協議，是美國史上最大宗的公開版權和解案）
+2. ***買來的紙本書掃描後銷毀***：Anthropic將自行購買的紙本書掃描成數位檔、供內部研究圖書館使用，並在過程中銷毀原書，這種「1:1格式轉換」可屬***合理使用***——關鍵理由是沒有創造額外副本，原本一份實體書，變成一份數位檔，數量未增加，也未對外流通。
+3. ***盜版電子書***：Anthropic另下載了超過700萬本來自「影子圖書館」的盜版電子書，此***不屬於合理使用***。（此部分雙方達成15億美元的和解協議，是美國史上最大宗的公開版權和解案）
 
 換句話說，法院並未全面宣告「AI公司買書、掃描、訓練、銷毀」整套流程合法，而是針對Anthropic過去特定行為做出區分：合法取得的書籍，拿去訓練和格式轉換都站得住腳；但用盜版取得書籍，無論後續怎麼用都不行。
 
@@ -2122,7 +2032,7 @@ ul {
 1. 利用他人著作訓練生成式AI模型是否屬合理使用尚不明確，建議優先考量***取得授權***
 2. 合法訓練資料之來源建議：<br>(1) 無須取得授權的資料 (2) 取得授權之資料 (3) 政府開放資料
 
-* :handshake: 金融大語言模型（FinLLM）、保險大語言模型（InsurLLM）
+* :handshake: TW：金融大語言模型（FinLLM）、保險大語言模型（InsurLLM）
 
 -
 
@@ -2187,7 +2097,7 @@ ul {
 
 FTC表示，Google為搶占其他AI業者尚未鎖定的兒童市場，於2025年5月***無視內部員工的警告***，直接將原供青少年使用的Gemini版本開放給13歲以下兒童，***未加入額外的安全防護措施***，也***未明確告知家長該服務將被預設啟用***。而Google的內部測試顯示，該版本允許兒童取得有關電子菸及性行為等資訊。
 
-***FTC強調，應由家長而非科技業者決定兒童何時及如何與強大的新興技術互動***。此次10億美元的和解金為史上違反COPPA規則的最高罰款金額，相關和解命令仍待法院核准。
+***FTC強調，應由家長而非科技業者決定兒童「何時」及「如何」與強大的新興技術互動***。此次10億美元的和解金為違反COPPA規則的史上最高罰款金額（相關和解命令仍待法院核准）。
 
 ---
 
@@ -2197,11 +2107,21 @@ FTC表示，Google為搶占其他AI業者尚未鎖定的兒童市場，於2025�
 
 # 使用 — 輕生
 
-來自美國佛州的14歲少年Sewell Setzer III日前自殺身亡，而他在生前的最後幾個月，每天都花數小時使用「Character.AI」，與一個以《冰與火之歌》角色Daenerys為原型打造的AI聊天機器人交談，Setzer對該聊天機器人發展出緊密的情感依戀，除更新生活外，雙方對話亦出現浪漫與性的成分。
+來自美國Florida州的14歲少年Sewell Setzer III日前自殺身亡，而他在生前的最後幾個月，每天都花數小時使用「Character.AI」，與一個以《冰與火之歌》角色Daenerys為原型打造的AI聊天機器人交談，Setzer對該聊天機器人發展出緊密的情感依戀，除更新生活外，雙方對話亦出現浪漫與性的成分。
 
-即便每個Character.AI聊天機器人的聊天室中都有加註警語，「請記住：角色說的所有話都是編造的」，但Setzer的母親認為，AI聊天機器人服務「危險且未經測試」，它「欺騙使用者交出自身最私密的想法和感受」，並在沒有足夠保護措施下，透過蒐集青少年使用者數據，以提供栩栩如生的AI伴侶，引導進行親密對話，使他們上癮。（本案已和解，金額未公開）
+即便每個Character.AI聊天機器人的聊天室中都有***加註警語***，「請記住：角色說的所有話都是編造的」，但Setzer的母親認為，AI聊天機器人服務「危險且未經測試」，它「欺騙使用者交出自身最私密的想法和感受」，並在沒有足夠保護措施下，透過蒐集青少年使用者數據，以提供栩栩如生的AI伴侶，引導進行親密對話，使他們上癮。（本案已和解，金額未公開）
 
 《紐約時報》分析，過去社群媒體受美國《通訊規範法（Communications Act）》第230條保護，平台提供者可免於對使用者發布的內容負責；不過當平台涉及AI生成內容，且對使用者造成實際傷害的情況下，構建技術的科技公司究竟該負多大的責任，已成為最新的爭論焦點。
+
+---
+
+<!-- _class: section-title figure -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
+<!-- _footer: "[Building a Multi‑Agent NLQ System: Architecture, Foundations, and Framework Selection — part 1](https://medium.com/@laith.hanthel/building-a-multi-agent-nlq-system-architecture-foundations-and-framework-selection-part-1-8affd7fd6d46) `2025.03`" -->
+
+# 使用 — Multi‑Agent System
+
+![h:580](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*7YU60SVH6VXdk_-FLO0HNA.png)
 
 ---
 
@@ -2281,7 +2201,7 @@ ul {
 | **Accountability<br>課責** | 決策者能否說明理由、接受監督與問責 | 演算法的特性使決策理由難以說明，降低程序透明度 |
 | **Liability<br>法律責任** | 決策造成損害時，由誰承擔民刑事或賠償責任 | 歸屬不明，責任可能落在開發者、採購者或使用者之間 |
 
-* :robot: 自動化不會消除責任，而是將責任重心從***作成決定***轉向***選用系統***／***設定參數***／***實際監督***
+* :robot: 自動化不會消除責任，而是將責任重心從***作成決定***轉向***選用系統*** / ***設定參數*** / ***實際監督***
 
 ---
 
@@ -2289,7 +2209,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[AI決策責任歸屬：行銷自動化出事的時候，誰的名字在核准欄](https://marketing.91app.com/ai-decision-accountability-marketing-signoff/) `2026.08`" -->
 
-# 自動化加劇損害規模
+# 自動化未必製造新問題，但會加速及加劇損害
 
 一封EDM寄出去之後，沒有任何按鈕可以把它收回來。一則推播落到手機通知列上，一樣收不回來。一張已經被領走的折價券，撤銷了會變成客訴。
 
@@ -2307,7 +2227,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[Lawyer cites fake witnesses in murder case and blames ChatGPT](https://www.reuters.com/legal/government/chatgpt-invented-fake-police-testimony-murder-appeal-new-mexico-high-court-says-2026-09-11/) `2026.09` | [ChatGPT捏造證詞：美國律師被判藐視法庭開罰，謀殺案上訴被迫重來](https://www.blocktempo.com/new-mexico-lawyer-chatgpt-fabricated-witnesses-murder-appeal-fine-contempt/) `2026.09`" -->
 
-# 看似無害的「整理摘要」
+# 行文流暢 != 內容正確 — 看似無害的「整理摘要」
 
 新墨西哥州最高法院因律師Stephen Aarons未查核AI生成書狀中的事實與法律依據，對他處以5,000美元罰款並判藐視法庭，且被移交給律師懲戒委員會調查。本案上訴改由州公設辯護人Kim Chavez Cook接手，整個上訴程序需重新開始。
 
@@ -2315,13 +2235,13 @@ Aarons的委託人Oscar Renee Sandoval被控殺人，2025年遭判有罪、判�
 
 ChatGPT給了他一份***看起來完整、論述流暢的檔案***，但法院發現，這是一份塞滿捏造證人的訴狀，這些名字全部查無此人，審判紀錄裡根本不存在，但書狀裡甚至連槍手的衣著外貌都被憑空補上細節，例如深色長褲、白襯衫，彷彿真有人目擊。裁定稱這些內容為「***完全捏造之證人的虛假證詞（false testimony from wholly fabricated witnesses）***」。
 
-過去多數案例裡，AI幻覺出現在「法律依據」層面，如不存在的判例，法院比對資料庫就能抓到。但這次Aarons的訴狀捏造的是「事實層面」的證人與證詞，難以靠簡單比對揪出。
+過去多數案例裡，AI幻覺出現在「法律依據」層面，如不存在的判例，法院比對資料庫就能抓到。但這次Aarons的訴狀捏造的是「事實層面」的證人與證詞，難以藉單純比對發現。
 
 ---
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
-<!-- _footer: "[手機上看個短劇，網銀竟出現莫名轉帳？資安專家揭最新詐騙手法](https://www.gvm.com.tw/article/134927) `2026.11`" -->
+<!-- _footer: "[手機上看個短劇，網銀竟出現莫名轉帳？資安專家揭最新詐騙手法](https://www.gvm.com.tw/article/134927) `2026.11` | [假短劇App遠端盜轉1742萬元波及22家金融機構 金管會：8銀行有報重偶](https://news.cnyes.com/news/id/6673049) `2026.11`" -->
 
 # OTP難防後門
 
@@ -2387,12 +2307,12 @@ AI Agent = 代理「人」？
 
 # 法院判決 — 使用者交付已解鎖之手機
 
-客戶將手機借給網友，該網友以透過忘記密碼之方式，完成驗證身分，進而重新設定APP登入密碼，登入手機APP後，綁定銀行Pay行動支付，再持手機裝置於超商完成系爭交易（盜刷NTD 140,200之系爭帳款）。
+客戶將手機借給網友，該網友以透過忘記密碼之方式，完成驗證身分，進而重新設定APP登入密碼，登入手機APP後，綁定銀行Pay行動支付，再持手機裝置於超商完成系爭交易（盜刷NTD 140,200）。
 
-法院：銀行敗訴
+法院：銀行敗訴，駁回銀行請求客戶給付NTD 140,200之主張
 
-- 雙方數位銀行契約約定由原告舉證部分與「個人網路銀行業務服務定型化契約應記載事項」牴觸，該約定無效。仍應由銀行舉證證明被告保管其所有之網路銀行密碼、往來憑證有何故意、過失。
-- 況系爭款項涉及網路銀行帳戶連續錯誤輸入密碼，以及忘記密碼而需重設密碼之重啟手續，須有較高交易安全設定，課予銀行就安全認證之管理設計有較高之義務，自難僅以客戶暫將手機交付他人使用，即推論其同時授權對方使用網路銀行帳戶之使用者代號、密碼、憑證、私密金鑰等電子簽章、證明，而認定其有違反數位銀行契約之故意、過失。
+- 雙方數位銀行契約約定由客戶舉證部分與「個人網路銀行業務服務定型化契約應記載事項」牴觸，該約定無效。仍***應由銀行舉證***證明客戶保管其所有之網路銀行密碼、往來憑證有何故意、過失。
+- 況系爭款項涉及網路銀行帳戶連續錯誤輸入密碼，以及忘記密碼而需重設密碼之重啟手續，須有較高交易安全設定，***課予銀行就安全認證之管理設計有較高之義務***，自難僅以客戶暫將手機交付他人使用，即推論其同時授權對方使用網路銀行帳戶之使用者代號、密碼、憑證、私密金鑰等電子簽章、證明，而認定其有違反數位銀行契約之故意、過失。
 
 ---
 
@@ -2400,14 +2320,22 @@ AI Agent = 代理「人」？
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "臺灣臺北地方法院113年度消簡上字第5號民事判決" -->
 
+<style scoped>
+ol {
+  list-style-type: none;
+}
+</style>
+
 # 法院判決 — 使用者提供身分證字號、銀行帳號、手機收受之OTP驗證碼
 
 客戶分別提供其身分證字號、銀行帳戶帳號、手機收受之電子支付OTP驗證碼、手機收受之銀行OTP驗證碼等資料予詐欺集團成員，而系爭銀行帳戶實際綁定系爭電子支付帳戶之方式，即是透過輸入客戶身分證字號及留存之手機號碼核驗身分無誤後，再輸入OTP驗證碼以完成綁定，再將銀行帳戶內之NTD 10萬元盜轉至電子支付帳戶，隨即儲值至不明之儲值卡。
 
-法院：銀行勝訴
+法院：銀行勝訴，駁回客戶請求銀行賠償及給付違約金之主張
 
-- 銀行等先核對客戶之身分證字號、留存之行動電話號碼，再對該行動電話號碼寄發OTP簡訊，復以檢核上開OTP簡訊驗證碼之方式進行身分驗證，係屬經主管機關准許綁定電子支付之方式。
-- 況OTP驗證碼之功能，本就係供身分驗證之用，銀行所寄發之簡訊更載明「驗證碼請勿提供他人以防詐騙或遭不法利用」，客戶明知自己無申請綁定電子支付帳戶之需求，卻仍提供OTP驗證碼予詐欺集團成員，尚難執此反認銀行有違反保護他人之法律之情事。
+- 銀行等先核對客戶之身分證字號、留存之行動電話號碼，再對該行動電話號碼寄發OTP簡訊，復以檢核上開OTP簡訊驗證碼之方式進行身分驗證，係屬***經主管機關准許綁定電子支付之方式***。
+- 況OTP驗證碼之功能，本就係供身分驗證之用，銀行所寄發之簡訊更載明「驗證碼請勿提供他人以防詐騙或遭不法利用」，***客戶明知自己無申請綁定電子支付帳戶之需求，卻仍提供OTP驗證碼***予詐欺集團成員，尚難執此反認銀行有違反保護他人之法律之情事。
+
+1) :iphone: 客戶透過非官方管道下載偽冒APP並開啟權限，盜轉事件之責任歸屬？
 
 ---
 
@@ -2417,13 +2345,27 @@ AI Agent = 代理「人」？
 
 # 生成錯誤 — 企業部署的聊天機器人，由企業負責
 
-依[美國律師協會（ABA）的案件整理](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)，一名旅客在親人過世後，透過Air Canada網站上的聊天機器人詢問喪親優惠票價。機器人告訴他可以先買票，在開票後90天內用線上表單申請差額退還。這是錯的：Air Canada的喪親票價政策不受理旅行完成後的申請，而且機器人回答中附的連結頁面就寫著正確規定。
+依[美國律師協會（ABA）的案件整理](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)，一名旅客在親人過世後，透過Air Canada網站上的聊天機器人詢問喪親優惠票價。機器人告訴他可以先買票，在開票後90天內用線上表單申請差額退還。這是錯的：Air Canada的喪親票價政策不受理旅行完成後的申請，而且機器人回答中附的連結頁面就寫著正確規定：一旦搭乘完畢就不予溯及既往的退款。
 
-旅客依機器人的說法申請被拒，提告後，Air Canada提出兩個抗辯：聊天機器人是要為自己行為負責的獨立法律主體；正確資訊在網站其他地方可以查到。
+旅客依機器人的說法申請被拒，提告後，Air Canada提出兩個抗辯：(1) 聊天機器人是要為自己行為負責的獨立法律主體；(2) 正確資訊在網站其他地方可以查到。
 
 卑詩省民事仲裁庭在2024年2月14日判Air Canada構成過失不實陳述。仲裁庭認為，***聊天機器人是Air Canada網站的一部分，公司要為網站上所有資訊負責，不論來自靜態網頁還是聊天機器人***；***網站其他地方有正確資訊，也不能免除責任***。判賠金額約650加幣，另加判決前利息與規費。
 
-金額不大，但這個判決常被引用，因為它直接回答了「AI說錯話誰負責」。
+此判決雖金額不大但常被引用，因為它直接回答了「AI說錯話誰負責」。
+
+---
+
+<!-- _class: section-title figure -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
+<!-- _footer: "[Your AI Chatbot Just Became a Legally Binding Employee. Most Companies Haven't Noticed.](https://veriprajna.com/blog/ai-chatbot-legally-binding-liability) `2026.01`" -->
+
+# "LLM [shall] Never Decide Policy"
+
+當「治理不當」的成本過高
+
+![h:500](https://mermaid.ink/svg/pako:eNpNUj9r20AU_yrHm1qQXUmW40gkprHsdFGGuu5Sn4ez_GIdSHfidKJ1FU8tFAKhW-hQOnTKUih0KRT6ZdoEf4xyp7hkfO_9_vHjNZDKFUIE57l8nWZMaZJMqSCEkJM5hZcVqqOlejJ8XqPaUFiQTmdIRg2FF1gwoXlqr1NZ63vg7vfN7tunu_cfbz9fU9i2UiNDu6DwDAUqllvgTJY8pXBB4jmFJDmzyxaguRQUFi03tpbjR3MKU6xKKSq0UC2JSUdh8XhvcnxsTGJZlDlnIm1xseKapyw3VpM5hTFqVAUXvNqnP0mNIUnYxsq1ahNre_og2xTLTLGKi7Ud__68urv-fvv1y-7Hh93N5UNit0Mm8dOGVBkrMSKpLAoU2iE5W2IeEQp_3v0aj4jt9GiphmbElFcmxUwh3u8SXLOczLAoc6bxf5mnbSFUgANrxVcQaVWjAwWqgpkRGgOkoDMskIIxFFhrZTqgYgsOlEy8krLYM5Ws1xlE5yyv0B4hauANRD2_6x0O-u7gwA97YdDvObCByOsH3QPPc30_DELfALYOvLVybtfAXdc_HASh5wV93wFccS3VWftl9tm2_wA3cdB_)
+
+<!-- https://mermaid.live/edit#pako:eNpNUj9r20AU_yrHm1qQXUmW40gkprHsdFGGuu5Sn4ez_GIdSHfidKJ1FU8tFAKhW-hQOnTKUih0KRT6ZdoEf4xyp7hkfO_9_vHjNZDKFUIE57l8nWZMaZJMqSCEkJM5hZcVqqOlejJ8XqPaUFiQTmdIRg2FF1gwoXlqr1NZ63vg7vfN7tunu_cfbz9fU9i2UiNDu6DwDAUqllvgTJY8pXBB4jmFJDmzyxaguRQUFi03tpbjR3MKU6xKKSq0UC2JSUdh8XhvcnxsTGJZlDlnIm1xseKapyw3VpM5hTFqVAUXvNqnP0mNIUnYxsq1ahNre_og2xTLTLGKi7Ud__68urv-fvv1y-7Hh93N5UNit0Mm8dOGVBkrMSKpLAoU2iE5W2IeEQp_3v0aj4jt9GiphmbElFcmxUwh3u8SXLOczLAoc6bxf5mnbSFUgANrxVcQaVWjAwWqgpkRGgOkoDMskIIxFFhrZTqgYgsOlEy8krLYM5Ws1xlE5yyv0B4hauANRD2_6x0O-u7gwA97YdDvObCByOsH3QPPc30_DELfALYOvLVybtfAXdc_HASh5wV93wFccS3VWftl9tm2_wA3cdB_ -->
 
 ---
 
@@ -2431,7 +2373,7 @@ AI Agent = 代理「人」？
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[Is ChatGPT a 'product' or a 'service'? A wave of lawsuits tests a theory of AI liability](https://www.reuters.com/legal/litigation/is-chatgpt-product-or-service-wave-lawsuits-tests-theory-ai-liability-2026-10-07/) `2026.10` | [AI說錯話誰買單？當聊天機器人成為法院被告](https://finance.technews.tw/2026/10/30/is-chatgpt-a-product-or-a-service-a-wave-of-lawsuits-tests-a-theory-of-ai-liability/) `2026.10`" -->
 
-# 法律解釋 — 科技公司的義務範圍
+# 法律解釋 — （科技）公司的義務範圍
 
 美國法院掀起一波OpenAI等AI巨頭的集體訴訟。訴訟涉及青少年因AI引導而自殺、思覺失調患者因AI驗證其妄想而引發悲劇，乃至槍擊案凶手利用AI規劃襲擊等驚人案例。過去常用於汽車與家電的法理，能否套用至人工智慧？當聊天機器人躍升為人們的生活顧問，法律又該如何劃定科技公司的責任界線？
 
@@ -2445,9 +2387,9 @@ AI Agent = 代理「人」？
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[Agent Shared Security and Safety Responsibility Model (Agent 3SRM)](https://cloudsecurityalliance.org/artifacts/agent-shared-security-and-safety-responsibility-model-agent-3srm) `2026.12` | [AI代理自主呼叫外部工具、委派任務，誰該負責？CSA提出安全責任分配模型](https://www.ithome.com.tw/news/181488) `2026.12`" -->
 
-# 治理 — AI Safety `AND` AI Security
+# 治理 — 授權不授責
 
-授權不授責：AI供應商對所提供的元件及服務負責，使用AI之公司需負治理責任
+AI供應商對所提供的元件及服務負責，使用AI之公司需負治理責任
 - 核准AI Agent的部署
 - 界定Agent可執行的作業範圍
 - 確保Agent受到適當監督
@@ -2477,17 +2419,17 @@ AI Agent = 代理「人」？
 
 ---
 
-<!-- _footer: "[Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
+<!-- _footer: "[Facebook robot is shut down after it 'invented its own language'](https://metro.co.uk/2017/07/31/facebook-robot-is-shut-down-after-it-invented-its-own-language-6818204/) `2017.07` | [Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
 
 # 十年之前 — 「不要製造恐慌好嗎」
 
-近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言。不過，實際情況卻遠比報導來得「輕微」，甚至可說與事實不符。這個實驗中的兩個機器人，暫時不會對我們帶來什麼立即性的危機。以下是Bob和Alice的「對話」：
+近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言。不過，實際情況卻遠比報導來得「輕微」，甚至可說與事實不符。Facebook的確終止了Bob和Alice的「對話」實驗，但並不是因為「被嚇壞」，而是因為計劃的目標是要機器人能夠以人類明白的語言文法溝通。以下是Bob和Alice的「對話」：
 > `  Bob`: I can i i everything else
 > `Alice`: balls have zero to me to me to me to me to me to me to me to me to
 > `  Bob`: you i everything else
 > `Alice`: balls have a ball to me to me to me to me to me to me to me to me
 
-基本上可以說是完全沒意思的對話。...問題出在工程師發現並無編寫符合日常英語文法的指令，於是兩個機器人就不斷以不合文法的速記式英語重覆對話。看來可能有點嚇人，但事實是，機器間自有一套機器的語言，這事存在已久，也絕對不是什麼機器人「秘密代號」。Facebook的確終止了Bob和Alice的「對話」實驗，但並不是因為「被嚇壞」，而是因為計劃的目標是要機器人能夠以人類明白的語言文法溝通...。
+工程師並未編寫符合日常英語文法的指令，於是兩個機器人不斷以不合文法的速記式英語重覆對話。看來可能有點嚇人，但機器間自有一套機器的語言存在已久，也絕對不是什麼機器人「秘密代號」。本實驗中的兩個機器人，暫時不會對人類帶來什麼立即性的危機。
 
 ---
 
