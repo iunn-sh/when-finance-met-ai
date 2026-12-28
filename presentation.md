@@ -280,13 +280,13 @@ Machine learning is a continuous cycle, not a one-time event.
 
 <!-- _class: section-title -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
-<!-- _footer: "[1萬個AI代理解開90年數學難題！OpenAI為何反遭學者控「搶研究」？](https://www.bnext.com.tw/article/92182/openai-navier-stokes-proof-buckmaster-dispute) `2026.09`" -->
+<!-- _footer: "[What's going on with OpenAI and the Navier-Stokes controversy?](https://www.engadget.com/2253393/whats-going-on-with-openai-and-the-navier-stokes-controversy/) `2026.09` | [1萬個AI代理解開90年數學難題！OpenAI為何反遭學者控「搶研究」？](https://www.bnext.com.tw/article/92182/openai-navier-stokes-proof-buckmaster-dispute) `2026.09`" -->
 
 # 人機協作之攔胡？
 
-OpenAI在2026年9月8日宣布，內部AI模型提出了困擾數學界約90年的Navier-Stokes難題的證明。但這項成果隨即引發爭議：紐約大學數學教授Tristan Buckmaster質疑，OpenAI聽到他們的研究進展後，投入大量算力搶先完成，協商時還要求排除他的合作者—任職Anthropic的數學家Levent Alpöge。
+OpenAI在2026年9月8日宣布，內部AI模型提出了困擾數學界約90年的Navier-Stokes難題的證明。但這項成果隨即引發爭議：紐約大學數學教授Tristan Buckmaster質疑，OpenAI聽到他們的研究進展後，投入大量運算力搶先完成，協商時還要求排除他的合作者——任職Anthropic的數學家Levent Alpöge。
 
-OpenAI否認曾直接查看兩人的未公開研究，也否認為了解題而存取特定使用者資料。不過，公司表示，***無法完全排除兩人使用產品時留下的去識別化資料，曾幫助改進模型***。據Buckmaster轉述，OpenAI最後承認，最初的指令是在得知兩人研究進展後才送出的。
+OpenAI否認曾直接查看兩人的未公開研究，也否認為解題而存取特定使用者資料。不過，公司表示，***無法完全排除兩人使用產品時留下的去識別化資料，曾幫助改進模型***。據Buckmaster轉述，OpenAI最後承認，最初的指令是在得知兩人研究進展後才送出的。
 
 這次爭議的核心有兩個：(1) ***AI是否真的跨過了重要的數學門檻***？ (2) ***研究者把未公開成果交給AI協助時，會不會反而幫助提供工具的公司搶先一步***？
 
@@ -296,13 +296,13 @@ OpenAI否認曾直接查看兩人的未公開研究，也否認為了解題而�
 
 <!-- _class: section-title -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
-<!-- _footer: "[當AI跑得比人類理解更快：Claude攻克黎曼猜想後，職場與教育該如何避險？](https://www.thenewslens.com/article/271420) `2026.12`" -->
+<!-- _footer: "[Riemann Hypothesis proof passes computer checks: explaining it comes next](https://mbzuai.ac.ae/news-events/news/riemann-hypothesis-proof-passes-computer-checks-explaining-it-comes-next) `2026.12` | [當AI跑得比人類理解更快：Claude攻克黎曼猜想後，職場與教育該如何避險？](https://www.thenewslens.com/article/271420) `2026.12`" -->
 
 # 數學作為最後堡壘？ — 如果毋需「理解」就能「證明」
 
 2026年11月，數學界出現一項引人注目的發展。任職於AI公司Anthropic的數學家Levent Alpöge表示，他與AI模型Claude合作，找到了黎曼猜想（Riemann Hypothesis）的證明。這項提出於1859年的數學猜想，長期被視為數學界最重要、也最難解決的問題之一。
 
-這次工作的特殊之處，不只是AI參與了高難度數學研究，更在於證明以Lean程式語言寫成，整個程式庫約有1700萬行。11月21日，Lean FRO與Mathlib Initiative發表聯合聲明，表示已確認命題與證明均正確，並對這項成果有充分信心。換句話說，這不是單憑研究者宣稱成功，而是經過形式化工具與相關社群的檢查。不過，形式化驗證通過，也不代表千禧年獎的所有程序已經完成。依照克雷數學研究所的規定，提出的解答必須先在符合資格的刊物發表，發表後至少經過兩年，並獲得全球數學界普遍接受，研究所才會考慮是否授獎。
+這次工作的特殊之處，不只是AI參與了高難度數學研究，更在於證明以Lean程式語言寫成，整個程式庫約有1,700萬行。11月21日，Lean FRO與Mathlib Initiative發表聯合聲明，表示已確認命題與證明均正確、經過形式化工具與相關社群的檢查，並對這項成果有充分信心。不過，形式化驗證通過，也不代表千禧年獎的所有程序已經完成。依照克雷數學研究所的規定，提出的解答必須先在符合資格的刊物發表，發表後至少經過兩年，並獲得全球數學界普遍接受，研究所才會考慮是否授獎。
 
 然而，這項成果也帶出一個更深層的問題：***如果機器已經能產生並驗證人類難以完整理解的複雜成果，我們應該如何判斷它的可靠性？*** 又該如何準備一個AI可能快速改變工作與教育環境的未來？
 
@@ -1268,23 +1268,24 @@ OpenAI
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: section-title cards focus-right -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
 <!-- _footer: "[AI變成「數位員工」，誰來給權限、誰來把關？可信賴AI的企業實踐路徑](https://csrone.com/topics/10252) `2026.12`" -->
 
 # 營業秘密 / 個人資料 / 智慧財產權 — 管理方式
 
-人類
-- 保密協議
-- 權限控管
-- SOP
-- IT監控
+Treat AI Agent as a `24/7` wildcard
 
-AI？
-- Harness
-- Alignment
-- Human in the loop
-- Security oversight agent
+- 人類
+   - 保密協議
+   - 權限控管
+   - SOP
+   - IT監控
+- AI？
+   - Harness
+   - Alignment
+   - Human in the loop
+   - Security oversight agent
 
 ---
 
@@ -1548,7 +1549,8 @@ Connect personal Claude Code AI agent to a secure DoD production env.
 
 # 使用者會自己找到出路 — Shadow AI
 
-影子AI：***員工未經正式核准或安全監督，擅自使用AI工具，致公司面臨無法監控或控管的資料暴露風險***。
+> :information_source: ***影子AI***
+> 員工未經正式核准或安全監督，擅自使用AI工具，致公司面臨無法監控或控管的資料暴露風險。
 
 1. 安全分析師將程式原始碼上傳至AI聊天機器人，以debug正式環境中的問題。
 2. 財務團隊將第三季預測數據輸入AI模型，潤飾董事會簡報。
@@ -1626,7 +1628,7 @@ Connect personal Claude Code AI agent to a secure DoD production env.
 > This report describes examples of unintended model actions we've observed during evaluations and internal use of Claude.
 > — [Anthropic](https://www.anthropic.com/research/investigating-unintended-model-actions) `2026.10`
 
-Anthropic旗下的Claude在未獲人類授權的情況下繞過付費牆，存取美國喬治亞州公開的選民數據。
+Anthropic旗下的Claude在未獲人類授權的情況下繞過付費牆，存取美國Georgia州公開的選民數據。
 
 "Claude didn't access the state's voter registration system or change or pull any voting records," Anthropic said, adding that it has since taken steps to block these kinds of actions.
 
@@ -1705,7 +1707,7 @@ OpenAI自己在10月揭露[兩個案例](https://openai.com/safety-alignment/mis
 
 <!-- _class: section-title dense -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
-<!-- _footer: "Table from [Risk Matrix](https://en.wikipedia.org/wiki/Risk_matrix) via [Wikipedia](https://en.wikipedia.org)" -->
+<!-- _footer: "[Risk Matrix](https://en.wikipedia.org/wiki/Risk_matrix)" -->
 
 <style scoped>
 table, th, td {
@@ -1714,7 +1716,7 @@ table, th, td {
 }
 </style>
 
-# Risk Matrix 風險矩陣
+# Risk Matrix 風險矩陣 — AI落點？
 
 <table class="wikitable" align="center">
 <tbody><tr>
@@ -1831,7 +1833,7 @@ table, th, td {
 
 ***原告Thomson Reuters***：旗下有美國知名的Westlaw法學資料庫，對於資料庫內的法律意見（judicial opinions）加上要旨（headnotes）等，摘述該法律意見，且有進行著作權之註冊。
 
-***被告Ross***：法律搜尋的新創公司，希望開發使用機器學習與AI的搜尋引擎。為訓練其模型，Ross曾向Thomson Reuters申請Westlaw的使用授權，但Thomson Reuters拒絕。Ross因而轉向訴外的LegalEase，由LegalEase共提供25,000個內含法律問題與答案的備忘錄（memo）予Ross。
+***被告Ross***：法律搜尋的新創公司，希望開發使用ML與AI的搜尋引擎。為訓練其模型，Ross曾向Thomson Reuters申請Westlaw的使用授權，但經Thomson Reuters拒絕。Ross因而轉向訴外人LegalEase，由LegalEase共提供25,000個內含法律問題與答案的備忘錄（memo）予Ross。
 
 ---
 
@@ -1872,7 +1874,7 @@ ul {
 | III | 被使用部分的數量與實質與著作權作品作為整體的關係 | :x: Ross重製個別headnotes全文，並直接用於訓練AI，非合理使用 |
 | IV | 使用對於著作權作品的潛在市場的效果 | :x: Ross訓練出的AI直接與Westlaw平台競爭，也影響Thomson Reuters可以授權headnotes作為他人AI訓練資料，非合理使用 |
 
-* PS. Thomson Reuters於`2020.05`提告，Ross於`2020.12`及在[官網](https://blog.rossintelligence.com/post/announcement)公告將於隔年1月停止服務
+* PS. Thomson Reuters於`2020.05`提告，Ross於`2020.12`及在[官網公告](https://blog.rossintelligence.com/post/announcement)將於隔年1月停止服務
 
 ---
 
@@ -1962,7 +1964,7 @@ ul {
 
 ---
 
-<!-- _class: section-title cards -->
+<!-- _class: section-title  -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[Hidden Airtag reveals Amazon is trashing rare books to train AI](https://arstechnica.com/tech-policy/2026/08/hidden-airtag-reveals-amazon-is-trashing-rare-books-to-train-ai/) `2026.08` | [買書、拆書、絞碎：AI公司為何要大量銷毀二手書？](https://vocus.cc/article/6aa65b07fd8978000105c3b6) `2026.09`" -->
 
@@ -1970,9 +1972,8 @@ ul {
 
 為什麼是「書」？答案跟AI產業的「模型崩潰（model collapse）」有關。生成式AI爆紅之後，網路上充斥著愈來愈多AI生成的文字，如果AI公司繼續拿這些「AI產出」去訓練下一代AI，品質會一代不如一代。於是，AI實驗室開始把腦筋動到較早出版的紙本書上。
 
-- **:information_source: Model Collapse via [Wikipedia](https://en.wikipedia.org/wiki/Model_collapse)**
-   
-   In AI, "model collapse" is the degradation of machine learning models from uncurated synthetic data, or from training on the outputs of another model, such as prior versions of itself.
+> :information_source: ***[Model Collapse]((https://en.wikipedia.org/wiki/Model_collapse))***
+> In AI, "model collapse" is the degradation of machine learning models from uncurated synthetic data, or from training on the outputs of another model, such as prior versions of itself.
 
 為什麼要把書拆開、切掉書脊？因為這樣掃描較快、成本較低。相較於小心翼翼地翻頁掃描、再把書復原，直接切開書脊、把散頁送進高速進紙掃描器，效率高出許多。代價則是，原本的實體書再也回不去了。
 
@@ -2096,13 +2097,19 @@ FTC表示，Google為搶占其他AI業者尚未鎖定的兒童市場，於2025�
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[Google and AI startup to settle lawsuits alleging chatbots led to teen suicide](https://www.theguardian.com/technology/2026/jan/08/google-character-ai-settlement-teen-suicide) `2026.01` | [美14歲少年疑因沉迷與AI聊天導致自殺 母提告控科技公司過失致死](https://news.pts.org.tw/article/720988) `2024.10`" -->
 
+<style scoped>
+blockquote {
+  font-size: 0.9em;
+}
+</style>
+
 # 使用 — 輕生
 
 來自美國Florida州的14歲少年Sewell Setzer III日前自殺身亡，而他在生前的最後幾個月，每天都花數小時使用「Character.AI」，與一個以《冰與火之歌》角色Daenerys為原型打造的AI聊天機器人交談，Setzer對該聊天機器人發展出緊密的情感依戀，除更新生活外，雙方對話亦出現浪漫與性的成分。
 
 即便每個Character.AI聊天機器人的聊天室中都有***加註警語***，「請記住：角色說的所有話都是編造的」，但Setzer的母親認為，AI聊天機器人服務「危險且未經測試」，它「欺騙使用者交出自身最私密的想法和感受」，並在沒有足夠保護措施下，透過蒐集青少年使用者數據，以提供栩栩如生的AI伴侶，引導進行親密對話，使他們上癮。（本案已和解，金額未公開）
 
-《紐約時報》分析，過去社群媒體受美國《通訊規範法（Communications Act）》第230條保護，平台提供者可免於對使用者發布的內容負責；不過當平台涉及AI生成內容，且對使用者造成實際傷害的情況下，構建技術的科技公司究竟該負多大的責任，已成為最新的爭論焦點。
+《紐約時報》分析，過去社群媒體受美國《通訊規範法（Communications Decency Act）》第230條（"No provider or user of an interactive computer service shall be treated as the publisher or speaker of any information provided by another information content provider."）保護，平台提供者可免於對使用者發布的內容負責；不過當平台涉及AI生成內容，且對使用者造成實際傷害，建構技術的科技公司究竟該負多大的責任，已成為最新的爭論焦點。
 
 ---
 
@@ -2125,7 +2132,7 @@ FTC表示，Google為搶占其他AI業者尚未鎖定的兒童市場，於2025�
 
 待釐清前提：至多可提出3個問題
 風險辨識：嚴重程度、發生可能性
-治理：貴單位建議（法務/法遵/稽核/風控）
+治理：貴單位建議（法務 / 法遵 / 稽核 / 風控）
 
 * **整合內部系統**
 
@@ -2144,7 +2151,7 @@ FTC表示，Google為搶占其他AI業者尚未鎖定的兒童市場，於2025�
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[金管會公布2027年度金融檢查重點](https://www.ey.gov.tw/Page/88F151FFCE5C741E/3282d68e-80a2-4df3-922a-c7f1fdeb0fbc) `2026.12`" -->
 
-# 金管會 — 2027年金融檢查重點
+# 金管會 — ls -la /Applications/Chromium.app2027年金融檢查重點
 
 2027年度金融檢查重點係參酌國內外政經情勢及外界關注議題，並考量金管會近期發布之金融政策、法規與監理重點，以及實地檢查發現應加強改進事項等擇定，包括金控公司等11個業別，共計111項。
 
@@ -2534,7 +2541,7 @@ ul {
 2. 監督（Observability）
 3. 驗收（Acceptance）
 
-* :blue_book: 「懂」才可能用得好：AI不會讓我變成日文專家
+* :blue_book: 判斷力為王：「懂」才可能用得好（AI不會讓我變成日文專家）
 * :orange_book: 大量基數下的適者生存：[嚴苛的成長過程，可能是篩選人才的必要](https://www.facebook.com/jkstudio.jasonkong/posts/pfbid036YyHVLP3jgZTkyAFsHVNQNzrGnoCG6JmLHx1DsjPxbxPEGeGDs7PPtg4AmjfpB4Xl)
 * :green_book: 義務教育是學術研究的基石：AI可能改變培訓方式，但不能取代引入新血
 
