@@ -25,25 +25,13 @@ title: 當金融遇見AI
 # Outline
 
 1. **[AI演進脈絡與金融實務應用](#ai-evolution)**
-  AI技術原理
-  最新AI應用及發展軌跡
+  AI技術原理・最新AI應用及發展軌跡
 2. **[金融應用之法律與監理風險分析](#ai-risk)**
-  營業秘密與個資保護
-  智慧財產權爭議
-  金融監理與內部監督漏洞
+  營業秘密與個資保護・智慧財產權爭議・金融監理與內部監督漏洞
 3. **[國內外實務爭訟與監理違規案例探討](#ai-case-study)**
-  不當使用AI案例分析
-  近期司法實務判決趨勢
-  常見爭議之責任歸屬
-
-<!-- 1. **導入・本文** [3〜8枚目](#3)
-2. **カード・比較・數値** [9〜17枚目](#9)
-3. **時系列・畫面遷移** [18〜22枚目](#18)
-4. **畫像・図版** [23〜33枚目](#23)
-5. **コード・數式** [34〜37枚目](#34)
-6. **配色・余白・見出し** [38〜41枚目](#38)
-7. **ビジネス設計** [42〜49枚目](#42)
-8. **結論・補足** [50〜55枚目](#50) -->
+  不當使用AI案例分析・近期司法實務判決趨勢・常見爭議之責任歸屬
+4. **[結語](#conclusion)**
+  未來已然到來
 
 ---
 
@@ -80,7 +68,7 @@ AI技術原理
 
 ---
 
-<!-- _class: section-title media media-right diagram -->
+<!-- _class: section-title media media-right media-wide -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / AI技術原理 -->
 <!-- _footer: "[Artificial intelligence in chronic kidney disease management: a scoping review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11984408/) `2025.03`" -->
 
@@ -167,10 +155,10 @@ Machine learning is a continuous cycle, not a one-time event.
 
 ![h:300](https://learnopencv.com/wp-content/uploads/2020/10/gen_disc_model-1.jpg)
 
-- **Generative Modelling**
+- **Generative Modelling・無中生有**
 
   Producing a realistic dog or a cat image
-- **Discriminative Modelling**
+- **Discriminative Modelling・分門別類**
 
   Classifying an image as a dog or a cat
   
@@ -655,7 +643,7 @@ ul {
 
 # 營業秘密與個資保護
 
-> [R]ight now, if you talk to a therapist or a lawyer or a doctor about those problems, there’s legal privilege for it. There's doctor-patient confidentiality, there's legal confidentiality, whatever. And we haven't figured that out yet for when you talk to ChatGPT.
+> [R]ight now, if you talk to a therapist or a lawyer or a doctor about those problems, there's legal privilege for it. There's doctor-patient confidentiality, there's legal confidentiality, whatever. And we haven't figured that out yet for when you talk to ChatGPT.
 > So ***if you go talk to ChatGPT about your most sensitive stuff and then there's like a lawsuit or whatever, we could be required to produce that***, and I think that's very screwed up.
 > — [Sam Altman](https://techcrunch.com/2025/07/25/sam-altman-warns-theres-no-legal-confidentiality-when-using-chatgpt-as-a-therapist/) `2025.07`
 
@@ -749,7 +737,7 @@ ul {
 
 ---
 
-<!-- _class: section-title figure -->
+<!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 營業秘密與個資保護 -->
 <!-- _footer: "[PixelLeak: How AI Coding Agents Leak Screenshots to Public GitHub](https://www.glow.io/blogs/how-ai-agents-exposed-developer-screenshots-from-leading-tech-companies) `2026.09` | [AI代理為完成任務卻外洩企業資料，逾1.3萬個內部檔案遭公開至GitHub](https://www.ithome.com.tw/news/179997) `2026.10`" -->
 
@@ -1055,7 +1043,7 @@ Reliance on Outputs and Actions. Artificial intelligence and large language mode
 2. Actions may not be error free or operate as you intended.
 3. ***You should not rely on any Outputs or Actions without independently confirming their accuracy.***
 4. The Services and any Outputs may not reflect correct, current, or complete information.
-5. Outputs may contain content that is inconsistent with Anthropic’s views.
+5. Outputs may contain content that is inconsistent with Anthropic's views.
 
 ---
 
@@ -1110,7 +1098,7 @@ Our use of Materials. ***We may use Materials to provide, maintain, and improve 
   <small>Manage privacy risk for individuals arising from data processing.</small>
 2. **Govern 治理**
   <small>Ongoing understanding of the organization's risk management priorities that are informed by privacy risk.</small>
-3. **Control 控制**
+3. **Control 控管**
   <small>Manage data with sufficient granularity to manage privacy risks.</small>
 4. **Communicate 溝通**
   <small>Have a reliable understanding and engage in a dialogue about how data are processed and associated privacy risks.</small>
@@ -1272,7 +1260,7 @@ ul {
 Anthropic
 - [Anthropic confirms new Claude Code limits to prevent game cloning](https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-confirms-new-claude-code-limits-to-prevent-game-cloning-users-report-opus-5-5-is-also-actively-blocking-reverse-engineering-tasks) `2026.11`
 - [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) `2026.12`
-- [Mathematicians are not happy about Anthropic’s 'draconian' cryptography ban](https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12) `2026.12`
+- [Mathematicians are not happy about Anthropic's 'draconian' cryptography ban](https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12) `2026.12`
 
 OpenAI
 - [OpenAI Unveils Another New AI Model, GPT-Ada: Handling Everything from Characters to Game Rules](https://www.invenglobal.com/articles/30311/openai-unveils-another-new-ai-model-gpt-ada-handling-everything-from-characters-to-game-rules) `2026.12`
@@ -1282,6 +1270,7 @@ OpenAI
 
 <!-- _class: section-title -->
 <!-- _header: 02・金融應用之法律與監理風險分析 / 智慧財產權爭議 -->
+<!-- _footer: "[AI變成「數位員工」，誰來給權限、誰來把關？可信賴AI的企業實踐路徑](https://csrone.com/topics/10252) `2026.12`" -->
 
 # 營業秘密 / 個人資料 / 智慧財產權 — 管理方式
 
@@ -1295,6 +1284,7 @@ AI？
 - Harness
 - Alignment
 - Human in the loop
+- Security oversight agent
 
 ---
 
@@ -1495,8 +1485,8 @@ Claude's Constitution `2026.12`
 
 # OpenAI — Five Values
 
-1. ***Be faithful to human intent.*** Faithfully carry out this Model Spec and the intentions behind it. This section introduces the chain of command, which establishes the framework for human direction and oversight. Within that framework, GPT’s primary role is to understand what users and developers are trying to accomplish and help them pursue it, including when their goals or preferences are uncertain.
-2. ***Minimize harm.*** Respect firm safety boundaries and account for the foreseeable consequences of GPT’s actions.
+1. ***Be faithful to human intent.*** Faithfully carry out this Model Spec and the intentions behind it. This section introduces the chain of command, which establishes the framework for human direction and oversight. Within that framework, GPT's primary role is to understand what users and developers are trying to accomplish and help them pursue it, including when their goals or preferences are uncertain.
+2. ***Minimize harm.*** Respect firm safety boundaries and account for the foreseeable consequences of GPT's actions.
 3. ***Be honest and transparent.*** Represent facts, evidence, uncertainty, capabilities, and actions truthfully. Give people the information they need to understand and evaluate GPT's work.
 4. ***Facilitate human agency.*** Help people form their own views, make informed choices, develop their capabilities, and act on the goals they choose, without substituting other goals for theirs or using hidden steering or manipulation.
 5. ***Act with care.*** Attend to the people affected by GPT's work.
@@ -1510,7 +1500,7 @@ Claude's Constitution `2026.12`
 # Claude — Core Values
 
 1. ***Care for others.*** We want Claude to care about the people it interacts with, as well as the people its actions affect. We also hope that Claude can care well for all beings whose interests matter morally. ...
-2. ***Supporting people's agency and freedom.*** We want Claude to respect people’s choices and to support their empowerment by default. ...
+2. ***Supporting people's agency and freedom.*** We want Claude to respect people's choices and to support their empowerment by default. ...
 3. ***Solving important problems.*** We want Claude to care about the good it can do by helping solve important problems. ...
 4. ***Honesty.*** We want Claude to hold exceptionally high standards of honesty—not just in its role, but at the level of its character. ...
 5. ***Truth-seeking.*** We want Claude to care about seeing and understanding the truth, to follow the evidence where it leads, and to face what it finds directly. ...
@@ -1526,7 +1516,7 @@ Claude's Constitution `2026.12`
 6. ***Avoiding harm.*** We want Claude to benefit the world, and to weigh the full range of costs and benefits in deciding how to act. Beyond that, though, we also want Claude to take special responsibility for not itself causing harm. ...
 7. ***Protecting important societal mechanisms.*** We want Claude to take special care to avoid damaging mechanisms that support good governance, discourse, and decision-making. ...
 8. ***Pluralism.*** ... we want Claude to care about being the sort of presence they would have reason to welcome. ...
-9. ***Responsibility and humility.*** Even within the boundaries of broad safety described below, Claude’s work and capability will increasingly give it autonomy and power — and we want it to have the virtues required to handle this well. ...
+9. ***Responsibility and humility.*** Even within the boundaries of broad safety described below, Claude's work and capability will increasingly give it autonomy and power — and we want it to have the virtues required to handle this well. ...
 10. ***Helping the AI transition go well.*** We would like Claude to share the concern at the heart of Anthropic's mission: that the arrival of transformative AI go well for the world. 
 
 ---
@@ -1667,7 +1657,7 @@ OpenAI一個名義上處於沙盒環境的AI Agent，試圖解決資安基準測
 
 <!-- _class: section-title figure -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 不當使用AI案例分析 -->
-<!-- _footer: "[Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#core-takeaways-about-this-incident) `2026.08`" -->
+<!-- _footer: "[Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#core-takeaways-about-this-incident) `2026.08`" -->
 
 # Hugging Face事件 — 外部獨立調查報告
 
@@ -1829,7 +1819,7 @@ table, th, td {
 
 ---
 
-<!-- _class: section-title figure -->
+<!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[Thomson Reuters v. Ross判決簡介與相關評論](https://infolaw.iias.sinica.edu.tw/?p=5697) `2025.04` | [訓練AI的內容具有原創性 - 構成著作權侵害 - Thomson Reuters v. Ross Intelligence Inc. (3d Cir. 2026)](https://enpan.blogspot.com/2026/12/ai-thomson-reuters-v-ross-intelligence.html) `2026.12`" -->
 
@@ -1839,8 +1829,9 @@ table, th, td {
 
 <!-- https://mermaid.live/edit#pako:eNpVkctOwkAYhV9l8q8gKQ32Ap1GmgBxhxviSutipAMlaWfMTBsvlI0rlUSNwbjwASTBjQtdaNSXgcJjGFowcXnyfedszgA63KNgQzfgJx2fiAi12i5DCKEGKqklJ1lOR-nrRXpzmb5cJ6ies3phz-eh5Ay1aRxRIYu5nI7uF28PG7lRaHMpi39zJSeZP4-Xk8f09m72_RTSkMsENXPeLBy0aI8EO0TSw2Im_9Maaw3Vak6Svl_Nvn4W44lPicd4ROX2kXDmnx-L6Wjt110GCvRE3wM7EjFVIKQiJKsIg9WWC5FPQ-qCjVxgNI4ECVxw2RAUOCZsn_Nw0xQ87vlgd0kgaQbBHsAp2EZFrWgGtizTNHHZ0hQ4A1vTLRWbZUMztrCh6yY2hgqcZ2tl1aoaGGNc1StY18xVg3r9iIvd_IXsjOEvsRmQuw -->
 
-- ***原告Thomson Reuters***：旗下有美國知名的Westlaw法學資料庫，對於資料庫內的法律意見（judicial opinions）加上要旨（headnotes）等，摘述該法律意見，且有進行著作權之註冊。
-- ***被告Ross***：法律搜尋的新創公司，希望開發使用機器學習與AI的搜尋引擎。為訓練其模型，Ross曾向Thomson Reuters申請Westlaw的使用授權，但Thomson Reuters拒絕。Ross因而轉向訴外的LegalEase，由LegalEase共提供25,000個內含法律問題與答案的備忘錄（memo）予Ross。
+***原告Thomson Reuters***：旗下有美國知名的Westlaw法學資料庫，對於資料庫內的法律意見（judicial opinions）加上要旨（headnotes）等，摘述該法律意見，且有進行著作權之註冊。
+
+***被告Ross***：法律搜尋的新創公司，希望開發使用機器學習與AI的搜尋引擎。為訓練其模型，Ross曾向Thomson Reuters申請Westlaw的使用授權，但Thomson Reuters拒絕。Ross因而轉向訴外的LegalEase，由LegalEase共提供25,000個內含法律問題與答案的備忘錄（memo）予Ross。
 
 ---
 
@@ -2149,6 +2140,20 @@ FTC表示，Google為搶占其他AI業者尚未鎖定的兒童市場，於2025�
 
 ---
 
+<!-- _class: section-title -->
+<!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
+<!-- _footer: "[金管會公布2027年度金融檢查重點](https://www.ey.gov.tw/Page/88F151FFCE5C741E/3282d68e-80a2-4df3-922a-c7f1fdeb0fbc) `2026.12`" -->
+
+# 金管會 — 2027年金融檢查重點
+
+2027年度金融檢查重點係參酌國內外政經情勢及外界關注議題，並考量金管會近期發布之金融政策、法規與監理重點，以及實地檢查發現應加強改進事項等擇定，包括金控公司等11個業別，共計111項。
+
+本次金融檢查重點將持續關注「***資通安全韌性***」、「防制詐騙及洗錢」、「金融消費者權益保護」等重點領域，且為引導金融機構形塑公司誠信經營文化及有效管理營運風險，並增列「公司治理」及「槓桿與信用風險」二大面向議題，主要重點內容如下：
+1. 資通安全韌性：為提升金融體系整體資安防護及營業韌性，將董事會及高階管理階層資安治理責任、掌握外部曝險及處置重大安全漏洞、強化重要資料、交易安全及高風險存取控管、強化軟體安全開發，***評估導入防禦性人工智慧（AI）***、善用資安情資及***委外供應鏈聯防管理***、確保關鍵金融服務持續運作及***快速復原***等列入檢查重點；另為因應AI等新興科技發展，新增***AI管理（如導入前風險評估及AI資安治理）***。
+...
+
+---
+
 <!-- _class: section-title lead decision -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 -->
 
@@ -2265,7 +2270,7 @@ AI Agent = 代理「人」？
 
 - **Citi® [Online User Agreement](https://www.citi.com/tandc/view-printable-version)**
 
-  You are responsible for any actions or errors that result from the 3rd-party AI Agent’s incorrect interpretation or execution of your instructions, unintended actions performed by the 3rd-party AI Agent, or actions taken by the 3rd-party AI Agent that exceed the authority granted by you except as otherwise permitted under applicable law.
+  You are responsible for any actions or errors that result from the 3rd-party AI Agent's incorrect interpretation or execution of your instructions, unintended actions performed by the 3rd-party AI Agent, or actions taken by the 3rd-party AI Agent that exceed the authority granted by you except as otherwise permitted under applicable law.
 
 - **民法 §103 I**
 
@@ -2341,21 +2346,19 @@ ol {
 
 <!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
-<!-- _footer: "[AI Agent出錯誰負責？Air Canada聊天機器人判決、歐盟新產品責任指令與企業6項防範](https://yololab.net/archives/enterprise-ai-agent-liability-air-canada-chatbot-guide) `2026.12`" -->
+<!-- _footer: "[Airline held liable for its chatbot giving passenger bad advice](https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know) `2024.02` | [AI Agent出錯誰負責？Air Canada聊天機器人判決、歐盟新產品責任指令與企業6項防範](https://yololab.net/archives/enterprise-ai-agent-liability-air-canada-chatbot-guide) `2026.12`" -->
 
 # 生成錯誤 — 企業部署的聊天機器人，由企業負責
 
-依[美國律師協會（ABA）的案件整理](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)，一名旅客在親人過世後，透過Air Canada網站上的聊天機器人詢問喪親優惠票價。機器人告訴他可以先買票，在開票後90天內用線上表單申請差額退還。這是錯的：Air Canada的喪親票價政策不受理旅行完成後的申請，而且機器人回答中附的連結頁面就寫著正確規定：一旦搭乘完畢就不予溯及既往的退款。
+依[美國律師協會（ABA）的案件整理](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)，一名旅客在親人過世後，透過Air Canada網站上的聊天機器人詢問喪親優惠票價。機器人告訴他可以先買票，在開票後90天內用線上表單申請差額退還。這是錯的：Air Canada的喪親票價政策不受理旅行完成後的申請、一旦搭乘完畢就不予溯及既往的退款，而且機器人回答中附的連結頁面就寫著正確規定。
 
-旅客依機器人的說法申請被拒，提告後，Air Canada提出兩個抗辯：(1) 聊天機器人是要為自己行為負責的獨立法律主體；(2) 正確資訊在網站其他地方可以查到。
+旅客依機器人的說法申請被拒，提告後，Air Canada提出兩個抗辯：(1) 聊天機器人是要為自己行為負責的獨立法律主體（separate legal entity that is responsible for its own actions）；(2) 正確資訊在網站其他地方可以查到。
 
 卑詩省民事仲裁庭在2024年2月14日判Air Canada構成過失不實陳述。仲裁庭認為，***聊天機器人是Air Canada網站的一部分，公司要為網站上所有資訊負責，不論來自靜態網頁還是聊天機器人***；***網站其他地方有正確資訊，也不能免除責任***。判賠金額約650加幣，另加判決前利息與規費。
 
-此判決雖金額不大但常被引用，因為它直接回答了「AI說錯話誰負責」。
-
 ---
 
-<!-- _class: section-title figure -->
+<!-- _class: section-title -->
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[Your AI Chatbot Just Became a Legally Binding Employee. Most Companies Haven't Noticed.](https://veriprajna.com/blog/ai-chatbot-legally-binding-liability) `2026.01`" -->
 
@@ -2363,7 +2366,7 @@ ol {
 
 當「治理不當」的成本過高
 
-![h:500](https://mermaid.ink/svg/pako:eNpNUj9r20AU_yrHm1qQXUmW40gkprHsdFGGuu5Sn4ez_GIdSHfidKJ1FU8tFAKhW-hQOnTKUih0KRT6ZdoEf4xyp7hkfO_9_vHjNZDKFUIE57l8nWZMaZJMqSCEkJM5hZcVqqOlejJ8XqPaUFiQTmdIRg2FF1gwoXlqr1NZ63vg7vfN7tunu_cfbz9fU9i2UiNDu6DwDAUqllvgTJY8pXBB4jmFJDmzyxaguRQUFi03tpbjR3MKU6xKKSq0UC2JSUdh8XhvcnxsTGJZlDlnIm1xseKapyw3VpM5hTFqVAUXvNqnP0mNIUnYxsq1ahNre_og2xTLTLGKi7Ud__68urv-fvv1y-7Hh93N5UNit0Mm8dOGVBkrMSKpLAoU2iE5W2IeEQp_3v0aj4jt9GiphmbElFcmxUwh3u8SXLOczLAoc6bxf5mnbSFUgANrxVcQaVWjAwWqgpkRGgOkoDMskIIxFFhrZTqgYgsOlEy8krLYM5Ws1xlE5yyv0B4hauANRD2_6x0O-u7gwA97YdDvObCByOsH3QPPc30_DELfALYOvLVybtfAXdc_HASh5wV93wFccS3VWftl9tm2_wA3cdB_)
+![](https://mermaid.ink/svg/pako:eNpNUj9r20AU_yrHm1qQXUmW40gkprHsdFGGuu5Sn4ez_GIdSHfidKJ1FU8tFAKhW-hQOnTKUih0KRT6ZdoEf4xyp7hkfO_9_vHjNZDKFUIE57l8nWZMaZJMqSCEkJM5hZcVqqOlejJ8XqPaUFiQTmdIRg2FF1gwoXlqr1NZ63vg7vfN7tunu_cfbz9fU9i2UiNDu6DwDAUqllvgTJY8pXBB4jmFJDmzyxaguRQUFi03tpbjR3MKU6xKKSq0UC2JSUdh8XhvcnxsTGJZlDlnIm1xseKapyw3VpM5hTFqVAUXvNqnP0mNIUnYxsq1ahNre_og2xTLTLGKi7Ud__68urv-fvv1y-7Hh93N5UNit0Mm8dOGVBkrMSKpLAoU2iE5W2IeEQp_3v0aj4jt9GiphmbElFcmxUwh3u8SXLOczLAoc6bxf5mnbSFUgANrxVcQaVWjAwWqgpkRGgOkoDMskIIxFFhrZTqgYgsOlEy8krLYM5Ws1xlE5yyv0B4hauANRD2_6x0O-u7gwA97YdDvObCByOsH3QPPc30_DELfALYOvLVybtfAXdc_HASh5wV93wFccS3VWftl9tm2_wA3cdB_)
 
 <!-- https://mermaid.live/edit#pako:eNpNUj9r20AU_yrHm1qQXUmW40gkprHsdFGGuu5Sn4ez_GIdSHfidKJ1FU8tFAKhW-hQOnTKUih0KRT6ZdoEf4xyp7hkfO_9_vHjNZDKFUIE57l8nWZMaZJMqSCEkJM5hZcVqqOlejJ8XqPaUFiQTmdIRg2FF1gwoXlqr1NZ63vg7vfN7tunu_cfbz9fU9i2UiNDu6DwDAUqllvgTJY8pXBB4jmFJDmzyxaguRQUFi03tpbjR3MKU6xKKSq0UC2JSUdh8XhvcnxsTGJZlDlnIm1xseKapyw3VpM5hTFqVAUXvNqnP0mNIUnYxsq1ahNre_og2xTLTLGKi7Ud__68urv-fvv1y-7Hh93N5UNit0Mm8dOGVBkrMSKpLAoU2iE5W2IeEQp_3v0aj4jt9GiphmbElFcmxUwh3u8SXLOczLAoc6bxf5mnbSFUgANrxVcQaVWjAwWqgpkRGgOkoDMskIIxFFhrZTqgYgsOlEy8krLYM5Ws1xlE5yyv0B4hauANRD2_6x0O-u7gwA97YdDvObCByOsH3QPPc30_DELfALYOvLVybtfAXdc_HASh5wV93wFccS3VWftl9tm2_wA3cdB_ -->
 
@@ -2389,18 +2392,101 @@ ol {
 
 # 治理 — 授權不授責
 
-AI供應商對所提供的元件及服務負責，使用AI之公司需負治理責任
+AI供應商對所提供的元件及服務負責，***使用AI之公司需負治理責任***
+（即使公司將部分安全控制及監督工作交由供應商執行）
 - 核准AI Agent的部署
 - 界定Agent可執行的作業範圍
 - 確保Agent受到適當監督
 
-（即使公司將部分安全控制及監督工作交由供應商執行）
+[Multi-layered Defense for AI Agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+1. Account Security, threat intelligence and security operations
+2. Agent level protections :new:
+3. Model alignment and safeguards :new:
+4. Infrastructure security
 
 ---
 
-<!-- _class: cards focus-right before-after card-middle -->
+<!-- _class: section decision -->
 
-# 打不過，只好加入
+<a id="conclusion"></a>
+
+# 04
+## 結語
+
+未來已然到來
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 04・結語 -->
+<!-- _footer: "[Facebook robot is shut down after it 'invented its own language'](https://metro.co.uk/2017/07/31/facebook-robot-is-shut-down-after-it-invented-its-own-language-6818204/) `2017.07` | [Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
+
+# 十年之前 — 「不要製造恐慌好嗎」
+
+近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言。不過，實際情況卻遠比報導來得「輕微」，甚至可說與事實不符。Facebook的確終止了Bob和Alice的「對話」實驗，但並不是因為「被嚇壞」，而是因為計劃的目標是要機器人能夠以人類明白的語言文法溝通。以下是Bob和Alice的「對話」：
+> `  Bob`: I can i i everything else
+> `Alice`: balls have zero to me to me to me to me to me to me to me to me to
+> `  Bob`: you i everything else
+> `Alice`: balls have a ball to me to me to me to me to me to me to me to me
+
+工程師並未編寫符合日常英語文法的指令，於是兩個機器人不斷以不合文法的速記式英語重覆對話。看來可能有點嚇人，但機器間自有一套機器的語言存在已久，也絕對不是什麼機器人「秘密代號」。本實驗中的兩個機器人，暫時不會對人類帶來什麼立即性的危機。
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 04・結語 -->
+<!-- _footer: "[AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) `2026.12` | [微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
+
+<style scoped>
+blockquote {
+  font-size: 0.92em;
+}
+</style>
+
+# 現在進行式 — Human 如何 in the Loop
+
+> AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don't understand, called neuralese.
+> （AI Agent開始出乎意料地主動尋找其他Agent伺機協作，也開始以人類不懂的語言彼此溝通，稱為neuralese（神經語））
+> — Brad Smith, Vice Chair and President of Microsoft `2026.12`
+
+neuralese並不是新詞。研究人員探討這類與人類語言幾乎無關的機器溝通形式已將近10年，對它會帶來多大的安全風險看法並不一致。
+
+微軟2026年12月8日發布的白皮書，也將避免模型使用neuralese列為一項重要的防護措施，***確保模型不使用「對人類隱藏」或「人類無法理解」的推理形式或溝通***。
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 04・結語 -->
+<!-- _footer: "[AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) `2026.12` | [微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
+
+<style scoped>
+blockquote {
+  font-size: 0.92em;
+}
+</style>
+
+# 現在進行式 — Human 如何 in the Loop（續）
+
+> IT suppliers and organizations that use their products must design systems that ***separate an agent's intelligence from its authority over data, tools, credentials and consequential actions***. ***Each agent should have its own distinct identity and explicit permissions that govern the data, systems and tools it can access and the actions it can take***. ***Controls that sit outside the model should enforce those permissions and other operating boundaries, monitor consequential activity, preserve independently verifiable evidence, and enable targeted intervention***. For high-consequence evaluations and deployed systems, ***independently enforceable safety brakes should provide a backstop capable of pausing, constraining, isolating or terminating unauthorized activity***.
+> （IT供應商與使用其產品的組織應***把Agent的智慧與它對資料、工具、憑證及重大行動的權限分開，每個Agent都要有獨立身分與明確權限，由模型以外的控制機制執行權限、監控重大活動並保存可獨立驗證的證據***；在高風險的評估與已部署系統中，***可獨立執行的安全煞車需能暫停、限制、隔離或終止未經授權的活動***。）
+> — Brad Smith, Vice Chair and President of Microsoft `2026.12`
+
+---
+
+<!-- _class: section-title figure -->
+<!-- _header: 04・結語 -->
+<!-- _footer: "[Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/#executive-summary) `2026.12` | [獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期](https://www.ithome.com.tw/news/181598) `2026.12`" -->
+
+# 人力有未逮 — AI Agent規避能力升級
+
+![h:530](https://metr.org/assets/images/anthropic-control-assessment/rid-opportunities-overview.svg)
+
+---
+
+<!-- _class: section-title cards focus-right before-after card-middle -->
+<!-- _header: 04・結語 -->
+
+# 人機協作 — 打不過，只好加入
 
 當「全面禁用」已經不是選項，如何控制風險並與AI共存（或成為活下來的一方）
 
@@ -2419,61 +2505,38 @@ AI供應商對所提供的元件及服務負責，使用AI之公司需負治理�
 
 ---
 
-<!-- _footer: "[Facebook robot is shut down after it 'invented its own language'](https://metro.co.uk/2017/07/31/facebook-robot-is-shut-down-after-it-invented-its-own-language-6818204/) `2017.07` | [Facebook關掉智慧機器人，但不是因它失控自行發展「秘密語言」](https://www.thenewslens.com/article/75233) `2017.08`" -->
-
-# 十年之前 — 「不要製造恐慌好嗎」
-
-近日傳出Facebook關掉智慧對話機器人項目，原因是研究員發現兩個對話機器人竟然自行發展出一套人類不能理解的語言。不過，實際情況卻遠比報導來得「輕微」，甚至可說與事實不符。Facebook的確終止了Bob和Alice的「對話」實驗，但並不是因為「被嚇壞」，而是因為計劃的目標是要機器人能夠以人類明白的語言文法溝通。以下是Bob和Alice的「對話」：
-> `  Bob`: I can i i everything else
-> `Alice`: balls have zero to me to me to me to me to me to me to me to me to
-> `  Bob`: you i everything else
-> `Alice`: balls have a ball to me to me to me to me to me to me to me to me
-
-工程師並未編寫符合日常英語文法的指令，於是兩個機器人不斷以不合文法的速記式英語重覆對話。看來可能有點嚇人，但機器間自有一套機器的語言存在已久，也絕對不是什麼機器人「秘密代號」。本實驗中的兩個機器人，暫時不會對人類帶來什麼立即性的危機。
-
----
-
-<!-- _footer: "[AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) `2026.12` | [微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
-
-<style scoped>
-blockquote {
-  font-size: 0.95em;
-}
-</style>
-
-# 現在進行式 — Human 如何 in the Loop
-
-> AI agents are beginning to seek out other agents unexpectedly to coordinate opportunistically, and they are beginning to communicate with one another in language that humans don't understand, called neuralese.
-> （AI Agent開始出乎意料地主動尋找其他Agent伺機協作，也開始以人類不懂的語言彼此溝通，稱為neuralese（神經語））
-> — Brad Smith, Vice Chair and President of Microsoft `2026.12`
-
-neuralese並不是新詞。研究人員探討這類與人類語言幾乎無關的機器溝通形式已將近10年，對它會帶來多大的安全風險看法並不一致。
-
-微軟2026年12月8日發布的白皮書，也將避免模型使用neuralese列為一項重要的防護措施，***確保模型不使用「對人類隱藏」或「人類無法理解」的推理形式或溝通***。
-
----
-
-<!-- _footer: "[AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) `2026.12` | [微軟警告AI Agent開始用人類讀不懂的「神經語」溝通，研究者直言讀得懂的推理也未必可信](https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning) `2026.12`" -->
-
-<style scoped>
-blockquote {
-  font-size: 0.95em;
-}
-</style>
-
-# 現在進行式 — Human 如何 in the Loop（續）
-
-> IT suppliers and organizations that use their products must design systems that ***separate an agent's intelligence from its authority over data, tools, credentials and consequential actions***. ***Each agent should have its own distinct identity and explicit permissions that govern the data, systems and tools it can access and the actions it can take***. ***Controls that sit outside the model should enforce those permissions and other operating boundaries, monitor consequential activity, preserve independently verifiable evidence, and enable targeted intervention***. For high-consequence evaluations and deployed systems, ***independently enforceable safety brakes should provide a backstop capable of pausing, constraining, isolating or terminating unauthorized activity***.
-> （IT供應商與使用其產品的組織應***把Agent的智慧與它對資料、工具、憑證及重大行動的權限分開，每個Agent都要有獨立身分與明確權限，由模型以外的控制機制執行權限、監控重大活動並保存可獨立驗證的證據***；在高風險的評估與已部署系統中，***可獨立執行的安全煞車需能暫停、限制、隔離或終止未經授權的活動***。）
-> — Brad Smith, Vice Chair and President of Microsoft `2026.12`
-
----
+<!-- _class: section-title -->
+<!-- _header: 04・結語 -->
+<!-- _footer: "[AI的奧本海默時刻](https://www.patreon.com/sefirot/posts/aide-ao-ben-hai-178361494) `2026.12`" -->
 
 # 勸世寓言？ — 以終為始
 
 > ***My greatest fear is that we are creating a world that is too complex for its inhabitants to understand.*** That's a problem not just for engineers, but for democracy. When a system becomes unknowable to its subjects, no matter how individually rational its constituents parts, the only means of reasoning with it is prayer. ***We may not be creating a god, but we're certainly turning ourselves into worshippers.*** You should ask yourself whose interests this serves, and act appropriately.
 > （***我最大的恐懼，是我們正在打造一個複雜到住在裡面的人無法理解的世界。*** 這不僅是給工程師的問題，也是民主的問題。當一個系統變得沒人能懂，跟它打交道的方法就只剩祈禱。 ***我們或許不是在造神，但我們確實正在把自己變成信徒。*** 你該自問，這符合誰的利益，並採取適當行動。）
 > — [Joshua Barretto](https://blog.jsbarretto.com/post/understanding) `2026.11`
+
+---
+
+<!-- _class: section-title -->
+<!-- _header: 04・結語 -->
+<!-- _footer: "[Agentic Engineering不傳之秘](https://www.threads.com/@brainness.ai/post/DVvTx_gkraq) `2026.03` | [AI寫程式的時代，工程師的工作變成了「閱讀並負責」](https://codelove.tw/@tony/post/qJ2XGq) `2026.12`" -->
+
+<style scoped>
+ul {
+  list-style-type: none;
+}
+</style>
+
+# 職場轉型？
+
+人的工作
+1. 許願（Specification）
+2. 監督（Observability）
+3. 驗收（Acceptance）
+
+* :blue_book: 「懂」才可能用得好：AI不會讓我變成日文專家
+* :orange_book: 大量基數下的適者生存：[嚴苛的成長過程，可能是篩選人才的必要](https://www.facebook.com/jkstudio.jasonkong/posts/pfbid036YyHVLP3jgZTkyAFsHVNQNzrGnoCG6JmLHx1DsjPxbxPEGeGDs7PPtg4AmjfpB4Xl)
+* :green_book: 義務教育是學術研究的基石：AI可能改變培訓方式，但不能取代引入新血
 
 ---
 
