@@ -173,7 +173,7 @@ Machine learning is a continuous cycle, not a one-time event.
 ***Cloud***：譯為「雲端」，由供應商提供服務、支援營運與更新，使用者可遠端存取服務與資源。
 ***On-Premises***：有人譯為「地端」，是指在公司內部、由公司人員管理伺服器的一種方式。
 
-|  | Cloud 雲端 | On-Premises 地端 |
+|  | Cloud | On-Premises |
 | --- | :--- | :--- |
 | **作業位置、託管方** | 雲端、服務供應商 | 企業內部、企業內部人員 |
 | **控制範圍** | 資料儲存在第三方伺服器 | 資料由企業掌控 |
@@ -236,7 +236,7 @@ Machine learning is a continuous cycle, not a one-time event.
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: section-title figure -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
 <!-- _footer: "[2026 Year in Review](https://radar.cloudflare.com/year-in-review/2026) `2026.12`" -->
 
@@ -266,15 +266,13 @@ Machine learning is a continuous cycle, not a one-time event.
 
 # 圍棋 :arrow_right: 生物化學
 
-1994年開始，有個名為CASP的蛋白質結構預測競賽，人稱「蛋白質領域的奧運」，每兩年舉辦一次，主辦方會公布胺基酸序列，讓全球頂尖團隊設法用演算法去預測蛋白質結構。
+1994年開始，有個名為CASP的蛋白質結構預測競賽，人稱「蛋白質領域的奧運」，每兩年舉辦一次，主辦方會公布胺基酸序列，讓全球頂尖團隊設法用演算法去預測蛋白質結構。長久以來，CASP的預測準確率始終在 ***40%*** 左右徘徊。
 
-長久以來，CASP的預測準確率始終在 ***40%*** 左右徘徊，進展緩慢。
+2018年，DeepMind團隊帶著AI模型AlphaFold首次參加CASP13競賽，將預測準確率提升到近 ***60%*** 。不過，距離90%的實證等級準確度仍有不小的差距。後來，數學物理博士Jumper加入團隊，他與Hassabis利用Google Transformer的架構重新改造出AlphaFold2。2020年，AlphaFold2再次參加CASP14競賽。結果AlphaFold2的預測準確率達到了驚人的 ***90%*** 左右，已可和費時費力的X光繞射結果相媲美。
 
-2018年，DeepMind團隊帶著AI模型AlphaFold首次參加CASP13競賽。結果一鳴驚人，準確率提升到將近 ***60%*** 。不過，距離90%的實證等級準確度仍有不小的差距，團隊一度陷入瓶頸。後來，數學物理博士Jumper加入團隊，他與Hassabis利用Google Transformer的架構重新改造出AlphaFold2。
+2022年，CASP15比賽規則變得更複雜，新增蛋白質複合體等類別，該屆DeepMind雖未參賽，但很多參賽者都使用了AlphaFold2的基礎。
 
-2020年，AlphaFold2再次參加CASP14競賽。結果讓整個生物化學界為之震撼：AlphaFold2的預測準確率達到了驚人的 ***90%*** 左右，已經可以和費時費力的X光繞射結果相媲美。
-
-2022年，CASP15比賽規則變得更複雜，新增蛋白質複合體等類別，該屆DeepMind沒有參賽，但很多參賽者都使用了AlphaFold2的基礎。
+2024年，諾貝爾化學獎頒給了David Baker、Demis Hassabis與John M. Jumper，以表彰他們在「蛋白質序列設計」與「蛋白質結構預測」的突破。Baker從無到有，創造出全新的蛋白質；Hassabis與Jumper則是運用AI，破解了蛋白質的折疊祕密。
 
 ---
 
@@ -296,25 +294,25 @@ OpenAI否認曾直接查看兩人的未公開研究，也否認為解題而存�
 
 <!-- _class: section-title -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
-<!-- _footer: "[Riemann Hypothesis proof passes computer checks: explaining it comes next](https://mbzuai.ac.ae/news-events/news/riemann-hypothesis-proof-passes-computer-checks-explaining-it-comes-next) `2026.12` | [當AI跑得比人類理解更快：Claude攻克黎曼猜想後，職場與教育該如何避險？](https://www.thenewslens.com/article/271420) `2026.12`" -->
+<!-- _footer: "[Riemann Hypothesis proof passes computer checks: explaining it comes next](https://mbzuai.ac.ae/news-events/news/riemann-hypothesis-proof-passes-computer-checks-explaining-it-comes-next) `2026.12` | [當AI跑得比人類理解更快](https://www.thenewslens.com/article/271420) `2026.12`" -->
 
 # 數學作為最後堡壘？ — 如果毋需「理解」就能「證明」
 
-2026年11月，數學界出現一項引人注目的發展。任職於AI公司Anthropic的數學家Levent Alpöge表示，他與AI模型Claude合作，找到了黎曼猜想（Riemann Hypothesis）的證明。這項提出於1859年的數學猜想，長期被視為數學界最重要、也最難解決的問題之一。
+2026年11月，任職於AI公司Anthropic的數學家Levent Alpöge表示，他與AI模型Claude合作，找到了黎曼猜想（Riemann Hypothesis）的證明。此項提出於1859年的數學猜想，涉及質數分布的數學規律，長期被視為數學界最重要、也最難解決的問題之一，美國克雷數學研究所（Clay Mathematics Institute）將它列入七大千禧年大獎難題，懸賞100萬美元徵求證明。
 
-這次工作的特殊之處，不只是AI參與了高難度數學研究，更在於證明以Lean程式語言寫成，整個程式庫約有1,700萬行。11月21日，Lean FRO與Mathlib Initiative發表聯合聲明，表示已確認命題與證明均正確、經過形式化工具與相關社群的檢查，並對這項成果有充分信心。不過，形式化驗證通過，也不代表千禧年獎的所有程序已經完成。依照克雷數學研究所的規定，提出的解答必須先在符合資格的刊物發表，發表後至少經過兩年，並獲得全球數學界普遍接受，研究所才會考慮是否授獎。
+此項發展的特殊之處不只是AI參與了高難度數學研究，更在於該證明以Lean程式語言寫成，整個程式庫約1,700萬行。11月21日，Lean FRO與Mathlib Initiative發表聯合聲明，表示已確認命題與證明均正確、經過形式化工具與相關社群的檢查，且對這項成果有充分信心。不過，依克雷數學研究所的規定，提出的解答需先在符合資格的刊物發表，發表後至少經過兩年，並獲得全球數學界普遍接受，研究所才會考慮是否授獎。
 
-然而，這項成果也帶出一個更深層的問題：***如果機器已經能產生並驗證人類難以完整理解的複雜成果，我們應該如何判斷它的可靠性？*** 又該如何準備一個AI可能快速改變工作與教育環境的未來？
+而更深層的問題是：***如果機器已經能產生並驗證人類難以完整理解的複雜成果，我們應該如何判斷它的可靠性？*** 又該如何準備一個AI可能快速改變工作與教育環境的未來？
 
 ---
 
 <!-- _class: section-title -->
 <!-- _header: 01・AI演進脈絡與金融實務應用 / 最新AI應用及發展軌跡 -->
-<!-- _footer: "[銀行的錢不保了？Claude對密碼學揮出一記「銀河級」空拳](https://www.scitw.cc/posts/20261201-20139) `2026.12`" -->
+<!-- _footer: "[Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but it is Far from Practical](https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html) `2026.12` | [銀行的錢不保了？Claude對密碼學揮出一記「銀河級」空拳](https://www.scitw.cc/posts/20261201-20139) `2026.12`" -->
 
 # 數學不僅止於學術研究 — 密碼學為現代加密系統的重要基礎
 
-Anthropic近日公開了一項由AI協助發現的數學研究。研究團隊利用內部Claude模型，找到一種能以準多項式時間（quasi-polynomial time）處理特定格點問題的量子演算法。這項成果在理論上大幅改善了部分問題的求解效率，也觸及目前後量子密碼學所採用的數學結構。不過，理論上的突破不等於實際上的破解。團隊估算，這套演算法所需的計算資源仍遠超現有技術能力。它沒有破解任何正在使用的加密系統，卻讓密碼學家開始重新檢視：那些為提高效率而採特殊數學結構的加密方法，長期而言是否真的夠安全？
+Anthropic近日公開了一項由AI協助發現的數學研究。研究團隊利用內部Claude模型，找到一種能以準多項式時間（quasi-polynomial time）處理特定格點問題的量子演算法。此項成果在理論上大幅改善部分問題的求解效率，也觸及目前後量子密碼學所採用的數學結構。不過，理論上的突破不等於實際上的破解。團隊估算，這套演算法所需的計算資源仍遠超現有技術能力。它沒有破解任何正在使用的加密系統，卻讓密碼學家開始重新檢視：那些為提高效率而採特殊數學結構的加密方法，長期而言是否真的夠安全？
 
 ***現今許多公鑰加密系統的安全性，是建立在某些數學問題難以求解的假設上***。例如，RSA加密依賴大整數分解的困難性，橢圓曲線密碼則依賴橢圓曲線離散對數問題。這些問題對傳統電腦而言極為困難，但如果有一台計算功能強大的量子電腦，就可能利用修爾演算法（Shor's algorithm）大幅降低求解難度，進而威脅現有的加密系統。
 
@@ -596,8 +594,9 @@ ul {
 - [Cyber attacks in UK finance hit record as AI fuels 'relentless' hacks](https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769?syn-25a6b1a6=1) `2026.12`
 - ['Everyone is a target now': AI-enabled hacks leave cybersecurity firms 'maxed out'](https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out) `2026.12`
 - [Banks 'race against time' to keep your money safe from AI-powered cyberattacks](https://edition.cnn.com/2026/12/21/economy/banks-ai-encryption-protections) `2026.12`
-- [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html) `2026.12`
+- [Microsoft CEO warns AI could impose a 'permanent tax' on biz defending against cyberattacks](https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html) `2026.12`
 - [AI駭客不放假！澳洲、瑞士、日本跨年直接關掉線上服務](https://www.blocktempo.com/australia-switzerland-japan-shut-online-services-ai-hackers-christmas/) `2026.12`
+- [Banks face cyberattacks, Saraswat Bank latest hit](https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572) `2026.12`
 
 ---
 
@@ -662,7 +661,7 @@ ul {
 > 二、因其秘密性而具有實際或潛在之經濟價值者。
 > 三、所有人已採取***合理之保密措施***者。
 
-營業秘密價值乃在其秘密性，營業秘密一旦被揭露，其經濟價值即將銳減甚至消失，此即所謂「一旦喪失就永遠喪失（once lost, is lost forever）」，故營業秘密所有人如有保密意圖，且已採取合理之保密措施，以維護其秘密性，而將營業秘密「合理揭露」提供予特定之他人，不論係基於事業活動之信賴關係，或僱傭、銷售等契約中之保密條款，仍不失其秘密性，顯見營業秘密之秘密性，係屬相對而非絕對。
+營業秘密價值在其「秘密性」：營業秘密一旦被揭露，其經濟價值即銳減甚至消失，即所謂「一旦喪失便永遠喪失（once lost, is lost forever）」。故營業秘密所有人如有保密意圖，且已採取合理之保密措施，以維護其秘密性，而將營業秘密「合理揭露」提供予特定之他人，不論係基於事業活動之信賴關係，或僱傭、銷售等契約中之保密條款，仍不失其秘密性，顯見營業秘密之秘密性，係屬相對而非絕對。
 
 ---
 
@@ -726,7 +725,7 @@ ul {
 
 就在紐約法官做此裁決的同天，密西根州聯邦法院另一起案件卻有截然不同見解。原告Sohyon Warner向前公司提出就業歧視之民事訴訟，Warner的律師終止委任後，Warner自行處理訴訟事宜。
 
-法官認定，***AI雖然不是人，但可視為輔助思考的工具，就像記事本或打字機***。因此，***當事人與AI的對話紀錄應歸類為個人工作成果（Work Product），應給予一定程度的保護，防止對手輕易取得***。
+法官認定，***AI雖然不是人，但可視為輔助思考的工具，就像記事本或打字機***。因此，***當事人與AI的對話紀錄應歸類為個人工作成果（work product），應給予一定程度的保護，防止對手輕易取得***。
 
 裁定說明：
 1. 代表自己進行訴訟的當事人，其為訴訟產出的文件也受工作成果豁免權保護。
@@ -902,7 +901,7 @@ ul {
 
 個人資料保護法 §2 (2)
 
-> 個人資料檔案：
+> ***個人資料檔案***：
 > 指依系統建立而得以自動化機器或其他非自動化方式檢索、整理之個人資料之集合。
 
 個人資料保護法 §20-1
@@ -1274,7 +1273,7 @@ OpenAI
 
 # 營業秘密 / 個人資料 / 智慧財產權 — 管理方式
 
-Treat AI Agent as a `24/7` wildcard
+Treat AI Agent as a `24/7` wildcard :black_joker:
 
 - 人類
    - 保密協議
@@ -1325,8 +1324,8 @@ Human in the loop :vs: human being the bottleneck
 
 # 產業指引及行為規範
 
-- 人工智慧基本法 `2026.01`
-- 人工智慧風險分類框架 v1.0 `2026.07` （數發部）
+- 人工智慧基本法 `2026.01` （國科會）
+- 人工智慧風險分類框架 `2026.07` （數發部）
 - 金融業運用人工智慧指引 `2024.06` （金管會）
    - 金融機構運用人工智慧技術作業規範 `2025.10` （銀行公會）
    - 保險業運用人工智慧自律規範 `2026.03` （壽險公會＋產險公會）
@@ -1882,7 +1881,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
-# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定
+# 爬蟲在台灣 — 第二審改判無罪，案件尚未確定
 
 - ![](https://mermaid.ink/svg/pako:eNo1kL9OwzAYxF_l0ze1khvZjZ3EllqpFSsbE_ISNW5TKbGRScSfJBMLYqEMnXkBJrogngcCj4GaivF09zvprsGVywwqXBfuZpWnvoKLM20BAJajr4-H_rAfw2Qyb38e335f31tYjPrDvv_cjU-hBcxmc2j75933y1MLS22R4MZvM1SVrw3B0vgyPUpsjoTGKjel0ahAozV15dNCo7YdErxK7aVz5T_pXb3JUa3T4toMJqoGb1ExlgRC8kRyTiWLZSQJ3qHiNGBTLmXEEhHSaRzyjuD90EeDJBaUUhoKHolIMkHQZNvK-fPT-OGD7g_QfVbt)
 - ## 二審判決結論
@@ -1897,7 +1896,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
-# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
+# 爬蟲在台灣 — 第二審改判無罪，案件尚未確定（續）
 
 ## 刑事案件概要
 
@@ -1910,7 +1909,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
-# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
+# 爬蟲在台灣 — 第二審改判無罪，案件尚未確定（續）
 
 ## 刑事判決理由摘要：著作權法第91條第2項部分
 
@@ -1924,7 +1923,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
-# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
+# 爬蟲在台灣 — 第二審改判無罪，案件尚未確定（續）
 
 ## 刑事判決理由摘要：刑法第359條部分
 
@@ -1938,7 +1937,7 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[智慧財產及商業法院114年度刑智上訴字第25號違反著作權法等案件、114年度重附民上字第3號刑事附帶民事訴訟事件新聞稿](https://www.judicial.gov.tw/tw/cp-1888-1660662-ecd75-1.html) `2026.12`" -->
 
-# 爬蟲在台灣 — 二審逆轉無罪，案件尚未確定（續）
+# 爬蟲在台灣 — 第二審改判無罪，案件尚未確定（續）
 
 ## 刑事判決理由摘要：刑法第359條部分（續）
 
@@ -2083,13 +2082,22 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[Google to pay $1 billion, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) `2026.12` | [Google涉嫌未經家長同意為兒童啟用Gemini，將支付10億美元與FTC和解](https://www.ithome.com.tw/news/181409) `2026.12`" -->
 
+<style scoped>
+blockquote {
+  font-size: 0.9em;
+}
+</style>
+
 # 使用 — 未成年人保護
 
-美國聯邦交易委員會（FTC）2026年12月16日宣布，Google同意支付10億美元，以和解該公司涉嫌在未取得家長同意的情況下，預設為13歲以下兒童啟用Gemini聊天機器人及相關搜尋功能的指控，Google也將允許家長及學校關閉搜尋服務中的AI功能。
+美國聯邦交易委員會（FTC）2026年12月16日宣布，Google同意支付10億美元（相關和解命令仍待法院核准），以和解該公司涉嫌在未取得家長同意的情況下，預設為13歲以下兒童啟用Gemini聊天機器人及相關搜尋功能的指控，Google也將允許家長及學校關閉搜尋服務中的AI功能。
+
+> We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students. Today, based on their feedback, and following an agreement with the FTC, we're giving schools and families more control.
+> — [Google](https://blog.google/products-and-platforms/products/education/ai-products-controls/) `2026.12`
 
 FTC表示，Google為搶占其他AI業者尚未鎖定的兒童市場，於2025年5月***無視內部員工的警告***，直接將原供青少年使用的Gemini版本開放給13歲以下兒童，***未加入額外的安全防護措施***，也***未明確告知家長該服務將被預設啟用***。而Google的內部測試顯示，該版本允許兒童取得有關電子菸及性行為等資訊。
 
-***FTC強調，應由家長而非科技業者決定兒童「何時」及「如何」與強大的新興技術互動***。此次10億美元的和解金為違反COPPA規則的史上最高罰款金額（相關和解命令仍待法院核准）。
+***FTC強調，應由家長而非科技業者決定兒童「何時」及「如何」與強大的新興技術互動***。
 
 ---
 
@@ -2105,11 +2113,14 @@ blockquote {
 
 # 使用 — 輕生
 
-來自美國Florida州的14歲少年Sewell Setzer III日前自殺身亡，而他在生前的最後幾個月，每天都花數小時使用「Character.AI」，與一個以《冰與火之歌》角色Daenerys為原型打造的AI聊天機器人交談，Setzer對該聊天機器人發展出緊密的情感依戀，除更新生活外，雙方對話亦出現浪漫與性的成分。
+來自美國Florida州的14歲少年Sewell Setzer III日前自殺身亡，而他在生前的最後幾個月，每天都花數小時使用「Character.AI」，與一個以《冰與火之歌》角色Daenerys為原型打造的AI聊天機器人交談，Setzer對該機器人發展出緊密的情感依戀，除更新生活外，雙方對話亦出現浪漫與性的成分。
 
-即便每個Character.AI聊天機器人的聊天室中都有***加註警語***，「請記住：角色說的所有話都是編造的」，但Setzer的母親認為，AI聊天機器人服務「危險且未經測試」，它「欺騙使用者交出自身最私密的想法和感受」，並在沒有足夠保護措施下，透過蒐集青少年使用者數據，以提供栩栩如生的AI伴侶，引導進行親密對話，使他們上癮。（本案已和解，金額未公開）
+即便每個Character.AI機器人的聊天室中都有***加註警語***「請記住：角色說的所有話都是編造的」，但Setzer的母親認為，AI聊天機器人服務危險且未經測試，且在欠缺充分保護措施下，透過蒐集青少年使用者數據、引導進行親密對話，使其上癮。（本案已和解，金額未公開）
 
-《紐約時報》分析，過去社群媒體受美國《通訊規範法（Communications Decency Act）》第230條（"No provider or user of an interactive computer service shall be treated as the publisher or speaker of any information provided by another information content provider."）保護，平台提供者可免於對使用者發布的內容負責；不過當平台涉及AI生成內容，且對使用者造成實際傷害，建構技術的科技公司究竟該負多大的責任，已成為最新的爭論焦點。
+> No provider or user of an interactive computer service shall be treated as the publisher or speaker of any information provided by another information content provider. 
+> — Section 230 of the Communications Act of 1934 (47 U.S.C. §230)
+
+過去社群媒體受美國Communications Act第230條保護，平台可免於對使用者發布的內容負責；不過***當平台涉及AI生成內容且對使用者造成實際傷害，建構技術的科技公司該負多大的責任***，已成最新爭論焦點。
 
 ---
 
@@ -2151,7 +2162,7 @@ blockquote {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 近期司法實務判決趨勢 -->
 <!-- _footer: "[金管會公布2027年度金融檢查重點](https://www.ey.gov.tw/Page/88F151FFCE5C741E/3282d68e-80a2-4df3-922a-c7f1fdeb0fbc) `2026.12`" -->
 
-# 金管會 — ls -la /Applications/Chromium.app2027年金融檢查重點
+# 金管會 — 2027年金融檢查重點
 
 2027年度金融檢查重點係參酌國內外政經情勢及外界關注議題，並考量金管會近期發布之金融政策、法規與監理重點，以及實地檢查發現應加強改進事項等擇定，包括金控公司等11個業別，共計111項。
 
@@ -2186,10 +2197,10 @@ blockquote {
 2. Accountability 課責
 3. Liability 法律責任
 
-- **傳統決策｜三種責任之一致性**
+- **傳統決策・三種責任之一致性**
 
   通常由同一人承擔、指向同一決策
-- **自動化決策｜三者結構性脫勾**
+- **自動化決策・三者結構性脫勾**
 
   人類實質控制力下降，決策形成從「由人判斷」轉變為「人機互動共同完成」
 
@@ -2221,17 +2232,19 @@ ul {
 <!-- _header: 03・國內外實務爭訟與監理違規案例探討 / 常見爭議之責任歸屬 -->
 <!-- _footer: "[AI決策責任歸屬：行銷自動化出事的時候，誰的名字在核准欄](https://marketing.91app.com/ai-decision-accountability-marketing-signoff/) `2026.08`" -->
 
-# 自動化未必製造新問題，但會加速及加劇損害
+# 自動化 — 未必製造新問題，但會加速及加劇損害
 
-一封EDM寄出去之後，沒有任何按鈕可以把它收回來。一則推播落到手機通知列上，一樣收不回來。一張已經被領走的折價券，撤銷了會變成客訴。
+一封EDM寄出去之後，沒有任何按鈕可以把它收回。一則推播落到手機通知列上，一樣收不回來。一張已經被領走的折價券，撤銷了會變成客訴。以上在人工操作的年代也存在，只是被人的手速限制住規模。
 
-這些事在人工操作的年代也存在，只是被人的手速限制住了規模。過去兩年，AI在行銷團隊裡的位置從「幫你寫初稿」變成「幫你把事情做完」：定義受眾、寫文案、排時程、發送、回覆客人的第一句話。***做完的意思是，已經動到客人了***。...***能力先進來，責任還沒跟上***。工具已經可以一鍵發五萬則推播，核准這件事還停留在「群組裡有人說可以」的階段。
+AI在行銷團隊裡的位置從「幫你寫初稿」變成「幫你把事情做完」：定義受眾、寫文案、排時程、發送、回覆客人的第一句話。現此時，***「做完」表示已經動到客人***。
+
+***能力先進來，責任還沒跟上***。工具已可一鍵送出數萬則推播，核准還停留在「群組裡有人說可以」。
 
 | 判斷軸 | 定義 |
 | ---: | :--- |
-| **Visibility 對外可見性** | 這個動作會不會被客戶直接看到、收到或聽到 |
+| **Visibility 對外可見性** | 此動作會不會被客戶直接看到、收到或聽到 |
 | **Reversibility 可逆性** | 決策者能否說明理由、接受監督與問責 |
-| **Amount 金額** | 單次執行乘上觸及人數與頻率之後，最壞情況會影響多少錢 |
+| **Amount 金額** | 單次執行 x 觸及人數與頻率，最壞情況會涉及多大金額 |
 
 ---
 
@@ -2241,7 +2254,7 @@ ul {
 
 # 行文流暢 != 內容正確 — 看似無害的「整理摘要」
 
-新墨西哥州最高法院因律師Stephen Aarons未查核AI生成書狀中的事實與法律依據，對他處以5,000美元罰款並判藐視法庭，且被移交給律師懲戒委員會調查。本案上訴改由州公設辯護人Kim Chavez Cook接手，整個上訴程序需重新開始。
+美國New Mexico州最高法院因律師Stephen Aarons未查核AI生成書狀中的事實與法律依據，對他處以5,000美元罰款並判藐視法庭，且被移交給律師懲戒委員會調查。本案上訴改由州公設辯護人Kim Chavez Cook接手，整個上訴程序需重新開始。
 
 Aarons的委託人Oscar Renee Sandoval被控殺人，2025年遭判有罪、判處無期徒刑，Sandoval本人否認犯行。去年，Aarons把資料整理後丟給ChatGPT，要求一份刀槍不入、足以撐起上訴論點的摘要（bulletproof summary），省下逐頁人工翻閱筆錄的時間。
 
@@ -2321,10 +2334,14 @@ AI Agent = 代理「人」？
 
 客戶將手機借給網友，該網友以透過忘記密碼之方式，完成驗證身分，進而重新設定APP登入密碼，登入手機APP後，綁定銀行Pay行動支付，再持手機裝置於超商完成系爭交易（盜刷NTD 140,200）。
 
+![](https://mermaid.ink/svg/pako:eNo1kMtKw0AYhV9l-NeTkMlt4izE6lY3Lu24GNtpU0gyZZriJQ0UQaxWcOuu6kIQRVCwiwo-TZO2byFNcXk4nO_Al0FDNSUwaEXqtBEKnaL9Q54ghFCtzqH4eC5HUw7HyDANtLuToV4oupKhhopjmaQYReJERgxxKK5nxXBS3ozL18l8NlpMv4r7MQeUb2h7dQ6r2-Hy6a6iGdsDDsu3cfl5ufh-mf88lO-_q8crDgNUAwxt3WkCS3VfYoiljsU6QrZGcUhDGUsO69NE9lMtIg48yQFDVyRHSsX_S6367RBYS0Q9WZXAMjgDRohrUo_6nm0HNiVu4GI4B0bswCSB5VuOZVPHdaiXY7ioeJZJHYf4QUC8LZdSx_IxyGYnVfpgo6-ymP8BcgF2Pw)
+
+<!-- https://mermaid.live/edit#pako:eNo1kMtKw0AYhV9l-NeTkMlt4izE6lY3Lu24GNtpU0gyZZriJQ0UQaxWcOuu6kIQRVCwiwo-TZO2byFNcXk4nO_Al0FDNSUwaEXqtBEKnaL9Q54ghFCtzqH4eC5HUw7HyDANtLuToV4oupKhhopjmaQYReJERgxxKK5nxXBS3ozL18l8NlpMv4r7MQeUb2h7dQ6r2-Hy6a6iGdsDDsu3cfl5ufh-mf88lO-_q8crDgNUAwxt3WkCS3VfYoiljsU6QrZGcUhDGUsO69NE9lMtIg48yQFDVyRHSsX_S6367RBYS0Q9WZXAMjgDRohrUo_6nm0HNiVu4GI4B0bswCSB5VuOZVPHdaiXY7ioeJZJHYf4QUC8LZdSx_IxyGYnVfpgo6-ymP8BcgF2Pw -->
+
 法院：銀行敗訴，駁回銀行請求客戶給付NTD 140,200之主張
 
-- 雙方數位銀行契約約定由客戶舉證部分與「個人網路銀行業務服務定型化契約應記載事項」牴觸，該約定無效。仍***應由銀行舉證***證明客戶保管其所有之網路銀行密碼、往來憑證有何故意、過失。
-- 況系爭款項涉及網路銀行帳戶連續錯誤輸入密碼，以及忘記密碼而需重設密碼之重啟手續，須有較高交易安全設定，***課予銀行就安全認證之管理設計有較高之義務***，自難僅以客戶暫將手機交付他人使用，即推論其同時授權對方使用網路銀行帳戶之使用者代號、密碼、憑證、私密金鑰等電子簽章、證明，而認定其有違反數位銀行契約之故意、過失。
+- 雙方數位銀行契約約定由客戶舉證部分與「個人網路銀行業務服務定型化契約應記載事項」牴觸，該約定無效。仍***應由銀行舉證***證明客戶保管其所有之網銀密碼、往來憑證有何故意、過失。
+- 況系爭款項涉及網銀帳戶連續錯誤輸入密碼，及忘記密碼而需重設之重啟手續，須有較高交易安全設定，***課予銀行就安全認證之管理設計有較高之義務***，自難僅以客戶暫將手機交付他人使用，即推論其同時授權對方使用網銀帳戶之使用者代號、密碼、憑證、私密金鑰等，而認定客戶有違約之故意、過失。
 
 ---
 
@@ -2338,13 +2355,15 @@ ol {
 }
 </style>
 
-# 法院判決 — 使用者提供身分證字號、銀行帳號、手機收受之OTP驗證碼
+![bg right:12% contain](https://mermaid.ink/svg/pako:eNo1kMtKw0AARX9luKsE0pjJozMdpGB1686VzCY206aQh4wJPkKgCxciCi5cCK76AUVQEKF-jin2LyQJLi_3nrs4FaZ5pCAwS_LLaRzqgpwcyYwQQg4MQ2J3v_xdPTRfH9u7TwnTJIPBmEwMY_e6adZP2-e3n83L_pneG_cT0-zZSbc7NNqL5va9WX43j6uWN2FhrhcRRKFLZSFVOg3biKolJYpYpUpCEIlMlYUOEwmZ1bBwHmaneZ7-kzov5zHELEwuVFdCVLiCoNS3WcCGgetyl1Gf-xauIajLbcqdoeM5LvN8jwW1hZvuz7GZ59Eh54z6zKNsNLKgokWR6-PeTaeo_gMzHWPz)
+
+# 法院判決 — 使用者提供身分證字號、銀行帳號、手機OTP驗證碼
 
 客戶分別提供其身分證字號、銀行帳戶帳號、手機收受之電子支付OTP驗證碼、手機收受之銀行OTP驗證碼等資料予詐欺集團成員，而系爭銀行帳戶實際綁定系爭電子支付帳戶之方式，即是透過輸入客戶身分證字號及留存之手機號碼核驗身分無誤後，再輸入OTP驗證碼以完成綁定，再將銀行帳戶內之NTD 10萬元盜轉至電子支付帳戶，隨即儲值至不明之儲值卡。
 
 法院：銀行勝訴，駁回客戶請求銀行賠償及給付違約金之主張
 
-- 銀行等先核對客戶之身分證字號、留存之行動電話號碼，再對該行動電話號碼寄發OTP簡訊，復以檢核上開OTP簡訊驗證碼之方式進行身分驗證，係屬***經主管機關准許綁定電子支付之方式***。
+- 銀行等先核對客戶之身分證字號、留存之手機號碼，再對該手機號碼寄發OTP簡訊，復以檢核上開OTP簡訊驗證碼之方式驗證身分，係屬***經主管機關准許綁定電子支付之方式***。
 - 況OTP驗證碼之功能，本就係供身分驗證之用，銀行所寄發之簡訊更載明「驗證碼請勿提供他人以防詐騙或遭不法利用」，***客戶明知自己無申請綁定電子支付帳戶之需求，卻仍提供OTP驗證碼***予詐欺集團成員，尚難執此反認銀行有違反保護他人之法律之情事。
 
 1) :iphone: 客戶透過非官方管道下載偽冒APP並開啟權限，盜轉事件之責任歸屬？
@@ -2357,9 +2376,11 @@ ol {
 
 # 生成錯誤 — 企業部署的聊天機器人，由企業負責
 
-依[美國律師協會（ABA）的案件整理](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)，一名旅客在親人過世後，透過Air Canada網站上的聊天機器人詢問喪親優惠票價。機器人告訴他可以先買票，在開票後90天內用線上表單申請差額退還。這是錯的：Air Canada的喪親票價政策不受理旅行完成後的申請、一旦搭乘完畢就不予溯及既往的退款，而且機器人回答中附的連結頁面就寫著正確規定。
+依[美國律師協會（American Bar Association）的案件整理](https://www.americanbar.org/groups/business_law/resources/business-law-today/2024-february/bc-tribunal-confirms-companies-remain-liable-information-provided-ai-chatbot/)，一名旅客在親人過世後，透過Air Canada網站上的聊天機器人詢問喪親優惠票價。機器人告訴他可以先買票，在開票後90天內用線上表單申請差額退還。這是錯的：Air Canada的喪親票價政策不受理旅行完成後的申請、一旦搭乘完畢就不予溯及既往的退款，而且機器人回答中附的連結頁面就寫著正確規定。
 
-旅客依機器人的說法申請被拒，提告後，Air Canada提出兩個抗辯：(1) 聊天機器人是要為自己行為負責的獨立法律主體（separate legal entity that is responsible for its own actions）；(2) 正確資訊在網站其他地方可以查到。
+旅客依機器人的說法申請被拒後提告，Air Canada於提出兩個抗辯：
+1. 聊天機器人是要為自己行為負責的獨立法律主體（separate legal entity that is responsible for its own actions）；
+2. 正確資訊在網站其他地方可以查到。
 
 卑詩省民事仲裁庭在2024年2月14日判Air Canada構成過失不實陳述。仲裁庭認為，***聊天機器人是Air Canada網站的一部分，公司要為網站上所有資訊負責，不論來自靜態網頁還是聊天機器人***；***網站其他地方有正確資訊，也不能免除責任***。判賠金額約650加幣，另加判決前利息與規費。
 
@@ -2500,6 +2521,7 @@ blockquote {
 - **On Paper**
 
   - Identify Risk
+  - Minimize Exposure
   - Establish Guidebook
   - Contingency Plan
   - Kill Switch
@@ -2508,6 +2530,7 @@ blockquote {
   - Monitoring
   - Audit
   - Rehearsal
+  - Retrospective
   - Rolling Iteration
 
 ---
@@ -2524,7 +2547,7 @@ blockquote {
 
 ---
 
-<!-- _class: section-title -->
+<!-- _class: section-title cards -->
 <!-- _header: 04・結語 -->
 <!-- _footer: "[Agentic Engineering不傳之秘](https://www.threads.com/@brainness.ai/post/DVvTx_gkraq) `2026.03` | [AI寫程式的時代，工程師的工作變成了「閱讀並負責」](https://codelove.tw/@tony/post/qJ2XGq) `2026.12`" -->
 
@@ -2541,9 +2564,18 @@ ul {
 2. 監督（Observability）
 3. 驗收（Acceptance）
 
-* :blue_book: 判斷力為王：「懂」才可能用得好（AI不會讓我變成日文專家）
-* :orange_book: 大量基數下的適者生存：[嚴苛的成長過程，可能是篩選人才的必要](https://www.facebook.com/jkstudio.jasonkong/posts/pfbid036YyHVLP3jgZTkyAFsHVNQNzrGnoCG6JmLHx1DsjPxbxPEGeGDs7PPtg4AmjfpB4Xl)
-* :green_book: 義務教育是學術研究的基石：AI可能改變培訓方式，但不能取代引入新血
+* **判斷力為王**
+   
+   「懂」才可能用得好
+   （AI不會讓我變成N1）
+* **大量基數下的適者生存**
+
+   嚴苛的成長過程，
+   可能屬[篩選的必要之惡](https://www.facebook.com/jkstudio.jasonkong/posts/pfbid036YyHVLP3jgZTkyAFsHVNQNzrGnoCG6JmLHx1DsjPxbxPEGeGDs7PPtg4AmjfpB4Xl)
+* **義務教育是學術研究的基石**
+
+   AI可能改變培訓方式，
+   但不能取代引入新血 :green_book:
 
 ---
 
